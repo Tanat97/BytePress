@@ -1,0 +1,20 @@
+{
+  "id": "tsmc-qiymet-2027-sizma",
+  "tarix": "2026-12-28T08:41",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 5,
+  "basliq": "İddia: TSMC 2027-də qabaqcıl çiplərin istehsal qiymətini 5–10 faiz qaldıracaq",
+  "xulase": "Tayvan mətbuatına görə, artım birinci rübdən başlaya bilər. TSMC qiymətləri şərh etmir.",
+  "metn": [
+    "Tayvanın Economic Daily News nəşrinə istinad edən yazılarda iddia olunur ki, TSMC 2027-də qabaqcıl çiplərin istehsal qiymətini 5–10 faiz qaldırmağı dəqiqləşdirib. Artımın müştəriyə, texnologiyaya və sifarişin həcminə görə dəyişəcəyi, birinci rübdən başlaya biləcəyi deyilir. Həmin yazılara görə, istehsal gücləri təxminən 97 faiz yüklənib, 2 və 3 nm gücləri isə növbəti il üçün demək olar dolub.",
+    "TSMC qiymətləri şərh etmir. Şirkətin rəhbəri C.C. Wei iyunda demişdi ki, onların qiymətləri yaddaş çiplərininki kimi sıçramayacaq. Növbəti maliyyə görüşü 14 yanvarda keçiriləcək."
+  ],
+  "niye": "İddia doğru çıxsa, çip sifariş edən şirkətlərin xərci artacaq. Bunun bir hissəsi sonda cihazların qiymətinə də keçə bilər.",
+  "qeyd": "Artımın faizi və başlama vaxtı mətbuat iddiasıdır, TSMC bunu təsdiqləməyib.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/TSMC_Fab5.JPG/960px-TSMC_Fab5.JPG", "ad": "Peellden, CC BY-SA 3.0", "sehife": "https://commons.wikimedia.org/wiki/File:TSMC_Fab5.JPG", "izah": "Arxiv fotosu: TSMC-nin Fab 5 zavodu"},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Newtalk", "url": "https://newtalk.tw/news/view/2026-12-28/1079086"},
+    {"ad": "ITHome", "url": "https://www.ithome.com/1/048/453.htm"}
+  ]
+}

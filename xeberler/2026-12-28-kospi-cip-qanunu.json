@@ -1,0 +1,24 @@
+{
+  "id": "kospi-cip-qanunu",
+  "tarix": "2026-12-28T10:57",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 7,
+  "basliq": "Çip ixracı qanunu narahatlığı fonunda Koreyanın KOSPI indeksi 2,05 faiz düşüb",
+  "xulase": "SK hynix 3,74 faiz, Samsung Electronics 2,72 faiz ucuzlaşıb. Düşüşün səbəbləri arasında vergi ilə bağlı satışlar da göstərilir.",
+  "metn": [
+    "Koreyanın əsas birja indeksi KOSPI 28 dekabrda 2,05 faiz düşərək 5139,09-da bağlanıb. SK hynix səhmləri 3,74 faiz, Samsung Electronics 2,72 faiz ucuzlaşıb. Fərdi investorlar aldıqlarından 2,16 trilyon von çox səhm satıb. İnstitutlar isə xalis 1,7 trilyon, xaricilər təxminən 550 milyard vonluq səhm alıb.",
+    "Bazarı narahat edən mövzulardan biri ABŞ-ın çip ixracına nəzarət qanunudur. Tramp onu nə imzalayacağını, nə də veto edəcəyini deyib. Qanun hələ qüvvədə deyil, imzasız qüvvəyə minməsi yanvarın əvvəlində gözlənilir. Çin Ticarət Nazirliyi Trampın bu qərarından əvvəl, 22 və 25 dekabrda demişdi ki, qanun tətbiq olunsa, qəti əks-tədbir görəcək.",
+    "Amma iş təkcə qanunda deyil. Korea JoongAng Daily vergi ilə bağlı satışları da səbəb kimi göstərir. Hyundai Motor da 4,75 faiz düşüb. Kosdaq indeksi isə əksinə, 0,06 faiz artıb."
+  ],
+  "niye": "Qanun hələ qüvvəyə minməyib, amma onun gözləntisi belə bazara təsir edə bilir. Samsung və SK hynix kimi şirkətlər üçün ixrac qaydaları birbaşa biznes məsələsidir.",
+  "qeyd": "Düşüşün bir neçə səbəbi var, onu yalnız qanunla izah etmək düzgün olmaz. Bu mətn investisiya tövsiyəsi deyil.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/960px-Korea_exchange.JPG", "ad": "hyolee2, CC BY-SA 3.0", "sehife": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG", "izah": "Arxiv fotosu: Koreya birjasının binası"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Korea Times", "url": "https://www.koreatimes.co.kr/economy/20261228/kospi-slides-as-us-chip-export-curbs-fuel-trade-fears"},
+    {"ad": "Korea JoongAng Daily", "url": "https://www.koreajoongangdaily.com/business/kospi-slips-over-2-on-chip-export-curb-woes/13043246"},
+    {"ad": "AP", "url": "https://www.click2houston.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"},
+    {"ad": "Xinhua", "url": "https://english.news.cn/20261222/3c320eae18c7490fbd6ea9cdb9fcfcb8/c.html"},
+    {"ad": "Global Times", "url": "https://www.globaltimes.cn/page/202612/1376901.shtml"}
+  ]
+}

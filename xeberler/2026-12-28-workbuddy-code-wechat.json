@@ -1,0 +1,22 @@
+{
+  "id": "workbuddy-code-wechat",
+  "tarix": "2026-12-28T11:32",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 5,
+  "basliq": "Tencent-in kod köməkçisi WorkBuddy Code-u WeChat-dan idarə etmək olur",
+  "xulase": "Mini-proqram kompüterdəki AI köməkçiyə telefondan tapşırıq verməyə imkan yaradır. Bunun üçün kompüter açıq qalmalıdır.",
+  "metn": [
+    "Tencent kod yazan AI köməkçisi WorkBuddy Code üçün WeChat mini-proqramı təqdim edib. Köməkçinin əvvəlki adı CodeBuddy idi. İndi ona telefondan mətn, səs, şəkil, video və ya fayl ilə tapşırıq vermək olur.",
+    "Mini-proqramda işin gedişatını izləmək, onu dayandırmaq, fayllardakı dəyişikliklərə baxmaq və köməkçinin istədiyi icazələri təsdiqləmək mümkündür. İşin özü isə telefonda yox, kompüterdə görülür.",
+    "Funksiya WorkBuddy Code-u kompüterində işlədənlər üçündür. Mini-proqramı WeChat-da «腾讯 WorkBuddy Code» adı ilə axtarıb tapmaq olar. Kompüter və proqram açıq olmalı, telefondan uzaqdan idarə funksiyası aktiv edilməlidir. Telefonda və kompüterdə eyni hesabla daxil olmaq lazımdır."
+  ],
+  "niye": "Kod köməkçisi uzun tapşırığı görərkən kompüterin başında oturmaq şərt olmur. Köməkçi icazə istəyəndə cavabı telefondan vermək olar.",
+  "qeyd": "ITHome bu barədə 28 dekabrda yazıb. Tencent-in buraxılış qeydlərində isə funksiya 18 dekabrdakı 5.1.0 versiyasında göstərilir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/View_in_front_of_headquarters_of_Tencent_2.jpg/960px-View_in_front_of_headquarters_of_Tencent_2.jpg", "ad": "そらみみ, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:View_in_front_of_headquarters_of_Tencent_2.jpg", "izah": "Arxiv fotosu: Tencent-in baş ofisinin qarşısı"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Tencent (sənəd)", "url": "https://www.codebuddy.cn/docs/workbuddycodemini/quick-start/Overview"},
+    {"ad": "Tencent (buraxılış qeydləri)", "url": "https://www.codebuddy.cn/docs/ide/release-notes/release-notes"},
+    {"ad": "ITHome", "url": "https://www.ithome.com/1/048/475.htm"}
+  ]
+}

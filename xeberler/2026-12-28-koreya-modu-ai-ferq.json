@@ -1,0 +1,21 @@
+{
+  "id": "koreya-modu-ai-ferq",
+  "tarix": "2026-12-28T11:10",
+  "movzu": "Süni intellekt",
+  "vaciblik": 5,
+  "basliq": "Koreya SK Telecom, Kakao və KT-nin idarə etdiyi Modu AI-ın geri qaldığını qəbul edib",
+  "xulase": "Prezident Aparatının nümayəndəsi dövlət AI xidmətinin ən yaxşı modellərə çatmadığını deyib. Məqsəd isə onlarla rəqabət deyil, insanların AI-a çıxışını artırmaqdır.",
+  "metn": [
+    "Koreya Prezident Aparatı dövlətin «Modu AI» xidmətinin ən yaxşı modellərdən geri qaldığını qəbul edib. Bunu 28 dekabrda aparatın AI və gələcəyin planlaşdırılması üzrə baş katibi Lee Hae-min deyib. Xidmət 15 dekabrda açılıb, onu SK Telecom, Kakao və KT-nin üç konsorsiumu idarə edir.",
+    "Aparatın mövqeyi belədir: Modu AI xarici AI-ı əvəz etmək və ya onunla yarışmaq üçün qurulmayıb. Məqsəd insanların AI-a çıxışını artırmaq və istifadədə fərq yaranmasının qarşısını almaqdır.",
+    "Seoul Economic Daily-nin yazdığına görə, yerli «frontier» (ən qabaqcıl) model layihəsi 2027-nin birinci yarısında başlamalıdır. Hədəf ilin sonunda Çinin aparıcı açıq modellərinin səviyyəsinə çatmaqdır. Lee-nin dediyinə görə, həmin model hazır olanda Modu AI-ın baza modeli də sonda dəyişə bilər, seçim hansının daha yaxşı olmasından asılı olacaq."
+  ],
+  "niye": "Dövlət AI xidmətinin iki ayrı ölçüsü var: modelin gücü və ona neçə adamın əlinin çatması. Koreya hələlik ikinciyə üstünlük verdiyini açıq deyir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Kakao_CI_yellow.svg/960px-Kakao_CI_yellow.svg.png", "ad": "Kakao Corp., Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Kakao_CI_yellow.svg", "logo": true},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Seoul Economic Daily", "url": "https://en.sedaily.com/politics/2026/12/28/presidential-office-admits-modu-ai-performance-gap-eyes"},
+    {"ad": "Newspim", "url": "https://www.newspim.com/news/view/20261228000958"},
+    {"ad": "SBS Biz", "url": "https://biz.sbs.co.kr/amp/article/20000352837"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "megaspeed-576-server",
+  "tarix": "2026-12-28T08:04",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 7,
+  "basliq": "Sinqapur Megaspeed-i Nvidia çipli 576 serveri qanunsuz ötürməkdə ittiham edir",
+  "xulase": "Söhbət təxminən 161,84 milyon dollarlıq serverlərdən gedir. Şirkətə cinayət gəlirləri haqqında qanun üzrə iki ittiham irəli sürülüb.",
+  "metn": [
+    "Sinqapur 28 dekabrda Megaspeed International şirkətinə cinayət gəlirləri haqqında qanun üzrə iki ittiham irəli sürüb. Polisin iddiasına görə, şirkət Aperia International ilə sövdələşib və Nvidia çipli 576 serveri qanunsuz yolla Superphi Pte Ltd-yə ötürüb. Serverlərin dəyəri təxminən 161,84 milyon ABŞ dollarıdır. 24 dekabrda bu iş haqqında yazanda məbləğ hələ açıqlanmamışdı.",
+    "Reuters və CNBC-nin yazdığına görə, serverlərin 512-si Dell H800 modelidir və 142,8 milyon dollar dəyərindədir. Qalan 64-ü 19,04 milyon dollarlıq Asus H800 serverləridir. Reuters iddia olunan ötürmənin 2024-cü ilin yanvar–may aylarına aid olduğunu yazır.",
+    "Hər ittiham üzrə ən yüksək cərimə 1 milyon Sinqapur dolları və ya gəlirin iki mislidir: hansı çoxdursa, o tətbiq olunur. İş üzrə indiyədək 5 şəxs və 7 şirkət ittiham olunub, istintaq davam edir. Növbəti dinləmə 22 fevrala təyin edilib.",
+    "CNBC-nin yazdığına görə, Megaspeed ABŞ-dakı ayrıca iş üzrə çiplərin yayındırılması iddialarını rədd edib. Sinqapur ittihamları barədə isə şirkətin vəkili Reuters-ə şərh verməyib."
+  ],
+  "niye": "Açıqlanan məbləğ işin miqyasını rəqəmlə göstərir. Belə işlər AI serverlərinin kimin əlinə keçdiyini izləməyin nə qədər çətin olduğunu da üzə çıxarır.",
+  "qeyd": "İttiham günahın sübutu deyil, qərarı məhkəmə verəcək.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/NetApp_ONTAP_AI.jpg/960px-NetApp_ONTAP_AI.jpg", "ad": "Qdrddr, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:NetApp_ONTAP_AI.jpg", "izah": "Arxiv fotosu: Nvidia DGX sistemləri olan server dolabı, işdəki serverlər deyil"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Sinqapur Polisi", "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"},
+    {"ad": "CNBC", "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"},
+    {"ad": "Reuters (Khaleej Times)", "url": "https://www.khaleejtimes.com/world/asia/singapore-prosecutors-charge-megaspeed-nvidia-chips-case"}
+  ]
+}
