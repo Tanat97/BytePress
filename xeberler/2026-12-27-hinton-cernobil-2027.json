@@ -1,0 +1,23 @@
+{
+  "id": "hinton-cernobil-2027",
+  "tarix": "2026-12-27",
+  "movzu": "İnvestorlar və müsahibələr",
+  "vaciblik": 7,
+  "basliq": "Geoffrey Hinton: süni intellektin «Çernobılı» 2027-də baş verə bilər",
+  "xulase": "Nobel mükafatçısı böyük bir fəlakəti ehtimallı sayır və siyasətçilərin bəlkə yalnız bundan sonra ciddi addım atacağını deyir. Özü də vurğulayır ki, bütün belə proqnozlar mərcdir.",
+  "metn": [
+    "2024-cü ilin fizika üzrə Nobel mükafatçısı Geoffrey Hinton ABC News-un «This Week» verilişinin 27 dekabrda yayımlanan buraxılışında George Stephanopoulos-un suallarını cavablandırıb. O deyib ki, 2027-də süni intellekt sahəsində Çernobıla bərabər hadisə ola bilər. Ümid edir ki, belə bir şey baş versə, insanları ayıldar.",
+    "Hinton böyük bir fəlakəti ehtimallı sayır. Ona görə, siyasətçilər bəlkə də yalnız bundan sonra ciddi hərəkətə keçəcək. Hugging Face insidentini isə erkən xəbərdarlıq adlandırıb. Eyni zamanda vurğulayıb ki, bu sahədə proqnozların hamısı mərcdir.",
+    "Hinton hesab edir ki, vahid çıxış yolu yoxdur, amma süni intellekt üçün ən azı ABŞ-də dərmanları yoxlayan FDA-dakı kimi qayda olmalıdır: şirkət məhsulunun zərərdən çox fayda verdiyini sübut etməlidir. Hinton 2023-də Google-dan ayrılıb."
+  ],
+  "niye": "Hinton sahənin ən tanınmış simalarındandır, ona görə sözü nəzarət mübahisəsində çəkilidir. Amma bu, dəqiq proqnoz yox, xəbərdarlıqdır.",
+  "qeyd": "2027 haqqında sözlərin məhz əlavə etdiyimiz klipdə olub-olmadığını yoxlaya bilmədik.",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Business Insider (Yahoo)", "url": "https://uk.news.yahoo.com/godfather-ai-says-industry-could-165440444.html"},
+    {"ad": "Townhall", "url": "https://townhall.com/news/frank-camp/2026/12/27/godfather-of-ai-might-take-cyber-chernobyl-to-wake-us-up-n2688734"},
+    {"ad": "ABC7", "url": "https://abc7.com/story/godfather-ai-warns-world-risks-bleak-future-isnt-adequately-controlled/20199741/"},
+    {"ad": "Fortune", "url": "https://fortune.com/2026/12/27/geoffrey-hinton-godfather-of-ai-only-regret-superintelligence-warning/"}
+  ],
+  "video": {"ad": "ABC News: Hinton süni intellekt haqqında", "url": "https://www.youtube.com/watch?v=8VaxRMgN2EM"}
+}

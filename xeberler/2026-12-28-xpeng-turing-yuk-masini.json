@@ -1,0 +1,20 @@
+{
+  "id": "xpeng-turing-yuk-masini",
+  "tarix": "2026-12-28T05:40",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 5,
+  "basliq": "Xpeng Turing çipini sürücüsüz yük maşınlarına aparır",
+  "xulase": "Şirkətin çip qurumu Xenith iki tərəfdaşla çərçivə sazişi imzalayıb. Məbləğ, çip sayı və buraxılış tarixi açıqlanmayıb.",
+  "metn": [
+    "Xpeng 28 dekabrda elan edib ki, çip qurumu Xenith Senior və Joynext ilə üçtərəfli çərçivə sazişi imzalayıb. Senior liman və logistika üçün sürücüsüz nəqliyyat hazırlayır, Joynext isə Joyson Electronics-in törəməsidir. Tərəflər Turing çipi əsasında güclü idarəetmə blokları və ağır yük maşınları üçün L4 həlləri yaratmağı planlaşdırır. L4 maşının müəyyən şəraitdə sürücüsüz getməsi deməkdir.",
+    "Xpeng-in dediyinə görə, bir Turing çipi 750 TOPS (saniyədə 750 trilyon əməliyyat) gücündədir və 30 milyard parametrədək model işlədə bilir. Çip artıq Xpeng maşınlarında, Iron robotunda və Çində satılan bəzi Volkswagen modellərində var.",
+    "Xpeng-in idarə heyətinin sədri və baş direktoru He Xiaopeng bildirib ki, 2027-dən istehlakçı məhsulları qlobal B2B əməkdaşlıqla, yəni başqa şirkətlərlə işlə birləşdirilir. Sazişin məbləği, neçə çip veriləcəyi və ilk maşınların nə vaxt çıxacağı deyilməyib."
+  ],
+  "niye": "Xpeng çipini yalnız öz maşınları üçün saxlamır, onu ayrıca biznesə çevirməyə çalışır. Hələlik isə bu, konkret sifariş yox, çərçivə sazişidir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/XPeng_P7_%282nd_generation%29_IAA_2025_DSC_1692.jpg/960px-XPeng_P7_%282nd_generation%29_IAA_2025_DSC_1692.jpg", "ad": "Alexander-93, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:XPeng_P7_%282nd_generation%29_IAA_2025_DSC_1692.jpg", "izah": "Arxiv fotosu: Xpeng P7 minik avtomobili"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "CnEVPost", "url": "https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/"},
+    {"ad": "IT之家", "url": "https://www.ithome.com/1/048/335.htm"}
+  ]
+}

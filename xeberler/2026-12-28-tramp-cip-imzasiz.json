@@ -1,0 +1,24 @@
+{
+  "id": "tramp-cip-imzasiz",
+  "tarix": "2026-12-28T02:03",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 9,
+  "basliq": "Tramp fikrini dəyişdi: çip ixracı qanununu imzalamayacaq, amma veto da qoymayacaq",
+  "xulase": "Tramp Nvidia Blackwell çiplərinin Çinə satışını qadağan edən qanuna imza atmayacağını yazıb. Veto olmasa, sənəd yanvarın əvvəlində imzasız da qanuna çevriləcək.",
+  "metn": [
+    "Donald Tramp 27 dekabrda Truth Social-da yazıb ki, çip ixracı qanununu imzalamayacaq, amma irəliləməsinə də mane olmayacaq. Üç gün əvvəl, 24 dekabrda isə imzalayacağını demişdi, biz də belə yazmışdıq. Dəyişən yalnız imzadır: veto qoymamaq mövqeyi əvvəlki kimi qalır. Tramp sənədi ölkə və milli təhlükəsizlik üçün təhlükəli sayır, Çinlə münasibətlərə ciddi zərər vuracağını düşünür.",
+    "Söhbət Konqresin hər iki palatasının yekdil qəbul etdiyi Export Controls Modernization Act of 2026-dan gedir. Sənəd Nvidia-nın Blackwell çiplərini Çinə satmağı qadağan edir və cəzaları artırır. Çiplərin harada olduğunu yoxlayan texnologiya, yaxud qadağadan yayınmaya qarşı başqa üsul da tələb olunur. Müttəfiq ölkələrə isə çip avadanlığının ixracını sərtləşdirmək üçün təzyiq ediləcək.",
+    "Qanun hələ qüvvədə deyil. Prezident sənədi alandan sonra 10 gün ərzində nə imza, nə veto qoyursa, sənəd özü qanuna çevrilir. Bazar günləri bu müddətə daxil deyil, ona görə son tarix yanvarın əvvəlinə düşür.",
+    "Axios-un yazdığına görə, respublikaçı konqresmenlərə Trampın adından mesaj da göndərilib. Orada iddia olunur ki, qanun Tayvana hücumu qaçılmaz edir və Üçüncü dünya müharibəsinə apara bilər."
+  ],
+  "niye": "Prezidentin narazılığı qanunu dayandırmır, amma onun necə tətbiq ediləcəyi sualını açıq qoyur. Nəticə həm Nvidia-nın Çin satışlarına, həm də ABŞ–Çin münasibətlərinə toxuna bilər.",
+  "qeyd": "Konqresmenlərə göndərilən mesajın yeganə mənbəyi Axios-dur. Orijinal yazını oxuya bilmədik, digər nəşrlər ona istinad edir. Son tarix də fərqli göstərilir: NBC News 1 yanvar, TechCrunch isə ilin sonu yazır.",
+  "sekil": {"url": "https://live.staticflickr.com/584/20958446109_abca562b51_b.jpg", "ad": "Michael Vadon, CC BY-SA 2.0", "sehife": "https://www.flickr.com/photos/80038275@N00/20958446109", "izah": "Arxiv fotosu: Donald Tramp, 2015"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "NBC News", "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"},
+    {"ad": "CNBC", "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"},
+    {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"},
+    {"ad": "UPI", "url": "https://www.upi.com/Top_News/US/2026/12/27/artificial-intelligence-microchips-china/8291798417474/"}
+  ]
+}

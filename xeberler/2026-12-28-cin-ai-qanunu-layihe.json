@@ -1,0 +1,22 @@
+{
+  "id": "cin-ai-qanunu-layihe",
+  "tarix": "2026-12-28T06:09",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 8,
+  "basliq": "Çin süni intellekt haqqında hərtərəfli qanun layihəsini parlamentə çıxarıb",
+  "xulase": "81 maddəlik layihə 28 dekabrda ilk oxunuşa təqdim olunub. Hələ qəbul edilməyib.",
+  "metn": [
+    "Çində süni intellekt haqqında qanun layihəsi 28 dekabrda parlamentin, yəni Ümumçin Xalq Nümayəndələri Məclisinin Daimi Komitəsinə ilk oxunuşa verilib. Sənəd 6 fəsil və 81 maddədən ibarətdir, sahə üçün əsas, hərtərəfli qanun kimi təqdim olunur. Komitənin sessiyası 31 dekabradək davam edir.",
+    "Layihəyə görə, süni intellekt üzrə işləri əlaqələndirən ayrıca mexanizm yaranmalıdır. Risklərin qarşısı sistemin bütün həyat dövründə alınmalı, idarəetmə isə səviyyə və kateqoriyaya görə fərqlənməlidir. Mühüm sistemlər üçün xüsusi qaydalar nəzərdə tutulur.",
+    "Sənəddə etik prinsiplər və beynəlxalq əməkdaşlıq da var. Təhlükəsizlik öhdəliyini pozanlar hüquqi məsuliyyət daşıyacaq. Bu, hələ ilk oxunuşdur: layihə qəbul edilməyib, oxuduğumuz mənbələrdə nə cərimələrin məbləği, nə də qüvvəyə minmə tarixi göstərilir."
+  ],
+  "niye": "Layihə qəbul olunsa, Çində süni intellekt quran və işlədən şirkətlər üçün ümumi çərçivə yaranacaq. Qaydaların nə qədər sərt olacağı isə son mətndən asılıdır.",
+  "qeyd": "Layihənin tam mətnini görməmişik, məzmunu mənbələrin xülasəsinə əsasən yazmışıq.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/China_Senate_House.jpg/960px-China_Senate_House.jpg", "ad": "Zheng Zhou, CC BY-SA 3.0", "sehife": "https://commons.wikimedia.org/wiki/File:China_Senate_House.jpg", "izah": "Arxiv fotosu: Pekində parlamentin toplandığı Böyük Xalq Sarayı"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Xinhua", "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html"},
+    {"ad": "IT之家", "url": "https://www.ithome.com/1/048/329.htm"},
+    {"ad": "Dimsum Daily", "url": "https://www.dimsumdaily.hk/chinas-top-legislature-reviews-draft-artificial-intelligence-law-during-beijing-session/"}
+  ]
+}

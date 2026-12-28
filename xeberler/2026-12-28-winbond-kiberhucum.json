@@ -1,0 +1,21 @@
+{
+  "id": "winbond-kiberhucum",
+  "tarix": "2026-12-28T04:23",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 6,
+  "basliq": "Yaddaş çipi istehsalçısı Winbond sistemlərinə icazəsiz giriş aşkarlayıb",
+  "xulase": "Tayvan şirkəti işinə ciddi təsir olmadığını deyir. Məlumatın sızıb-sızmadığı hələ araşdırılır.",
+  "metn": [
+    "Tayvanın yaddaş çipi istehsalçısı Winbond 28 dekabrda kiberhücum barədə məlumat yayıb. Şirkət bir gün əvvəl bəzi informasiya sistemlərinə icazəsiz giriş aşkarlayıb. Həmin sistemlər təcrid olunub, girişə nəzarət gücləndirilib, ekspertiza davam edir.",
+    "Winbond-un dediyinə görə, hadisə əməliyyatlara və maliyyəyə ciddi təsir göstərməyib. Məlumat sızması olub-olmadığı hələ araşdırılır. Hücumun arxasında kimin durduğu və fidyə proqramının (faylları kilidləyib pul istəyən proqramın) işlədilib-işlədilmədiyi barədə məlumat yoxdur.",
+    "Bundan əvvəl, 26 dekabrda ESMT də kiber insident barədə məlumat vermişdi. Haker qrupu onun daxili fayllarını ələ keçirdiyini iddia edib. China Times-ın yazdığına görə, şirkət yoxlamadan sonra məlumatların bir hissəsinin sızdığını təsdiqləyib. İki hadisə arasında əlaqə olduğunu göstərən məlumat yoxdur."
+  ],
+  "niye": "Çip istehsalçısının sistemlərində müştərilərə aid həssas məlumat da ola bilər. Ona görə hadisənin əsl miqyasını ekspertizanın nəticəsi göstərəcək.",
+  "qeyd": "Hər iki nəşr Winbond-un eyni bildirişinə əsaslanır, müstəqil təsdiq yoxdur.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/WD_Blue_WD5000LPVX_-_controller_-_Winbond_W9712G6KB-25-0180.jpg/960px-WD_Blue_WD5000LPVX_-_controller_-_Winbond_W9712G6KB-25-0180.jpg", "ad": "Raimond Spekking, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:WD_Blue_WD5000LPVX_-_controller_-_Winbond_W9712G6KB-25-0180.jpg", "izah": "Arxiv fotosu: Winbond yaddaş çipi"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "CNA", "url": "https://www.cna.com.tw/news/afe/202612280015.aspx"},
+    {"ad": "China Times", "url": "https://www.chinatimes.com/realtimenews/20261228001294-260410"}
+  ]
+}

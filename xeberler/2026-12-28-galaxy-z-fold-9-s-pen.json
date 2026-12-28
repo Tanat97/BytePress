@@ -1,0 +1,19 @@
+{
+  "id": "galaxy-z-fold-9-s-pen",
+  "tarix": "2026-12-28T02:47",
+  "movzu": "Trendlər",
+  "vaciblik": 4,
+  "basliq": "Samsung Notes kodundakı iz: S Pen Galaxy Z Fold 9-a qayıda bilər",
+  "xulase": "SammyGuru tətbiqin kodunda qələm siyahısında «F98» işarəsi tapıb. Bu, ehtimaldır, zəmanət deyil.",
+  "metn": [
+    "SammyGuru saytı Samsung Notes tətbiqinin 4.4.51.9 versiyasının kodunda qələmlər siyahısında «F98» yazısına rast gəlib. Güman edilir ki, bu, hələ çıxmamış Galaxy Z Fold 9 və Fold 9 Ultra-ya işarədir. Doğrudursa, Samsung-un S Pen qələmi qatlanan telefona qayıdır: onu dəstəkləyən son model Fold 6 idi.",
+    "Yeni telefonların 2027-nin iyulunda təqdim olunacağı gözlənilir. Koddakı iz isə zəmanət deyil: şirkət planını təqdimata qədər dəyişə bilər."
+  ],
+  "niye": "Böyük qatlanan ekranda qeyd yazanlar və şəkil çəkənlər üçün qələm dəstəyi model seçimini dəyişə bilər.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Samsung_Galaxy_Z_Fold_%26_Z_Flip.jpg/960px-Samsung_Galaxy_Z_Fold_%26_Z_Flip.jpg", "ad": "Ka Kit Pang, CC BY 3.0", "sehife": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Z_Fold_%26_Z_Flip.jpg", "izah": "Arxiv fotosu: əvvəlki nəsil Galaxy Z Fold və Z Flip telefonları"},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "SammyGuru", "url": "https://sammyguru.com/exclusive-galaxy-z-fold-9-s-pen-support/"},
+    {"ad": "SamMobile", "url": "https://www.sammobile.com/news/samsung-notes-hints-s-pen-support-galaxy-z-fold-9"}
+  ]
+}

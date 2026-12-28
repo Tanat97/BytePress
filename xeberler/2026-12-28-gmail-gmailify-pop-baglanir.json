@@ -1,0 +1,22 @@
+{
+  "id": "gmail-gmailify-pop-baglanir",
+  "tarix": "2026-12-28T02:00",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 8,
+  "basliq": "Yanvarda Gmail-in veb versiyası başqa poçtlardan POP ilə məktub çəkməyi dayandırır",
+  "xulase": "Google 2025-in sentyabrında elan etdiyi dəyişikliyin vaxtı çatır: Gmailify və POP idxalı çıxarılır. Köçürülmüş məktublar yerində qalır.",
+  "metn": [
+    "Başqa poçt qutunuzun məktublarını Gmail-in veb versiyasında yığırsınızsa, ayarları indi yoxlayın. Google 2027-nin yanvarında iki imkanı çıxarır: kənar hesaba Gmail imkanlarını əlavə edən Gmailify-ı və məktubları POP ilə idxal edən «Check mail from other accounts» bölməsini. Qərar yeni deyil, 2025-in sentyabrında elan olunub. Yeni qoşulmalar 2026-nın yanvarından bağlıdır, bağlanmanın dəqiq günü isə göstərilməyib.",
+    "Dəyişiklik bu iki imkandan istifadə edənlərə aiddir. Artıq köçürülmüş məktublar silinmir. Başqa ünvandan məktub göndərməyə imkan verən «Send mail as» da qalır, Google onu ləğv etmək planından imtina edib. Gmail-i Outlook, Apple Mail və Thunderbird-də oxumaq da əvvəlki kimi mümkündür.",
+    "Birinci çıxış yolu mobil Gmail tətbiqidir. Kənar hesabı orada IMAP ilə, Android-də həm də POP ilə qoşmaq olur, amma Gmailify imkanları olmur.",
+    "İkinci yol o biri poçtun ayarlarında Gmail ünvanına avtomatik yönləndirmə qurmaqdır. MacRumors-un yazdığına görə, Yahoo kimi bəzi xidmətlər bunun üçün pul alır."
+  ],
+  "niye": "Vaxtında başqa üsula keçməyən adam köhnə ünvanına gələn yeni məktubları Gmail-in veb versiyasında görməyə bilər. Bank və iş məktubları ora gəlirsə, bunu qabaqcadan həll etmək yaxşıdır.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Gmail_icon_%282026%29.svg/960px-Gmail_icon_%282026%29.svg.png", "ad": "Google, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Gmail_icon_(2026).svg", "logo": true},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Google", "url": "https://support.google.com/mail/answer/17101213?hl=en"},
+    {"ad": "MacRumors", "url": "https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features/"},
+    {"ad": "heise", "url": "https://www.heise.de/en/news/Gmail-Google-drops-Gmailify-and-POP-access-keeps-Send-mail-as-11564033.html"}
+  ]
+}

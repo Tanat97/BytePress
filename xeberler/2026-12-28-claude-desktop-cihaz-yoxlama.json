@@ -1,0 +1,23 @@
+{
+  "id": "claude-desktop-cihaz-yoxlama",
+  "tarix": "2026-12-28T07:26",
+  "movzu": "Süni intellekt",
+  "vaciblik": 6,
+  "basliq": "Claude Desktop-da cihaz yoxlaması tapılıb, Anthropic əməkdaşı testin söndürüldüyünü deyir",
+  "xulase": "Bir tərtibatçı Windows versiyasında «Umber Finch» adlı modul tapdığını bildirir. Claude Code komandasından Addy Osmaninin dediyinə görə, bu, hesab fermalarını və girişi təkrar satanları tapmaq üçün test idi.",
+  "metn": [
+    "Bir tərtibatçı Claude Desktop-un Windows versiyasında «Umber Finch» adlı cihaz yoxlaması modulu tapdığını deyir. Oflayn sınaqda modul kompüterin öz sistemindən 153 dəfə məlumat soruşub və 136 sahəli hesabat hazırlayıb. Hesabatda cihaz identifikatorları, şəbəkə və proksi məlumatı, virtual maşın əlamətləri var.",
+    "Təhlilin özündə xəbərdarlıq var: sınaq şərti girişlərlə aparılıb və real Claude-un nə göndərdiyini göstərmir.",
+    "Claude Code komandasından Addy Osmani X-də yazıb ki, bu, bəzi hesablarda aparılan test idi. Onun dediyinə görə, məqsəd hesab fermalarını (kütləvi açılan hesabları) və girişi təkrar satanları tapmaq olub. Osmani həmçinin deyir ki, modul söhbətləri oxumurdu və test artıq söndürülüb.",
+    "Neçə hesabın yoxlandığı, məlumatla nə edildiyi və onun nə qədər saxlandığı bilinmir. Anthropic tərtibatçının göstərdiyi sahə siyahısını təsdiqləməyib."
+  ],
+  "niye": "Sui-istifadəni tapmaq üçün cihazı yoxlamaq başadüşüləndir, amma istifadəçi bundan kənar təhlildən yox, şirkətin özündən xəbər tutmaq istəyir. Əsas suallar hələ cavabsızdır.",
+  "qeyd": "Osmaninin postunu birbaşa aça bilmədik, sözlərini nəşrlərdən götürmüşük. Bu mətn Anthropic-in Claude modeli ilə hazırlanıb.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Claude_AI_logo.svg/960px-Claude_AI_logo.svg.png", "ad": "Anthropic, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Claude_AI_logo.svg", "logo": true},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "TokenPost", "url": "https://www.tokenpost.com/news/technology/82819"},
+    {"ad": "Startup Fortune", "url": "https://startupfortune.com/anthropic-admits-running-a-device-check-inside-claude-desktop/"},
+    {"ad": "GitHub", "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md"}
+  ]
+}

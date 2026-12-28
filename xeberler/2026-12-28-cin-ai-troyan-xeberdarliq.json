@@ -1,0 +1,21 @@
+{
+  "id": "cin-ai-troyan-xeberdarliq",
+  "tarix": "2026-12-28T07:41",
+  "movzu": "Süni intellekt",
+  "vaciblik": 6,
+  "basliq": "Çin Windows-da süni intellekt tərtibatçılarını hədəfləyən troyan barədə xəbərdarlıq edib",
+  "xulase": "Zərərli proqram Windows kompüterində gizlicə kriptovalyuta qazır, brauzerlərdə və AI köməkçilərində saxlanmış giriş məlumatlarını hədəfləyir.",
+  "metn": [
+    "Çinin Milli Kompüter Virusları Mərkəzi (CVERC) Windows-da süni intellekt üzərində işləyənləri hədəfləyən troyan barədə xəbərdarlıq edib. Troyan özünü adi proqram kimi göstərən zərərli koddur, bu isə sistem xidməti cildinə girir.",
+    "Proqram prosessorun və videokartın gücü ilə kriptovalyuta qazır. Bunun üçün 7 mayninq proqramından istifadə edir, 30-dan çox valyutanı dəstəkləyir və yükü videokartın temperaturuna görə tənzimləyir.",
+    "Troyanın ikinci hədəfi giriş məlumatlarıdır. O, AI proqramlaşdırma köməkçilərində, mesajlaşma proqramlarında və 18 brauzerdə saxlanmış məlumatları, Chrome və Edge kukilərini axtarır. Hansı köməkçilərdən söhbət getdiyi, qurbanların sayı, yayılma yolu və müəllif açıqlanmayıb.",
+    "Mərkəz yoluxmuş kompüteri təcrid etməyi və giriş məlumatlarını dəyişməyi tövsiyə edir. Vacib parolları brauzerdə saxlamamaq, proqramları isə yalnız rəsmi mənbədən yükləmək lazımdır."
+  ],
+  "niye": "AI ilə işləyənlərin kompüterində həm güclü videokart, həm də dəyərli giriş açarları olur, bu da onları hücumçu üçün ikiqat sərfəli edir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Windows_11_logo.svg/960px-Windows_11_logo.svg.png", "ad": "Microsoft, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Windows_11_logo.svg", "logo": true},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "CVERC", "url": "https://www.cverc.org.cn/head/zhaiyao/news20261228-fhxmmbd.htm"},
+    {"ad": "新京报 (Sina)", "url": "https://news.sina.com.cn/o/2026-12-28/doc-inkfrzym5294203.shtml"}
+  ]
+}
