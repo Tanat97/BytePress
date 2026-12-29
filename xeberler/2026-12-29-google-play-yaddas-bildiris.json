@@ -1,0 +1,19 @@
+{
+  "id": "google-play-yaddas-bildiris",
+  "tarix": "2026-12-29T05:21",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 5,
+  "basliq": "Google One yaddaşını Android telefonda birbaşa bildirişdən artırmaq mümkün olur",
+  "xulase": "Yenilik Google Play services v26.52 qeydlərində göstərilib, ödəniş Google Play ilə edilir. Play Store-da isə tətbiq səhifələrinə abunə aksiyaları əlavə olunur.",
+  "metn": [
+    "Google 28 dekabr tarixli sistem yeniləməsi qeydlərini dərc edib. Google Play services v26.52 ilə Google One yaddaşını birbaşa yaddaş bildirişindən artırmaq olur, ödəniş Google Play vasitəsilə gedir. Play Store v54.7-də tətbiq səhifəsində aktiv abunə aksiyalarını göstərən lentlər çıxır. 9to5Google-a görə, onlar hələ quraşdırılmamış tətbiqlərdə görünür. Naviqasiya düymələrinin vizual xətaları da düzəldilib.",
+    "Qeydlərdə hər iki yenilik yalnız telefonlar üçün göstərilib. Birincisini yaddaş bildirişində, ikincisini Play Store-da tətbiqin səhifəsində axtarın. Hələ görmürsünüzsə, bu normaldır: 9to5Google xəbərdarlıq edir ki, siyahıya düşmək geniş yayılma demək deyil və bəzi funksiyaların gəlməsi aylar çəkir."
+  ],
+  "niye": "Yaddaş dolanda onu artırmaq üçün ayrıca bölmə axtarmaq lazım gəlmir. Amma ödəniş bu qədər yaxın olanda əvvəlcə lazımsız faylları silməyi də unutmamaq yaxşıdır.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Google_Play_2022_logo.svg/960px-Google_Play_2022_logo.svg.png", "ad": "Google, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Google_Play_2022_logo.svg", "logo": true},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Google", "url": "https://support.google.com/product-documentation/answer/14343500?hl=en"},
+    {"ad": "9to5Google", "url": "https://9to5google.com/2026/12/28/december-2026-google-system-updates/"}
+  ]
+}

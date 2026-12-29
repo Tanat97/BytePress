@@ -1,0 +1,22 @@
+{
+  "id": "huang-sehm-bagislayib",
+  "tarix": "2026-12-29T01:47",
+  "movzu": "İnvestorlar və müsahibələr",
+  "vaciblik": 4,
+  "basliq": "Jensen Huang təxminən 126 milyon dollarlıq Nvidia səhmini xeyriyyəyə bağışlayıb",
+  "xulase": "Nvidia rəhbəri 22 dekabrda 933 000 səhm bağışlayıb. Bu, satış deyil: rəsmi sənəddə qiymət 0 dollar göstərilib.",
+  "metn": [
+    "Jensen Huang 22 dekabrda 933 000 Nvidia səhmi bağışlayıb. Bu, ABŞ Qiymətli Kağızlar və Birja Komissiyasına (SEC) verilən, 28 dekabrda imzalanmış sənəddən məlum olub. 622 000 səhm Huang-ın həyat yoldaşı ilə qurduğu The Jen-Hsun & Lori Huang Foundation fonduna gedib. Qalan 311 000 səhm donor-advised fund-a verilib. Belə fondda pulun hansı xeyriyyə işinə gedəcəyini bağışlayan tövsiyə edir.",
+    "Həmin gün səhm 134,93 dollara bağlanıb, yəni hədiyyənin dəyəri təxminən 126 milyon dollardır. Ailə trastında təxminən 500,7 milyon səhm qalır. Bu, Huang-ın bütün payı deyil, onun başqa birbaşa və dolayı payları da var."
+  ],
+  "niye": "Rəhbərin səhmlərinin azalması asanlıqla satış kimi başa düşülə bilər. Burada isə söhbət hədiyyədən gedir və o, ailə trastında qalan payın yanında çox kiçikdir.",
+  "qeyd": "Dollarla dəyər bizim hesabımızdır: səhmlərin sayı hədiyyə günündəki bağlanış qiymətinə vurulub.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Jensen_huang_stanford_2026-04-30_038.jpg/960px-Jensen_huang_stanford_2026-04-30_038.jpg", "ad": "Anders Eidesvik, CC BY 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_038.jpg", "izah": "Arxiv fotosu: Jensen Huang (sağda) Stenfordda, aprel 2026"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "SEC", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000017/wk-form4_1798494380.xml"},
+    {"ad": "The Filing Fool", "url": "https://www.thefilingfool.com/filing/0001197649-26-000017"}
+,
+    {"ad": "FinanceFeeds", "url": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/"}
+  ]
+}

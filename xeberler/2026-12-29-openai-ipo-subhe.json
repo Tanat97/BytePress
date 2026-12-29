@@ -1,0 +1,23 @@
+{
+  "id": "openai-ipo-subhe",
+  "tarix": "2026-12-29T00:01",
+  "movzu": "İnvestorlar və müsahibələr",
+  "vaciblik": 6,
+  "basliq": "FT: bəzi investorlar OpenAI-ın 1 trilyon dollardan baha IPO planına şübhə ilə baxır",
+  "xulase": "FT-nin yazdığına görə, şübhə həm qiymətə, həm də 2027-ci ildə birjaya çıxmaq planına aiddir. OpenAI qəzetə şərh verməyib.",
+  "metn": [
+    "Financial Times yazır ki, bəzi investorlar OpenAI-ın 1 trilyon dollardan yuxarı qiymətinə və 2027-ci ildə IPO (səhmlərin birjada ilk satışı) planına şübhə ilə yanaşır. OpenAI qəzetə şərh verməyib.",
+    "Şirkət IPO üçün məxfi sənədi iyunda təqdim edib, hədəf 2027-ci ilin birinci yarısıdır. İllik hesabla gəliri təxminən 50 milyard dollardır. WSJ-nin yazdığına görə, noyabrda bu rəqəm demək olar artmayıb.",
+    "OpenAI sərmayə raundunun ilk hissəsində 6 noyabra qədər təxminən 11 milyard dollar toplamışdı. Şirkət sərmayədən əvvəl 1,25 trilyon dollar qiymətləndirilib. Mətbuata görə, əvvəl 1,4 trilyon dollarlıq qiymətləndirmə hədəflənirdi, amma OpenAI-ın maliyyə direktoru Sarah Friar bu rəqəmin şirkətdən gəlmədiyini deyib."
+  ],
+  "niye": "Birjaya çıxan şirkət gəlirini və xərcini açıq göstərməli olur. Ona görə artım sürəti barədə suallar OpenAI üçün indi daha həssasdır.",
+  "qeyd": "İddia adı açıqlanmayan investorlara əsaslanır. FT-nin yazısını birbaşa oxumamışıq, məlumatı onu təkrarlayan nəşrlərdən götürmüşük.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Smartphone_with_ChatGPT_on_the_US_dollar_banknotes_background_%2852917311070%29.jpg/960px-Smartphone_with_ChatGPT_on_the_US_dollar_banknotes_background_%2852917311070%29.jpg", "ad": "Jernej Furman from Slovenia, CC BY 2.0", "sehife": "https://commons.wikimedia.org/wiki/File:Smartphone_with_ChatGPT_on_the_US_dollar_banknotes_background_(52917311070).jpg", "izah": "Təsviri foto: OpenAI-ın ChatGPT xidməti telefonda"},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Oninvest", "url": "https://en.oninvest.com/article/openai-investors-doubt-2027-ipo-ft-reports-what-worries-them"},
+    {"ad": "Dealroom", "url": "https://dealroom.co/news/185140-openai-must-prove-revenue-case-to-justify-1t-ipo-investors-say/"},
+    {"ad": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan"},
+    {"ad": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/11/07/openai-just-raised-11-billion-at-a-1-25-trillion-valuation-below-the-1-4-trillion-it-first-sought/"}
+  ]
+}

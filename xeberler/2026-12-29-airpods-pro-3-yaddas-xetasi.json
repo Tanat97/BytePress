@@ -1,0 +1,23 @@
+{
+  "id": "airpods-pro-3-yaddas-xetasi",
+  "tarix": "2026-12-29T01:43",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 8,
+  "basliq": "AirPods Pro 3 yeniləməsindəki xəta bəzi iPhone-ların yaddaşını doldurur",
+  "xulase": "iPhone qulaqcığın proqram təminatını təkrar-təkrar yükləyir, MacRumors-a görə bəzilərində System Data 130 GB-ı keçib. Müvəqqəti həll qulaqcığı Bluetooth siyahısından silməkdir.",
+  "metn": [
+    "AirPods Pro 3-ün 9B47 nömrəli proqram təminatı ilə bağlı xəta bəzi iPhone-larda yaddaşı doldurur. Bir tərtibatçının təhlilinə görə, səbəb Apple-ın yeniləmə kataloqundakı səhv qeyddir. iPhone daim yeni versiya olduğunu zənn edib onu yükləyir, qulaqcıq isə qəbul etmir və hər şey başdan başlayır.",
+    "Hər nüsxə təxminən 18 MB-dır. Apple forumundakı bir hesabata görə, qulaqcıq hər dəfə qoşulanda 7–8 nüsxə yaranır. MacRumors yazır ki, bəzi istifadəçilərdə System Data (sistem məlumatı) 130 GB-ı keçib. Problem hamıda baş vermir.",
+    "AirPods Pro 3 işlədirsinizsə, iPhone-da Settings > General > iPhone Storage > System Data bölməsinə baxın. Rəqəm qeyri-adi böyükdürsə, səbəb bu xəta ola bilər.",
+    "Müvəqqəti həll Settings > Bluetooth bölməsində qulaqcığı «Forget» etməkdir. Nəzərə alın ki, bu zaman qulaqcıq Apple hesabınızdakı bütün cihazlardan silinir, yenidən qoşanda isə problem qayıdır."
+  ],
+  "niye": "Yaddaşın səbəbsiz dolduğunu görən istifadəçi çox vaxt şəkil və tətbiqlərini silir. Səbəb qulaqcıqdırsa, bu kömək etməyəcək.",
+  "qeyd": "Apple-ın bu barədə açıq cavabını tapmadıq.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/AirPods_Pro_1_und_2_im_Lade-Beh%C3%A4lter.jpg/960px-AirPods_Pro_1_und_2_im_Lade-Beh%C3%A4lter.jpg", "ad": "Burkhard Mücke, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:AirPods_Pro_1_und_2_im_Lade-Beh%C3%A4lter.jpg", "izah": "Arxiv fotosu: əvvəlki nəsil AirPods Pro qulaqcıqları"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "MacRumors", "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"},
+    {"ad": "Apple Developer Forums", "url": "https://developer.apple.com/forums/thread/865782"},
+    {"ad": "iThinkDifferent", "url": "https://www.ithinkdiff.com/airpods-pro-3-bug-iphone-storage/"}
+  ]
+}

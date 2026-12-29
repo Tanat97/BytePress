@@ -1,0 +1,29 @@
+{
+  "id": "moore-threads-s6000",
+  "tarix": "2026-12-29T06:51",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 6,
+  "basliq": "Çinin Moore Threads şirkəti yeni GPU-larını göstərib, onlardan satış gəliri hələ yoxdur",
+  "xulase": "Şirkətin dediyinə görə, MTT S6000-in süni intellekt gücü S5000-dən 3 dəfə çoxdur. Yeni məhsullar hələ müştərilərlə texniki uyğunlaşdırma və sifariş müzakirəsi mərhələsindədir.",
+  "metn": [
+    "Çin çip şirkəti Moore Threads Pekində keçirilən MDC 2026 konfransında yeni qrafik prosessorlarını təqdim edib. Əsas model MTT S6000-dir. Şirkətin dediyinə görə, onun süni intellekt gücü S5000-dən 3 dəfə çoxdur. 192 GB yaddaşlı T1000 isə data mərkəzlərində hazır modelləri işlətmək (inference) üçündür.",
+    "Masaüstü kompüterlər üçün S180 kartının 96 GB yaddaşı və 920 GB/s ötürmə sürəti var. Nümayişdə bu kartla Cyberpunk 2077 və Black Myth: Wukong oyunları göstərilib. X500 peşəkar qrafika üçündür və 192 GB yaddaşla gəlir. S180 və X500-ün qiyməti göstərilməyib.",
+    "Şirkət KUAE 3.0 adlı klaster həllini də təqdim edib. Bu, 100 min kart səviyyəsi və 240 EFLOPS-a qədər hesablama gücü üçün nəzərdə tutulan həlldir, qurulmuş klaster deyil və kommersiya sınağından keçməyib.",
+    "Yeni məhsullar hələ satış gəliri gətirməyib. Müştərilərlə hələ yalnız texniki uyğunlaşdırma və sifariş müzakirəsi gedir."
+  ],
+  "niye": "Çin süni intellekt üçün öz çiplərini inkişaf etdirməyə çalışır və bu təqdimat həmin yolun bir hissəsidir. Kağızdakı güclə real sifariş arasındakı fərqi isə müştərilərin seçimi göstərəcək.",
+  "qeyd": "Göstəricilər şirkətin öz iddiasıdır, müstəqil test yoxdur.",
+  "sekil": {"url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Moore_Threads_logo.png", "ad": "Moore Threads, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Moore_Threads_logo.png", "logo": true},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "ITHome", "url": "https://www.ithome.com/1/048/908.htm"},
+    {"ad": "MyDrivers", "url": "https://news.mydrivers.com/1/1176/1176716.htm"},
+    {"ad": "Longbridge", "url": "https://longbridge.com/en/news/309935012"},
+    {"ad": "ITHome (S180)", "url": "https://www.ithome.com/1/048/936.htm"},
+    {"ad": "ITHome (KUAE)", "url": "https://www.ithome.com/1/048/893.htm"}
+,
+    {"ad": "ITHome (T1000)", "url": "https://www.ithome.com/1/048/915.htm"},
+    {"ad": "MyDrivers (X500)", "url": "https://news.mydrivers.com/1/1176/1176719.htm"},
+    {"ad": "QbitAI", "url": "https://www.qbitai.com/2026/12/518942.html"}
+  ]
+}

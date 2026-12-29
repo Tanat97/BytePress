@@ -1,0 +1,23 @@
+{
+  "id": "anthropic-cihaz-yoxlama-cavab",
+  "tarix": "2026-12-29T07:58",
+  "movzu": "Süni intellekt",
+  "vaciblik": 7,
+  "basliq": "Anthropic Claude Desktop-dakı cihaz yoxlamasını izah edib: hesabların 10 faizindən azına toxunub",
+  "xulase": "Şirkətin dediyinə görə, test 15–27 dekabrda saxta hesabları tapmaq üçün aparılıb, söhbətlər və sənədlər oxunmayıb. Anthropic kodun lazım olandan geniş olduğunu etiraf edir və toplanan məlumatı silir.",
+  "metn": [
+    "Anthropic dünən yazdığımız cihaz yoxlaması barədə rəsmi izah verib. Şirkətin dediyinə görə, Claude Desktop-dakı test 15–27 dekabrda aparılıb və tətbiqi işlədən Free, Pro, Max və Ultra hesablarının 10 faizindən azını əhatə edib. Məqsəd kütləvi yaradılıb satılan saxta hesabları aşkarlamaq olub.",
+    "Toplanan məlumat cihaza görə dəyişir. Siyahıda göndərilməzdən əvvəl heşlənən (şifrəli izə çevrilən) cihaz identifikatorları, prosessor, yaddaş, qrafik kart və disk modeli, əməliyyat sisteminin versiyası, disk şifrələməsi və antivirusun vəziyyəti var. VPN və ya proksi, saat qurşağı, dil, ölkə, uzaqdan giriş, cihazı işəgötürənin və ya məktəbin idarə etməsi də bura daxildir. Şirkət deyir ki, söhbətlər, sənədlər və yazılan mətn oxunmayıb.",
+    "Anthropic kodun testə lazım olandan geniş olduğunu etiraf edir. Toplanan məlumat silinir, qanunla saxlanmalı olanlar istisnadır. iOS və Android tətbiqlərində də oxşar kod olub. O, söndürülüb və yeniləmələrlə silinəcək. Mobil testin tarixi və miqyası açıqlanmayıb.",
+    "Team və Enterprise planları, API və terminaldakı Claude Code testə düşməyib. İş kompüterində şəxsi planla işləyənlər isə düşə bilərdi."
+  ],
+  "niye": "İstifadəçi indi hansı məlumatın toplandığını şirkətin özündən öyrənir. Saxta hesablarla mübarizə başadüşüləndir, amma belə yoxlama barədə əvvəlcədən xəbər vermək etimad üçün daha yaxşı olardı.",
+  "qeyd": "Faktlar Anthropic-in öz açıqlamasına əsaslanır. Bu mətn Anthropic-in Claude modeli ilə hazırlanıb.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Claude_AI_logo.svg/960px-Claude_AI_logo.svg.png", "ad": "Anthropic, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Claude_AI_logo.svg", "logo": true},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Anthropic", "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"},
+    {"ad": "ITHome", "url": "https://www.ithome.com/1/048/978.htm"},
+    {"ad": "SecurityOnline", "url": "https://securityonline.info/claude-desktop-fraud-test-removed/"}
+  ]
+}

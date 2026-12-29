@@ -1,0 +1,25 @@
+{
+  "id": "cxmt-1260h-siyahi",
+  "tarix": "2026-12-29T02:15",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 8,
+  "basliq": "Pentaqon Çinin yaddaş çipi istehsalçısı CXMT-ni «hərbi şirkətlər» siyahısından çıxarır",
+  "xulase": "Qərarın əsası prosedurdur: məhkəmə oxşar işdə Pentaqonun şirkətə sübutları göstərmədiyini və cavab imkanı vermədiyini deyib. CXMT yenidən siyahıya salına bilər.",
+  "metn": [
+    "Pentaqon yaddaş çipi istehsalçısı CXMT-ni 1260H siyahısından çıxarır. ABŞ bu siyahıya «Çin hərbi şirkətləri» saydığı firmaları salır, CXMT 10 iyun 2026 tarixli siyahıda var idi. Qərarı müdafiə nazirinin müavini verib. Bildiriş 23 dekabr tarixlidir, 28 dekabrda açıqlanıb, rəsmi dərc günü isə 29 dekabrdır.",
+    "Səbəb başqa bir Çin şirkətinin, Hesai-nin məhkəmə işidir. Kolumbiya dairəsi Apellyasiya Məhkəməsi 18 avqustda qərara alıb ki, Pentaqon Hesai-yə məxfi olmayan sübutları göstərməli və cavab imkanı verməli idi, amma bunu etməyib. Yəni CXMT-nin çıxarılması onun hərbi əlaqəsi olmadığı demək deyil. Şirkət siyahıya qayıda bilər.",
+    "9to5Mac və TechTimes yazır ki, ixrac nəzarəti qaydaları dəyişmir. Fevralda da siyahının CXMT-siz variantı dərc olunmuş, amma tezliklə geri götürülmüşdü.",
+    "Engadget-in Counterpoint-ə istinadən yazdığına görə, CXMT dünyanın dördüncü DRAM (operativ yaddaş) istehsalçısıdır. Bazar payı 2026-cı ilin ikinci rübündə 10 faiz olub, bir il əvvəl isə 4 faiz idi. FT iyulda yazmışdı ki, Apple CXMT çiplərini sınaqdan keçirməyə başlayıb."
+  ],
+  "niye": "Siyahıdan çıxmaq CXMT ilə işləmək istəyən şirkətlər üçün reputasiya riskini azalda bilər. Amma qərar prosedura bağlı olduğundan bu rahatlıq müvəqqəti ola bilər.",
+  "qeyd": "İxrac nəzarətinin dəyişmədiyini nəşrlər yazır, bu, Pentaqonun açıqlaması deyil.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/CXMT_DDR5_SODIMM.png/960px-CXMT_DDR5_SODIMM.png", "ad": "Padgriffin, CC BY 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:CXMT_DDR5_SODIMM.png", "izah": "Arxiv fotosu: CXMT çipli DDR5 yaddaş modulu"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Federal Register", "url": "https://public-inspection.federalregister.gov/2026-26493.pdf"},
+    {"ad": "9to5Mac", "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/"},
+    {"ad": "Engadget", "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/"},
+    {"ad": "TechTimes", "url": "https://www.techtimes.com/articles/333087/20261228/pentagon-drops-chinese-chipmaker-cxmt-military-list-federal-chip-ban-still-names-it.htm"},
+    {"ad": "Caixin Global", "url": "https://www.caixinglobal.com/2026-02-16/pentagon-retracts-chinese-military-companies-list-twice-in-two-days-102415332.html"}
+  ]
+}
