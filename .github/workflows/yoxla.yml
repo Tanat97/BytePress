@@ -1,0 +1,24 @@
+# BytePress: xəbər fayllarını və skriptləri yoxlayır (heç nə dərc etmir).
+name: Yoxlama
+
+on:
+  push:
+    paths: ["xeberler/**", "*.ps1", "sablon/**", ".github/workflows/yoxla.yml"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  yoxla:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Xəbərləri yoxla (yayimla.ps1 -YalnizYoxla)
+        run: powershell.exe -NoProfile -ExecutionPolicy Bypass -File yayimla.ps1 -YalnizYoxla
+      - name: Növbəni və səhifəni sınaqla qur (heç nə göndərmir)
+        run: |
+          powershell.exe -NoProfile -ExecutionPolicy Bypass -File planla.ps1
+          powershell.exe -NoProfile -ExecutionPolicy Bypass -File yayimla.ps1
+          git status --short

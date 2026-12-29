@@ -4,7 +4,12 @@
 const SAHIB = "Tanat97", REPO = "zolaq", BUDAQ = "main", YER = "zolaq-admin-acar";
 const MOVZU = ["Süni intellekt", "Siyasət və çiplər", "İnvestorlar və müsahibələr", "Şirkətlər və startaplar", "İstifadəçi yenilikləri", "Trendlər"];
 const ETIBAR = ["iki mənbə", "rəsmi mənbə", "tək mənbə", "qeyri-rəsmi"];
-const SIRA = ["id", "tarix", "movzu", "basliq", "xulase", "metn", "niye", "qeyd", "video", "vaciblik", "sabit", "cixis", "sekil", "etibar", "menbeler"];
+const SIRA = ["id", "dil", "tarix", "movzu", "nov", "bal", "bal_izah", "vaciblik", "basliq", "xulase", "metn", "niye", "qeyd", "istinad", "seo", "ru", "video", "sabit", "cixis", "sekil", "etibar", "menbeler"];
+const NOV = ["Gadget və məhsullar", "Proqram yenilikləri", "AI modelləri və funksiyaları", "Startap investisiyaları", "Satınalmalar", "Maliyyə nəticələri", "Texnologiya iqtisadiyyatı", "Çip sənayesi", "Kibertəhlükəsizlik hadisələri", "Elmi araşdırmalar", "Şayiə və sızmalar", "Strateji investisiyalar"];
+const BAL = { texnoloji: 25, maraq: 20, aktual: 20, iqtisadi: 15, menbe: 15, innovasiya: 5 };
+const LAT = { а: "a", б: "b", в: "v", г: "g", д: "d", е: "e", ё: "e", ж: "zh", з: "z", и: "i", й: "y", к: "k", л: "l", м: "m", н: "n", о: "o", п: "p", р: "r", с: "s", т: "t", у: "u", ф: "f", х: "kh", ц: "ts", ч: "ch", ш: "sh", щ: "shch", ъ: "", ы: "y", ь: "", э: "e", ю: "yu", я: "ya" };
+const translit = s => [...s.toLowerCase()].map(c => LAT[c] ?? c).join("");
+const LINK = /\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g;
 const $ = i => document.getElementById(i);
 const baki = () => new Date(Date.now() + 144e5).toISOString().slice(0, 16);
 const yt = u => { const m = /^https:\/\/(?:(?:www\.|m\.)?youtube\.com\/(?:watch\?v=|live\/)|youtu\.be\/)([\w-]{11})/.exec(u || ""); return m && m[1]; };
@@ -98,7 +103,7 @@ const sekilGoster = () => {
   const u = yuk ? yuk.goster : sekil?.url || kadr({ video: { url: $("vurl").value.trim() } });
   $("sk").hidden = !u; if (u) $("sk").src = u; else $("sk").removeAttribute("src");
   $("sk").style.objectFit = !yuk && sekil?.logo ? "contain" : "";
-  $("skq").textContent = yuk || sekil ? "Seçilmiş şəkil" : u ? "Videonun kadrı göstəriləcək" : "Şəkil seçilməyib. Şəkilsiz xəbər yayımlanmır.";
+  $("skq").textContent = yuk || sekil ? "Seçilmiş şəkil" : u ? "Videonun kadrı göstəriləcək" : "Şəkil seçilməyib: saytda mövzunun standart illüstrasiyası göstəriləcək.";
   $("sksil").hidden = !(yuk || sekil);
 };
 function ac(f) {
@@ -114,9 +119,18 @@ function ac(f) {
   $("cixis").value = x.cixis > t ? x.cixis : ""; $("cixv").hidden = true;
   $("menbe").replaceChildren(); (x.menbeler?.length ? x.menbeler : [{}]).forEach(menbe);
   $("skad").value = x.sekil?.ad || ""; $("skiz").value = x.sekil?.izah || ""; $("fayl").value = ""; $("cs").value = ""; $("tapilan").replaceChildren();
+  const r = x.ru || {}, so = x.seo || {}, rs = r.seo || {};
+  $("istinad").value = x.istinad || ""; $("nov").value = x.nov || "";
+  for (const k of ["basliq", "xulase", "niye", "qeyd", "istinad"]) $("ru_" + k).value = r[k] || "";
+  $("ru_metn").value = (r.metn || []).join("\n\n");
+  for (const k of Object.keys(BAL)) $("b_" + k).value = x.bal_izah?.[k] ?? "";
+  $("s_basliq").value = so.basliq || ""; $("s_tesvir").value = so.tesvir || ""; $("s_acar").value = (so.acar_sozler || []).join(", "); $("s_alt").value = so.alt || "";
+  $("rs_basliq").value = rs.basliq || ""; $("rs_tesvir").value = rs.tesvir || ""; $("rs_acar").value = (rs.acar_sozler || []).join(", "); $("rs_alt").value = rs.alt || ""; $("rs_slug").value = rs.slug || "";
+  balcem();
   $("sil").hidden = !f; $("yaz").textContent = f ? "Yadda saxla" : "Yayımla"; sekilGoster(); goster("forma");
 }
-const slug = s => { let r = kicik(s).replace(/[^a-z0-9]+/g, "-").replace(/^-+/, "").slice(0, 50).replace(/-+$/, "") || "xeber"; if (["lent", "haqqinda"].includes(r)) r += "-xeber"; const e = r; for (let i = 2; X.some(f => f.x.id === r); i++) r = e + "-" + i; return r; };
+const balcem = () => { const v = Object.keys(BAL).map(k => $("b_" + k).value); $("balcem").textContent = v.every(a => a !== "") ? "Cəmi: " + v.reduce((a, b) => a + Number(b), 0) + " / 100" : "Cəmi: altı meyarın hamısını doldurun"; };
+const slug = s => { let r = kicik(s).replace(/[^a-z0-9]+/g, "-").replace(/^-+/, "").slice(0, 50).replace(/-+$/, "") || "xeber"; if (["lent", "haqqinda", "ru"].includes(r)) r += "-xeber"; const e = r; for (let i = 2; X.some(f => f.x.id === r); i++) r = e + "-" + i; return r; };
 function yig() {
   const x = cari ? JSON.parse(JSON.stringify(cari.x)) : {}, E = [], v = k => $(k).value.trim(), t = baki();
   for (const [k, a] of [["basliq", "Başlıq"], ["xulase", "Qısa məzmun"], ["niye", "«Niyə vacibdir»"]]) { x[k] = v(k).replace(/\s+/g, " "); if (!x[k]) E.push(a + " boşdur."); }
@@ -139,12 +153,46 @@ function yig() {
     const s = x.menbeler[0] && X.find(f => f !== cari && f.x.menbeler?.[0]?.url === x.menbeler[0].url); if (s) E.push("Birinci mənbə bu xəbərdə artıq var: " + s.x.basliq);
   }
   if (!cari) x.id = slug(x.basliq);
+  // iki dil: yeni xəbər, artıq iki dilli xəbər və ya rus hissəsi doldurulubsa, bütün sahələr məcburidir
+  const ruV = ["basliq", "xulase", "metn", "niye", "qeyd", "istinad"].some(k => v("ru_" + k));
+  if (!cari || cari.x.dil || ruV) {
+    const ad1 = { basliq: "Rus başlığı", xulase: "Rus qısa məzmunu", niye: "Rus «Почему это важно»", istinad: "Rus istinad cümləsi" }, r = { ...(x.ru || {}) };
+    for (const k of Object.keys(ad1)) { r[k] = v("ru_" + k).replace(/\s+/g, " "); if (!r[k]) E.push(ad1[k] + " boşdur."); }
+    r.metn = $("ru_metn").value.split(/\n\s*\n/).map(p => p.replace(/\s+/g, " ").trim()).filter(Boolean);
+    if (r.metn.length < 2) E.push("Rus mətnində ən azı iki abzas olmalıdır.");
+    if (v("ru_qeyd")) r.qeyd = v("ru_qeyd"); else delete r.qeyd;
+    x.istinad = v("istinad").replace(/\s+/g, " "); if (!x.istinad) E.push("İstinad cümləsi (AZ) boşdur.");
+    const m0 = x.menbeler[0]?.url;
+    for (const [d, s] of [["AZ", x.istinad], ["RU", r.istinad]]) {
+      const L = [...(s || "").matchAll(LINK)];
+      if (s && L.length !== 1) E.push(`İstinad cümləsində (${d}) bir link olmalıdır: [Ad](https://...).`);
+      else if (s && L[0][2] !== m0) E.push(`İstinad cümləsindəki link (${d}) «Mənbələr»dəki birinci link ilə eyni olmalıdır.`);
+    }
+    if (!x.menbeler.length) E.push("Ən azı bir mənbə yazın.");
+    x.nov = v("nov"); if (!x.nov) E.push("Xəbər növünü seçin.");
+    const bi = {}; let cem = 0;
+    for (const [k, mx] of Object.entries(BAL)) { const b = Number(v("b_" + k)); if (v("b_" + k) === "" || !Number.isInteger(b) || b < 0 || b > mx) E.push(`Bal «${k}» 0 ilə ${mx} arasında tam ədəd olmalıdır.`); else { bi[k] = b; cem += b; } }
+    x.bal_izah = bi; x.bal = cem; x.vaciblik = Math.min(10, Math.max(1, Math.round(cem / 10)));
+    if (bi.menbe < 10) E.push("Mənbə etibarlılığı 10-dan azdır: bu xəbər yayımlanmır.");
+    const kw = s => s.split(",").map(a => a.trim()).filter(Boolean);
+    const kes = (s, n) => s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : s;
+    x.seo = { basliq: v("s_basliq") || kes(x.basliq, 60), tesvir: v("s_tesvir") || kes(x.xulase, 160), slug: x.id, acar_sozler: kw(v("s_acar")), alt: v("s_alt") };
+    const rsl = v("rs_slug") || translit(r.basliq).replace(/[^a-z0-9]+/g, "-").replace(/^-+/, "").slice(0, 60).replace(/-+$/, "");
+    r.seo = { basliq: v("rs_basliq") || kes(r.basliq, 60), tesvir: v("rs_tesvir") || kes(r.xulase, 160), slug: rsl, acar_sozler: kw(v("rs_acar")), alt: v("rs_alt") };
+    for (const [d, o] of [["AZ", x.seo], ["RU", r.seo]]) {
+      if (o.tesvir.length < 50) E.push(`Meta təsvir (${d}) ən azı 50 simvol olmalıdır.`);
+      if (o.acar_sozler.length < 3 || o.acar_sozler.length > 10) E.push(`Açar sözlər (${d}): 3–8 söz yazın, vergüllə.`);
+      if (!o.alt) E.push(`ALT mətni (${d}) boşdur. Şəkil yoxdursa, illüstrasiyanı təsvir edin.`);
+    }
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(rsl)) E.push("RU slug yalnız a-z, 0-9 və defisdən ibarət olmalıdır.");
+    else if (X.some(f => f !== cari && f.x.ru?.seo?.slug === rsl)) E.push("Bu RU slug başqa xəbərdə var.");
+    x.ru = r; x.dil = ["az", "ru"];
+  }
   let fs = null;
   if (yuk) { fs = { yol: `sekiller/${x.id}-${Date.now().toString(36)}.jpg`, b64: yuk.b64 }; x.sekil = { url: fs.yol, ad: v("skad") }; }
   else if (sekil) x.sekil = { ...sekil, ad: v("skad") }; else delete x.sekil;
   if (x.sekil) { if (v("skiz")) x.sekil.izah = v("skiz"); else delete x.sekil.izah; }
   if (x.sekil && !x.sekil.ad) E.push("Fotonun müəllifini və ya mənbəyini yazın.");
-  if (!x.sekil && !yt(x.video?.url)) E.push("Şəkil seçin. Şəkilsiz xəbər yayımlanmır.");
   if (E.length) throw new Error(E.join("\n"));
   const o = {}; for (const k of [...SIRA, ...Object.keys(x)]) if (x[k] !== undefined) o[k] = x[k];
   return { fayl: cari ? cari.fayl : `${x.tarix.slice(0, 10)}-${x.id}.json`, xam: JSON.stringify(o, null, 2) + "\n", evvel: cari ? cari.xam : null, sekil: fs, basliq: x.basliq };
@@ -208,7 +256,8 @@ $("cs").onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); $("cb").
 $("forma").onsubmit = e => { e.preventDefault(); is($("yaz"), async () => { const d = yig(); await gonder(d); siyahi(); goster("lent"); mesaj("Yadda saxlandı. Sayt bir-iki dəqiqəyə yenilənəcək."); }); };
 $("sil").onclick = () => { if (!confirm(`«${cari.x.basliq}» saytdan silinsin?`)) return; is($("sil"), async () => { await gonder({ fayl: cari.fayl, xam: null, evvel: cari.xam, basliq: "silindi: " + cari.x.basliq }); siyahi(); goster("lent"); mesaj("Xəbər silindi. Sayt bir-iki dəqiqəyə yenilənəcək."); }); };
 
-$("movzu").append(...MOVZU.map(m => el("option", { textContent: m }))); $("etibar").append(...ETIBAR.map(m => el("option", { textContent: m })));
+$("movzu").append(...MOVZU.map(m => el("option", { textContent: m }))); $("nov").append(...NOV.map(m => el("option", { textContent: m })));
+for (const k of Object.keys(BAL)) $("b_" + k).oninput = balcem; $("etibar").append(...ETIBAR.map(m => el("option", { textContent: m })));
 acar = sessionStorage.getItem(YER) || localStorage.getItem(YER) || "";
 if (acar) gir().catch(e => { mesaj(e.message, true); if (e.cixis) cixis(); });
 })();

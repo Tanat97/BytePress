@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BYTEPRESS.AZ texnologiya xəbərləri</title>
-<meta name="description" content="Azərbaycan dilində texnologiya xəbərləri: süni intellekt, çiplər, startaplar, investor müsahibələri, istifadəçi yenilikləri və trendlər.">
+<title>BYTEPRESS.AZ: texnologiyanın nəbzi</title>
+<meta name="description" id="metad" content="BytePress: Azərbaycan və rus dillərində texnologiya xəbərləri. Süni intellekt, çiplər, startaplar, investisiyalar, kibertəhlükəsizlik və yeni məhsullar.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400;500;600&display=swap">
 <style>
 :root{color-scheme:light;--ink:#2d2540;--soft:#645b78;--line:#e6e0ee;--bg:#fff;--hero:#e9e0f8;--ai:#cdbdf2;--chip:#ffc9b5;--inv:#ffe39a;--co:#b5dcf5;--use:#bfe8d6;--trend:#fbc7de}
@@ -19,6 +19,12 @@ header{background:var(--hero)}
 .ust{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:18px 12px}
 .logo{display:flex;align-items:center;gap:10px;min-height:44px;white-space:nowrap;font:600 28px/1 "Inter Tight",Inter,sans-serif;text-decoration:none}
 .logo svg{width:34px;height:34px;flex:none}
+.sag{display:flex;align-items:center;gap:12px}
+.dil{display:flex;flex:none;border:1px solid #b9afc9;border-radius:22px;background:#fff;padding:3px}
+.dil button{min-width:44px;min-height:36px;border:0;border-radius:18px;background:none;cursor:pointer;font-weight:600;font-size:14px}
+.dil button[aria-pressed=true]{background:var(--ink);color:#fff}
+.istinad a{text-decoration-thickness:1.5px;text-underline-offset:3px}
+.m i{font-style:normal;font-weight:600;border:1px solid #b9afc9;border-radius:6px;padding:1px 6px;font-size:12px}
 #axtar{width:min(300px,50vw);height:44px;padding:0 16px;border:1px solid #b9afc9;border-radius:22px;background:#fff;font-size:16px}
 nav{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
@@ -66,40 +72,52 @@ footer{background:var(--hero);margin-top:64px;padding-block:40px}
 footer .wrap{display:grid;grid-template-columns:1fr 2fr;gap:20px 48px}
 footer h2{font-size:24px}footer p{margin:0 0 12px;max-width:68ch;font-size:15px}
 @media(max-width:940px){.tor{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}.bas{grid-template-columns:1fr}}
-@media(max-width:580px){.tor{grid-template-columns:1fr}.bas{padding-bottom:28px}footer .wrap{grid-template-columns:1fr}.logo{font-size:24px}.ust{flex-wrap:wrap;gap:12px}#axtar{width:100%}nav{gap:22px}article{font-size:17px}}
+@media(max-width:580px){.tor{grid-template-columns:1fr}.bas{padding-bottom:28px}footer .wrap{grid-template-columns:1fr}.logo{font-size:24px}.ust{flex-wrap:wrap;gap:12px}.sag{width:100%}#axtar{width:auto;flex:1}nav{gap:22px}article{font-size:17px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-<div class="ust"><a class="logo" href="#lent"><svg viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="6" rx="3" fill="#a58be4"/><rect y="8" width="22" height="6" rx="3" fill="#ff9f7f"/><rect y="16" width="27" height="6" rx="3" fill="#f5c542"/><rect y="24" width="16" height="6" rx="3" fill="#6bb6e6"/></svg>BYTEPRESS.AZ</a><input id="axtar" type="search" placeholder="Xəbər axtar" aria-label="Xəbər axtar"></div>
+<div class="ust"><a class="logo" href="#lent"><svg viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="6" rx="3" fill="#a58be4"/><rect y="8" width="22" height="6" rx="3" fill="#ff9f7f"/><rect y="16" width="27" height="6" rx="3" fill="#f5c542"/><rect y="24" width="16" height="6" rx="3" fill="#6bb6e6"/></svg>BYTEPRESS.AZ</a><div class="sag"><input id="axtar" type="search" placeholder="Xəbər axtar" aria-label="Xəbər axtar"><div class="dil" role="group" aria-label="Dil / Язык"><button type="button" data-dil="az" lang="az">AZ</button><button type="button" data-dil="ru" lang="ru">RU</button></div></div></div>
 <nav id="nav" aria-label="Mövzular"></nav>
 </div></header>
 <main>
-<div id="lentv" class="wrap"><div class="alt"><button type="button" id="sira"></button></div><div class="tor" id="lent"></div><button type="button" class="kohne" id="kohne" hidden>Daha köhnə xəbərləri göstər</button></div>
+<div id="lentv" class="wrap"><div class="alt"><button type="button" id="sira"></button></div><div class="tor" id="lent"></div><button type="button" class="kohne" id="kohne" hidden></button></div>
 <div id="yaziv" hidden><article id="yazi"></article><section class="wrap oxsar" id="oxsar"></section></div>
 </main>
-<footer id="haqqinda"><div class="wrap"><h2>Necə işləyirik</h2><div>
-<p>Xəbərləri süni intellekt agentləri gündə dörd dəfə dünya mediasından tapır, mənbələri tutuşdurur və azərbaycanca yenidən yazır. Bu, sözbəsöz tərcümə deyil: faktlar mənbədən, cümlələr bizdəndir.</p>
-<p>«İki mənbə» ən azı iki ayrı nəşri, «rəsmi mənbə» şirkətin öz açıqlamasını, «tək mənbə» isə hələ bir nəşrdə gördüyümüz xəbəri bildirir. «Qeyri-rəsmi» nişanı trendlər, sızmalar və şayiələr üçündür: onları ayrıca yoxlamırıq, ona görə ehtiyatla oxuyun.</p>
-<p>Şəkillər açıq lisenziyalı fotolar və video kadrlarıdır. Fotolar mövzunu təsvir edir, hadisənin özünü göstərməyə bilər. Saatlar Bakı vaxtı ilə xəbərin saytımızda çıxdığı vaxtdır, mənbənin tarixi xəbərin içində yazılır. Buradakı heç nə investisiya tövsiyəsi deyil.</p>
-</div></div></footer>
+<footer id="haqqinda"><div class="wrap"><h2 id="fh"></h2><div id="fm"></div></div></footer>
 <script>/*XEBERLER*/</script>
 <script>
 {
 const $=i=>document.getElementById(i),HAMI=window.XEBERLER||[];let X=[];
+// dil: "az" və ya "ru". Köhnə xəbərlərdə yalnız AZ mətn var ("dil" sahəsi yoxdur)
+let L=localStorage.getItem("bp-dil")==="ru"?"ru":"az";
 const R={"Süni intellekt":"ai","Siyasət və çiplər":"chip","İnvestorlar və müsahibələr":"inv","Şirkətlər və startaplar":"co","İstifadəçi yenilikləri":"use","Trendlər":"trend"};
-const AY="yanvar fevral mart aprel may iyun iyul avqust sentyabr oktyabr noyabr dekabr".split(" ");
+const S={
+az:{ay:"yanvar fevral mart aprel may iyun iyul avqust sentyabr oktyabr noyabr dekabr",hami:"Bütün xəbərlər",vid:"Videolar",yeni:"Əvvəl yenilər",kohn:"Əvvəl köhnələr",daha:"Daha köhnə xəbərləri göstər",axtar:"Xəbər axtar",gun:"Günün əsas xəbəri",gunq:": günün əsas xəbəri",tez:"Yeni",qr:"qeyri-rəsmi",menbede:"mənbədə: ",niye:"Niyə vacibdir",menbe:"Mənbələr",diger:"Digər mənbələr",harada:"Harada gördük",oxsar:"Digər xəbərlər",foto:"Foto",loqo:"Loqo",kadr:"Kadr: YouTube, ",ill:"İllüstrasiya: BYTEPRESS.AZ",bax:"Videoya bax, ",bos:"Bu axtarışa uyğun xəbər yoxdur. Başqa söz və ya mövzu seçin.",nav:"Mövzular",azq:"",title:"BYTEPRESS.AZ: texnologiyanın nəbzi",desc:"BytePress: Azərbaycan və rus dillərində texnologiya xəbərləri. Süni intellekt, çiplər, startaplar, investisiyalar, kibertəhlükəsizlik və yeni məhsullar.",
+ et:{"iki mənbə":"iki mənbə","rəsmi mənbə":"rəsmi mənbə","tək mənbə":"tək mənbə","qeyri-rəsmi":"qeyri-rəsmi"},
+ fh:"Necə işləyirik",fm:["BytePress texnologiya xəbərləri saytıdır. Sloqanımız: texnologiyanın nəbzi. Süni intellekt, texnologiya şirkətləri, startaplar və investisiyalar, çip sənayesi, kibertəhlükəsizlik, yeni cihazlar və elmi-texnoloji araşdırmalar haqqında yazırıq.","Xəbərləri süni intellekt agentləri dünya mediasından tapır, 100 ballıq sistemlə qiymətləndirir, mənbələri tutuşdurur və Azərbaycan və rus dillərində ayrıca yazır. Bu, sözbəsöz tərcümə deyil: faktlar mənbədən, cümlələr bizdəndir. Mənbəsi yoxlanmayan xəbər dərc olunmur.","«İki mənbə» ən azı iki ayrı nəşri, «rəsmi mənbə» şirkətin öz açıqlamasını, «tək mənbə» bir etibarlı nəşri, «qeyri-rəsmi» isə etibarlı nəşrin yazdığı sızma və ya şayiəni bildirir. Şəkillər açıq lisenziyalı fotolar, video kadrları və ya mövzu illüstrasiyalarıdır. Saatlar Bakı vaxtı ilə xəbərin saytımızda çıxdığı vaxtdır. Buradakı heç nə investisiya tövsiyəsi deyil."]},
+ru:{ay:"января февраля марта апреля мая июня июля августа сентября октября ноября декабря",hami:"Все новости",vid:"Видео",yeni:"Сначала новые",kohn:"Сначала старые",daha:"Показать более старые новости",axtar:"Поиск новостей",gun:"Главная новость дня",gunq:": главная новость дня",tez:"Новое",qr:"неофициально",menbede:"в источнике: ",niye:"Почему это важно",menbe:"Источники",diger:"Другие источники",harada:"Где мы это увидели",oxsar:"Другие новости",foto:"Фото",loqo:"Логотип",kadr:"Кадр: YouTube, ",ill:"Иллюстрация: BYTEPRESS.AZ",bax:"Смотреть видео, ",bos:"По этому запросу ничего не найдено. Попробуйте другое слово или рубрику.",nav:"Рубрики",azq:"на азербайджанском",title:"BYTEPRESS.AZ: пульс технологий",desc:"BytePress: новости технологий на азербайджанском и русском языках. Искусственный интеллект, чипы, стартапы, инвестиции, кибербезопасность и новые устройства.",
+ et:{"iki mənbə":"два источника","rəsmi mənbə":"официальный источник","tək mənbə":"один источник","qeyri-rəsmi":"неофициально"},
+ fh:"Как мы работаем",fm:["BytePress — сайт новостей технологий. Наш слоган: пульс технологий. Мы пишем об искусственном интеллекте, технологических компаниях, стартапах и инвестициях, индустрии чипов, кибербезопасности, новых устройствах и научно-технических исследованиях.","Новости находят агенты на базе искусственного интеллекта: они отбирают материалы по 100-балльной системе, сверяют источники и отдельно пишут тексты на азербайджанском и русском языках. Это не дословный перевод: факты взяты из источников, формулировки наши. Новости без проверенного источника не публикуются.","«Два источника» означает минимум два независимых издания, «официальный источник» — заявление самой компании, «один источник» — одно надёжное издание, «неофициально» — утечку или слух, о которых написало надёжное издание. Фото взяты из открытых лицензий, кадров видео или тематических иллюстраций. Время указано по Баку и означает момент публикации у нас. Ничто здесь не является инвестиционной рекомендацией. Старые материалы доступны только на азербайджанском."]}};
+const MR={"Süni intellekt":"Искусственный интеллект","Siyasət və çiplər":"Политика и чипы","İnvestorlar və müsahibələr":"Инвесторы и интервью","Şirkətlər və startaplar":"Компании и стартапы","İstifadəçi yenilikləri":"Новинки для пользователей","Trendlər":"Тренды"};
+const t=k=>S[L][k];
+const ru=x=>L==="ru"&&x.ru?x.ru:null,T=(x,k)=>(ru(x)||x)[k],az1=x=>L==="ru"&&!x.ru;
+const ad=m=>L==="ru"?MR[m]||m:m;
 const e=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
 const url=u=>/^(https:\/\/|sekiller\/[a-z0-9-]+\.jpg$)/.test(u)?e(u):"#lent",host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch{return""}};
-const vaxt=t=>{const[y,m,d]=t.slice(0,10).split("-").map(Number);return d+" "+AY[m-1]+(t.length>10?", "+t.slice(11,16):"")};
+// istinad cümləsi: yalnız bir link, [Ad](https://...) yazılışı ilə
+const ist=s=>e(s).replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/,(_,a,u)=>`<a href="${url(u.replace(/&#38;/g,"&"))}" target="_blank" rel="noopener">${a}</a>`);
+const vaxt=v=>{const[y,m,d]=v.slice(0,10).split("-").map(Number);return d+" "+t("ay").split(" ")[m-1]+(v.length>10?", "+v.slice(11,16):"")};
 // sıra və kartdakı vaxt: xəbərin saytda çıxdığı vaxt; növbə sistemindən əvvəlki xəbərlərdə mənbənin tarixi
 const cx=x=>x.cixis>"2026-12-23T09:00"?x.cixis:x.tarix,acar=x=>cx(x).length>10?cx(x):cx(x)+"T00",mv=x=>R[x.movzu]||"ai",c=x=>`--c:var(--${mv(x)})`;
-const kicik=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i").replace(/ə/g,"e");
+const kicik=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i").replace(/ə/g,"e").replace(/ё/g,"е");
 // Bakı vaxtı ilə yyyy-MM-ddTHH:mm; "cixis" vaxtı çatmayan xəbər hələ göstərilmir
 const baki=(ferq=0)=>new Date(Date.now()+144e5-ferq).toISOString().slice(0,16);
 HAMI.sort((a,b)=>acar(a)<acar(b)?-1:acar(a)>acar(b)?1:0);
-// şəkli olmayan xəbər üçün mövzu illüstrasiyası
+// linklər: AZ #<id>, RU #ru/<rus slug>; yalnız AZ olan xəbər RU-da #ru/<id>
+const lentH=()=>L==="ru"?"#ru":"#lent",link=x=>L==="ru"?"#ru/"+(x.ru?.seo?.slug||x.id):"#"+x.id;
+// şəkli olmayan xəbər üçün mövzu illüstrasiyası (saytın standart şəkli)
 const FON={ai:"#cdbdf2",chip:"#ffc9b5",inv:"#ffe39a",co:"#b5dcf5",use:"#bfe8d6",trend:"#fbc7de"},TUND={ai:"#a58be4",chip:"#ff9f7f",inv:"#f0bd3a",co:"#6bb6e6",use:"#74c5a1",trend:"#ef8bb6"};
 const ill=m=>{const t=TUND[m],i='#2d2540',w='#fff',F={
 ai:`<circle cx="160" cy="92" r="46" fill="${w}"/><path d="M160 58c5 24 10 29 34 34-24 5-29 10-34 34-5-24-10-29-34-34 24-5 29-10 34-34z" fill="${i}"/><g fill="${t}"><circle cx="66" cy="52" r="15"/><circle cx="252" cy="46" r="20"/><circle cx="248" cy="140" r="13"/><circle cx="74" cy="138" r="20"/></g><path d="M80 60l38 18M232 54l-30 18M236 134l-34-18M92 130l28-16" stroke="${i}" stroke-width="4"/>`,
@@ -110,44 +128,67 @@ use:`<rect x="118" y="18" width="84" height="150" rx="16" fill="${i}"/><rect x="
 trend:`<path d="M52 136l62-52 40 30 96-78" stroke="${i}" stroke-width="13" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M212 28h46v46" stroke="${i}" stroke-width="13" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g fill="${t}"><circle cx="62" cy="58" r="18"/><circle cx="250" cy="130" r="24"/></g>`};
 return`<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="180" fill="${FON[m]}"/>${F[m]}</svg>`};
 const yt=u=>{const m=/(?:youtube\.com\/(?:watch\?v=|live\/)|youtu\.be\/)([\w-]{11})/.exec(u||"");return m&&m[1]};
+const alt=x=>(ru(x)||x).seo?.alt||"";
 const sekil=(x,boyuk)=>{const v=x.video&&yt(x.video.url),s=x.sekil?x.sekil.url:v?`https://i.ytimg.com/vi/${v}/hqdefault.jpg`:"";
- return`<span class="sekil${x.sekil?.logo?" lg":""}" data-m="${mv(x)}">${s?`<img src="${url(s)}" alt="" ${boyuk?"":'loading="lazy"'} referrerpolicy="no-referrer">`:ill(mv(x))}${x.video&&!boyuk?'<span class="oyna"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 1l14 8-14 8z" fill="#2d2540"/></svg></span>':""}</span>`};
+ return`<span class="sekil${x.sekil?.logo?" lg":""}" data-m="${mv(x)}">${s?`<img src="${url(s)}" alt="${e(alt(x))}" ${boyuk?"":'loading="lazy"'} referrerpolicy="no-referrer">`:ill(mv(x))}${x.video&&!boyuk?'<span class="oyna"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 1l14 8-14 8z" fill="#2d2540"/></svg></span>':""}</span>`};
 document.addEventListener("error",v=>{const p=v.target.parentElement;if(v.target.tagName==="IMG"&&p?.dataset.m)v.target.outerHTML=ill(p.dataset.m)},true);
-const kart=(x,bas)=>`<a class="kart${bas?" bas":""}" href="#${e(x.id)}" style="${c(x)}">${sekil(x,bas&&!x.video)}<div>${bas?`<p class="gx">${cx(x).slice(0,10)===baki().slice(0,10)?"Günün əsas xəbəri":vaxt(cx(x).slice(0,10))+": günün əsas xəbəri"}</p>`:""}<div class="m"><b>${e(x.movzu)}</b><span>${vaxt(cx(x))}</span>${x.cixis>baki(36e5)?"<em>Yeni</em>":""}${x.etibar==="qeyri-rəsmi"?"<span>qeyri-rəsmi</span>":""}</div><h3>${e(x.basliq)}</h3>${bas?`<p>${e(x.xulase)}</p>`:""}</div></a>`;
+const azn=x=>az1(x)?`<i lang="az">AZ</i><span>${t("azq")}</span>`:"";
+const kart=(x,bas)=>`<a class="kart${bas?" bas":""}" href="${e(link(x))}" style="${c(x)}"${az1(x)?' lang="az"':""}>${sekil(x,bas&&!x.video)}<div>${bas?`<p class="gx">${cx(x).slice(0,10)===baki().slice(0,10)?t("gun"):vaxt(cx(x).slice(0,10))+t("gunq")}</p>`:""}<div class="m"><b>${e(ad(x.movzu))}</b><span>${vaxt(cx(x))}</span>${x.cixis>baki(36e5)?`<em>${t("tez")}</em>`:""}${x.etibar==="qeyri-rəsmi"?`<span>${t("qr")}</span>`:""}${azn(x)}</div><h3>${e(T(x,"basliq"))}</h3>${bas?`<p>${e(T(x,"xulase"))}</p>`:""}</div></a>`;
 let arxiv=false,movzu="",vid=false,tez=true,q="";
 const hedd=()=>new Date(Date.parse(cx(X[X.length-1]).slice(0,10)+"T00:00Z")-3*864e5).toISOString().slice(0,10);
-$("nav").innerHTML=["",...Object.keys(R)].map(m=>`<button type="button" data-n="${e(m)}">${m?e(m):"Bütün xəbərlər"}</button>`).join("")+'<button type="button" id="vid">Videolar</button>';
+// dilə bağlı sabit mətnlər
+const cevir=()=>{document.documentElement.lang=L;
+ document.querySelectorAll("[data-dil]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.dil===L));
+ $("nav").setAttribute("aria-label",t("nav"));
+ $("nav").innerHTML=["",...Object.keys(R)].map(m=>`<button type="button" data-n="${e(m)}">${m?e(ad(m)):t("hami")}</button>`).join("")+`<button type="button" id="vid">${t("vid")}</button>`;
+ $("axtar").placeholder=t("axtar");$("axtar").setAttribute("aria-label",t("axtar"));$("kohne").textContent=t("daha");
+ $("fh").textContent=t("fh");$("fm").innerHTML=t("fm").map(p=>`<p>${e(p)}</p>`).join("")};
 const lent=()=>{
  document.querySelectorAll("[data-n]").forEach(b=>b.setAttribute("aria-pressed",!vid&&b.dataset.n===movzu));
  $("vid").setAttribute("aria-pressed",vid);
- $("sira").textContent=tez?"Əvvəl yenilər":"Əvvəl köhnələr";
- let L=X.filter(x=>(arxiv||q||cx(x)>=hedd())&&(!movzu||x.movzu===movzu)&&(!vid||x.video)&&(!q||kicik([x.basliq,x.xulase,...x.metn].join(" ")).includes(q)));
+ $("sira").textContent=tez?t("yeni"):t("kohn");
+ let Y=X.filter(x=>(arxiv||q||cx(x)>=hedd())&&(!movzu||x.movzu===movzu)&&(!vid||x.video)&&(!q||kicik([x.basliq,x.xulase,...x.metn,...(x.ru?[x.ru.basliq,x.ru.xulase,...x.ru.metn]:[])].join(" ")).includes(q)));
  // böyük kart: siyahıdakı son günün ən vacib xəbəri, bal bərabərdirsə, ən təzəsi
- const son=L.length&&cx(L[L.length-1]).slice(0,10),bal=x=>x.vaciblik||5;
- const esas=q||!L.length?null:L.filter(x=>cx(x).slice(0,10)===son).reduce((a,b)=>bal(b)>=bal(a)?b:a);
- L=L.filter(x=>x!==esas);if(tez)L.reverse();
- $("lent").innerHTML=((esas?kart(esas,true):"")+L.map(x=>kart(x)).join(""))||'<p class="bos">Bu axtarışa uyğun xəbər yoxdur. Başqa söz və ya mövzu seçin.</p>';
+ const son=Y.length&&cx(Y[Y.length-1]).slice(0,10),bal=x=>x.bal??(x.vaciblik||5)*10;
+ const esas=q||!Y.length?null:Y.filter(x=>cx(x).slice(0,10)===son).reduce((a,b)=>bal(b)>=bal(a)?b:a);
+ Y=Y.filter(x=>x!==esas);if(tez)Y.reverse();
+ $("lent").innerHTML=((esas?kart(esas,true):"")+Y.map(x=>kart(x)).join(""))||`<p class="bos">${t("bos")}</p>`;
  $("kohne").hidden=arxiv||!!q||!X.some(x=>cx(x)<hedd())};
-const yazi=x=>{const v=x.video&&yt(x.video.url);
- $("yaziv").style.cssText=c(x);
- $("yazi").innerHTML=`<a class="geri" href="#lent">Bütün xəbərlər</a><div class="m"><b>${e(x.movzu)}</b><span>${vaxt(cx(x))}</span>${cx(x)!==x.tarix?`<span>mənbədə: ${vaxt(x.tarix)}</span>`:""}<span>${e(x.etibar)}</span></div><h1 tabindex="-1">${e(x.basliq)}</h1><p class="lid">${e(x.xulase)}</p>${sekil(x,true)}<p class="kredit">${x.sekil?`${x.sekil.izah?e(x.sekil.izah)+". ":""}${x.sekil.logo?"Loqo":"Foto"}: ${x.sekil.sehife?`<a href="${url(x.sekil.sehife)}" target="_blank" rel="noopener">${e(x.sekil.ad)}</a>`:e(x.sekil.ad)}`:v?"Kadr: YouTube, "+e(x.video.ad):"İllüstrasiya: BYTEPRESS.AZ"}</p>${x.metn.map(p=>`<p>${e(p)}</p>`).join("")}${x.video?`<a class="video" href="${url(x.video.url)}" target="_blank" rel="noopener"><svg viewBox="0 0 76 56" aria-hidden="true"><rect width="76" height="56" rx="14" style="fill:var(--c)"/><path d="M31 17v22l18-11z" fill="#2d2540"/></svg><div><b>${e(x.video.ad)}</b><span>Videoya bax, ${e(host(x.video.url))}</span></div></a>`:""}<div class="niye"><h2>Niyə vacibdir</h2><p>${e(x.niye)}</p></div>${x.qeyd?`<p class="qeyd">${e(x.qeyd)}</p>`:""}${x.menbeler?.length?`<div class="menbe"><h2>${x.etibar==="qeyri-rəsmi"?"Harada gördük":"Mənbələr"}</h2><ul>${x.menbeler.map(m=>`<li><a href="${url(m.url)}" target="_blank" rel="noopener">${e(m.ad)} <span>${e(host(m.url))}</span></a></li>`).join("")}</ul></div>`:""}`;
+const yazi=x=>{const v=x.video&&yt(x.video.url),r=ru(x),M=x.istinad?(x.menbeler||[]).slice(1):x.menbeler||[];
+ $("yaziv").style.cssText=c(x);$("yazi").lang=r||L==="az"?L:"az";
+ $("yazi").innerHTML=`<a class="geri" href="${lentH()}">${t("hami")}</a><div class="m"><b>${e(ad(x.movzu))}</b><span>${vaxt(cx(x))}</span>${cx(x)!==x.tarix?`<span>${t("menbede")}${vaxt(x.tarix)}</span>`:""}<span>${e(t("et")[x.etibar]||x.etibar)}</span>${azn(x)}</div><h1 tabindex="-1">${e(T(x,"basliq"))}</h1><p class="lid">${e(T(x,"xulase"))}</p>${sekil(x,true)}<p class="kredit">${x.sekil?`${x.sekil.izah&&!r?e(x.sekil.izah)+". ":""}${x.sekil.logo?t("loqo"):t("foto")}: ${x.sekil.sehife?`<a href="${url(x.sekil.sehife)}" target="_blank" rel="noopener">${e(x.sekil.ad)}</a>`:e(x.sekil.ad)}`:v?t("kadr")+e(x.video.ad):t("ill")}</p>${T(x,"metn").map(p=>`<p>${e(p)}</p>`).join("")}${T(x,"istinad")?`<p class="istinad">${ist(T(x,"istinad"))}</p>`:""}${x.video?`<a class="video" href="${url(x.video.url)}" target="_blank" rel="noopener"><svg viewBox="0 0 76 56" aria-hidden="true"><rect width="76" height="56" rx="14" style="fill:var(--c)"/><path d="M31 17v22l18-11z" fill="#2d2540"/></svg><div><b>${e(x.video.ad)}</b><span>${t("bax")}${e(host(x.video.url))}</span></div></a>`:""}<div class="niye"><h2>${t("niye")}</h2><p>${e(T(x,"niye"))}</p></div>${T(x,"qeyd")?`<p class="qeyd">${e(T(x,"qeyd"))}</p>`:""}${M.length?`<div class="menbe"><h2>${x.istinad?t("diger"):x.etibar==="qeyri-rəsmi"?t("harada"):t("menbe")}</h2><ul>${M.map(m=>`<li><a href="${url(m.url)}" target="_blank" rel="noopener">${e(m.ad)} <span>${e(host(m.url))}</span></a></li>`).join("")}</ul></div>`:""}`;
  const D=X.filter(n=>n!==x).reverse(),O=[...D.filter(n=>n.movzu===x.movzu),...D.filter(n=>n.movzu!==x.movzu)].slice(0,3);
- $("oxsar").innerHTML=`<h2>Digər xəbərlər</h2><div class="tor">${O.map(n=>kart(n)).join("")}</div>`};
+ $("oxsar").innerHTML=`<h2>${t("oxsar")}</h2><div class="tor">${O.map(n=>kart(n)).join("")}</div>`};
+// SEO: başlıq və təsvir seçilmiş dilə və xəbərə görə
+const seo=x=>{const o=x&&(ru(x)||x).seo;document.title=x?(o?.basliq||T(x,"basliq"))+" | BYTEPRESS.AZ":t("title");
+ $("metad").setAttribute("content",x?o?.tesvir||T(x,"xulase"):t("desc"))};
+// hash: "" (son seçilmiş dil), #lent, #<id> (AZ), #ru, #ru/<slug> (RU)
+const oxu=()=>{let h=decodeURIComponent(location.hash.slice(1)),d=L;
+ if(h==="ru"||h.startsWith("ru/")){d="ru";h=h.slice(3)}else if(h)d="az";
+ if(d!==L){L=d;cevir()}localStorage.setItem("bp-dil",L);
+ return h&&h!=="lent"?X.find(n=>n.id===h||(L==="ru"&&n.ru?.seo?.slug===h)):null};
 let yer=0,evvel=null;
-const yol=()=>{const h=location.hash.slice(1),x=X.find(n=>n.id===h);
+const yol=()=>{const d0=L,x=oxu(),dd=d0!==L;
  if(x&&!evvel)yer=scrollY;
  $("yaziv").hidden=!x;$("lentv").hidden=!!x;
- if(x){yazi(x);document.title=x.basliq+" | BYTEPRESS.AZ";scrollTo(0,0);if(evvel!==null)$("yazi").querySelector("h1").focus({preventScroll:true})}
- else{document.title="BYTEPRESS.AZ texnologiya xəbərləri";if(evvel)scrollTo(0,yer)}
+ if(dd)lent();
+ seo(x);
+ if(x){yazi(x);scrollTo(0,0);if(evvel!==null)$("yazi").querySelector("h1").focus({preventScroll:true})}
+ else if(evvel&&!dd)scrollTo(0,yer);
  evvel=x||false};
-const sehife=()=>{if(location.hash.slice(1)&&location.hash!=="#lent")location.hash="lent"};
+const sehife=()=>{const h=location.hash.slice(1);if(h&&h!=="lent"&&h!=="ru")location.hash=lentH().slice(1)};
 const yenile=()=>{const Y=HAMI.filter(x=>!x.cixis||x.cixis<=baki()),d=Y.length!==X.length;X=Y;
  if(d)lent()};
 $("nav").addEventListener("click",v=>{const b=v.target.closest("button");if(!b)return;if(b.id==="vid"){vid=true;movzu=""}else{vid=false;movzu=b.dataset.n}yer=0;lent();sehife()});
+document.querySelector(".dil").addEventListener("click",v=>{const b=v.target.closest("button");if(!b||b.dataset.dil===L)return;
+ const h=location.hash.slice(1),x=h&&h!=="lent"&&h!=="ru"?X.find(n=>n.id===h.replace(/^ru\//,"")||n.ru?.seo?.slug===h.slice(3)):null;
+ L=b.dataset.dil;localStorage.setItem("bp-dil",L);cevir();
+ location.hash=(x?link(x):lentH()).slice(1);lent()});
+document.querySelector(".logo").addEventListener("click",v=>{v.preventDefault();location.hash=lentH().slice(1)});
 $("sira").addEventListener("click",()=>{tez=!tez;lent()});
 $("axtar").addEventListener("input",v=>{q=kicik(v.target.value.trim());yer=0;lent();sehife()});
 $("kohne").addEventListener("click",()=>{arxiv=true;lent()});
-addEventListener("hashchange",yol);yenile();yol();setInterval(yenile,30000);
+addEventListener("hashchange",yol);oxu();cevir();yenile();yol();setInterval(yenile,30000);
 // köhnə açıq səhifə qayıdanda yeni növbəni yükləyir
 const acilis=Date.now();document.addEventListener("visibilitychange",()=>{if(!document.hidden&&Date.now()-acilis>18e5)location.reload()});
 }

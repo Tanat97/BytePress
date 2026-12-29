@@ -75,10 +75,43 @@ fieldset{border:1px solid var(--line);border-radius:14px;padding:16px;margin:0;d
 <label>Tam mətn<small>Abzasların arasında bir boş sətir qoyun, ən azı iki abzas.</small><textarea id="metn" rows="12"></textarea></label>
 <label>Niyə vacibdir<textarea id="niye" rows="2"></textarea></label>
 <label>Qeyd (istəyə bağlı)<input id="qeyd"></label>
+<label>İstinad cümləsi (AZ)<small>Məqalənin sonundakı cümlə. Orijinal mənbənin adını belə yazın: [Reuters](https://...). Link «Mənbələr»dəki birinci link olmalıdır. Köhnə AZ xəbərlərdə boş qala bilər.</small><textarea id="istinad" rows="2"></textarea></label>
+<fieldset><legend>Rus dili</legend>
+<span class="ip">Yeni xəbər hər iki dildə olmalıdır. Rusca mətni tərcümə kimi yox, ayrıca yazın; faktlar, rəqəmlər və mənbələr eyni qalmalıdır. Köhnə xəbərlərdə bu hissə boş qala bilər.</span>
+<label>Заголовок<input id="ru_basliq" maxlength="160" lang="ru"></label>
+<label>Краткое содержание<textarea id="ru_xulase" rows="2" lang="ru"></textarea></label>
+<label>Полный текст<small>Abzasların arasında bir boş sətir, ən azı iki abzas.</small><textarea id="ru_metn" rows="10" lang="ru"></textarea></label>
+<label>Почему это важно<textarea id="ru_niye" rows="2" lang="ru"></textarea></label>
+<label>Примечание (istəyə bağlı)<input id="ru_qeyd" lang="ru"></label>
+<label>Ссылка на источник (istinad, RU)<small>Məsələn: Как сообщает BytePress со ссылкой на [Reuters](https://...), ...</small><textarea id="ru_istinad" rows="2" lang="ru"></textarea></label>
+</fieldset>
+<fieldset><legend>Qiymət və SEO</legend>
+<label>Xəbər növü<select id="nov"><option value="">Seçin</option></select></label>
+<div class="uc">
+<label>Texnoloji əhəmiyyət (0–25)<input id="b_texnoloji" type="number" min="0" max="25"></label>
+<label>Oxucu marağı (0–20)<input id="b_maraq" type="number" min="0" max="20"></label>
+<label>Aktuallıq (0–20)<input id="b_aktual" type="number" min="0" max="20"></label>
+<label>İqtisadi təsir (0–15)<input id="b_iqtisadi" type="number" min="0" max="15"></label>
+<label>Mənbə etibarlılığı (0–15)<small>10-dan az olsa, yayımlanmır</small><input id="b_menbe" type="number" min="0" max="15"></label>
+<label>İnnovasiya (0–5)<input id="b_innovasiya" type="number" min="0" max="5"></label>
+</div>
+<span class="ip" id="balcem"></span>
+<div class="iki">
+<label>SEO başlıq (AZ)<small>Boş qalsa, başlıqdan götürülür. Ən çoxu 60–70 simvol.</small><input id="s_basliq" maxlength="70"></label>
+<label>SEO заголовок (RU)<input id="rs_basliq" maxlength="70" lang="ru"></label>
+<label>Meta təsvir (AZ)<small>120–160 simvol. Boş qalsa, qısa məzmundan götürülür.</small><textarea id="s_tesvir" rows="2" maxlength="200"></textarea></label>
+<label>Meta описание (RU)<textarea id="rs_tesvir" rows="2" maxlength="200" lang="ru"></textarea></label>
+<label>Açar sözlər (AZ)<small>3–8 söz, vergüllə</small><input id="s_acar"></label>
+<label>Ключевые слова (RU)<input id="rs_acar" lang="ru"></label>
+<label>Şəklin ALT mətni (AZ)<input id="s_alt"></label>
+<label>ALT текст изображения (RU)<input id="rs_alt" lang="ru"></label>
+<label>RU slug<small>Boş qalsa, rus başlığından avtomatik yaranır</small><input id="rs_slug" pattern="[a-z0-9-]+"></label>
+</div>
+</fieldset>
 <div class="uc">
 <label>Mövzu<select id="movzu"></select></label>
 <label>Etibar<select id="etibar"></select></label>
-<label>Vaciblik (1–10)<input id="vaciblik" type="number" min="1" max="10"></label>
+<label>Vaciblik (1–10)<small>Köhnə xəbərlər üçün. Yenilərdə baldan hesablanır.</small><input id="vaciblik" type="number" min="1" max="10"></label>
 </div>
 <div class="iki">
 <label>Xəbərin tarixi<small>Bakı vaxtı</small><input id="tarix" type="date"></label>
@@ -91,6 +124,7 @@ fieldset{border:1px solid var(--line);border-radius:14px;padding:16px;margin:0;d
 <fieldset><legend>Şəkil</legend>
 <img id="sk" alt="Seçilmiş şəkil" hidden>
 <span class="ip" id="skq"></span>
+<span class="ip">Uyğun şəkil yoxdursa, sayt mövzunun standart illüstrasiyasını göstərir.</span>
 <label>Kompüterdən və ya telefondan yüklə<input id="fayl" type="file" accept="image/*"></label>
 <label>Şəklin izahı (istəyə bağlı)<input id="skiz" placeholder="Fotoda nə göstərilir"></label>
 <label>Fotonun müəllifi və ya mənbəyi<input id="skad" placeholder="Məsələn: BYTEPRESS.AZ"></label>

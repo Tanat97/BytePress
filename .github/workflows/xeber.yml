@@ -1,0 +1,63 @@
+# BytePress: hər 20 dəqiqədən bir yeni xəbərləri yoxlayan xarici planlaşdırıcı (GitHub Actions cron).
+# ANTHROPIC_API_KEY sirri əlavə olunmayana qədər heç nə etmir. Ətraflı: TEXNIKI.md
+# Qeyd: GitHub cron dəqiq vaxt zəmanəti vermir; işə düşmə adətən bir neçə dəqiqə, yüklü saatlarda daha çox gecikə, bəzən buraxıla bilər.
+name: Xeber yoxlamasi (20 deqiqe)
+
+on:
+  schedule:
+    - cron: "7,27,47 * * * *"   # saatın əvvəli GitHub-da ən yüklü vaxtdır, ona görə :07, :27, :47
+  workflow_dispatch:
+    inputs:
+      saat:
+        description: "Son neçə saatın xəbərləri"
+        default: "2"
+
+concurrency:
+  group: bytepress-xeber
+  cancel-in-progress: false   # işləyən axın kəsilmir; növbəti gözləyir
+
+permissions:
+  contents: write
+
+jobs:
+  acar:
+    runs-on: ubuntu-latest
+    outputs:
+      var: ${{ steps.y.outputs.var }}
+    steps:
+      - id: y
+        env:
+          ACAR: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -n "$ACAR" ]; then echo "var=1" >> "$GITHUB_OUTPUT"
+          else echo "::notice::ANTHROPIC_API_KEY sirri yoxdur, avtomatik yoxlama sönülüdür."; fi
+
+  xeber:
+    needs: acar
+    if: needs.acar.outputs.var == '1'
+    runs-on: windows-latest   # skriptlər Windows PowerShell 5.1 üçündür; açıq repoda pulsuzdur
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+      - name: Git
+        run: |
+          git config user.name "BytePress bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Xəbər axını (/xeber)
+        shell: bash
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODEL: ${{ vars.BYTEPRESS_MODEL }}
+          SAAT: ${{ inputs.saat || '2' }}
+        run: |
+          claude -p "Bu layihədə .claude/commands/xeber.md faylındakı /xeber əmrini \$ARGUMENTS = $SAAT ilə əvvəldən sona yerinə yetir. Bu, GitHub Actions-da avtomatik işdir: sual vermə, nəticəni qısa hesabatla bitir." \
+            ${MODEL:+--model "$MODEL"} \
+            --max-turns 150 \
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Task,Agent,Bash(git pull:*),Bash(git status:*),Bash(git diff:*),Bash(git log:*),Bash(powershell.exe:*),Bash(rm xeberler/*)"
