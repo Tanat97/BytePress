@@ -1,4 +1,4 @@
-# Zolaq: check the articles, take in changes made in the admin panel, plan the queue, build, push. ASCII only.
+# BYTEPRESS.AZ: check the articles, take in changes made in the admin panel, plan the queue, build, push. ASCII only.
 $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
 $by = 'Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>'

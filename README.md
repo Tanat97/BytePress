@@ -1,4 +1,4 @@
-# Zolaq
+# BYTEPRESS.AZ
 
 Azərbaycanca texnologiya xəbərləri: https://tanat97.github.io/zolaq/
 

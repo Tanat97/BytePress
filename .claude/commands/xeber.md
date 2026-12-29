@@ -2,7 +2,7 @@
 description: Yeni texnologiya xəbərlərini tapır, yoxlayır, vaciblik sırasına düzür və bərabər fasilələrlə çıxmaq üçün saytın növbəsinə qoyur
 argument-hint: "[son neçə saat, məs. 6]"
 ---
-Zolaq saytını yenilə. Vaxt aralığı: son $ARGUMENTS saat (boşdursa, son 7 saat). Bütün əmrlər bu layihənin qovluğunda işləyir.
+BYTEPRESS.AZ saytını yenilə. Vaxt aralığı: son $ARGUMENTS saat (boşdursa, son 7 saat). Bütün əmrlər bu layihənin qovluğunda işləyir.
 
 0. **Hazırlıq:** `git pull --ff-only`. Alınmasa, dayan və səbəbini yaz.
 1. **Axtarış:** `xeber-axtaran` agentinə vaxt aralığını ver, altı mövzunun hamısı üzrə namizədləri al. Hədəf bir araşdırmada 6–12 xəbərdir.

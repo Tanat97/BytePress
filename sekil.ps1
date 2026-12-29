@@ -1,4 +1,4 @@
-# Zolaq: finds freely licensed photos for the names in a headline (Wikidata logos and portraits, Openverse incl. Flickr, Wikimedia Commons). ASCII only.
+# BYTEPRESS.AZ: finds freely licensed photos for the names in a headline (Wikidata logos and portraits, Openverse incl. Flickr, Wikimedia Commons). ASCII only.
 # Usage: sekil.ps1 "Roblox","Montana" [-Say 5] [-Vereq C:\path\sheet.png]
 #   Every word (a name from the headline) is searched on its own. A photo is listed only if that word is in its title or tags.
 #   -Vereq draws the numbered candidates on one picture: look at it before choosing.

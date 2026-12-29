@@ -1,4 +1,4 @@
-# Zolaq: gives every unreleased article a release time ("cixis").
+# BYTEPRESS.AZ: gives every unreleased article a release time ("cixis").
 # New articles and articles still waiting are sorted by importance ("vaciblik", 10 = most important)
 # and spread at equal intervals from now until the next research run. ASCII only (PowerShell 5.1).
 param([string]$Indi)   # test only: pretend that Baku time is yyyy-MM-ddTHH:mm

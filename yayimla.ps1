@@ -1,4 +1,4 @@
-# Zolaq: checks every article in xeberler\*.json and builds docs\index.html from sablon\index.html
+# BYTEPRESS.AZ: checks every article in xeberler\*.json and builds docs\index.html from sablon\index.html
 # Nothing is written if any article fails. ASCII only, so PowerShell 5.1 reads it correctly.
 param([switch]$YalnizYoxla)
 $ErrorActionPreference = 'Stop'

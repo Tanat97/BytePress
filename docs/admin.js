@@ -1,4 +1,4 @@
-// Zolaq admin paneli: xəbərləri birbaşa GitHub reposuna yazır. Açar yalnız api.github.com-a göndərilir.
+// BYTEPRESS.AZ admin paneli: xəbərləri birbaşa GitHub reposuna yazır. Açar yalnız api.github.com-a göndərilir.
 (() => {
 "use strict";
 const SAHIB = "Tanat97", REPO = "zolaq", BUDAQ = "main", YER = "zolaq-admin-acar";
