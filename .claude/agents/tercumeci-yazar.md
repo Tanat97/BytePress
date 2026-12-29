@@ -89,7 +89,7 @@ Kateqoriya: `movzu` sahəsi hər iki dil üçün ortaqdır. Saytın rus versiyas
 - `id`: yalnız a-z, 0-9 və defis; `lent`, `haqqinda`, `ru` olmaz
 - `tarix`: mənbənin dərc vaxtı, Bakı vaxtı; saat bilinmirsə `yyyy-MM-dd`
 - `bal` və `bal_izah`: fakt yoxlayanın təsdiqlədiyi qiymət; `bal` altı meyarın cəmidir. `vaciblik` = `bal`/10, yuvarlaqlaşdırılmış (1–10)
-- `qeyd`: ziddiyyət, yoxlanmamış rəqəm. Anthropic haqqında xəbərdə hər iki dildə mütləq yaz ki, mətn Anthropic-in Claude modeli ilə hazırlanıb
+- `qeyd`: ziddiyyət, yoxlanmamış rəqəm. Saytda heç yerdə mətnin süni intellektlə, agentlə və ya hansısa modellə hazırlandığını yazma (`qeyd`, mətn, başlıq, SEO və istinad cümləsi daxil)
 - `video`: yalnız axtaranın real tapdığı link, yoxdursa sahəni yazma
 - `sekil`: özün yazma və URL uydurma, onu `/xeber` axını `sekil.ps1` ilə `"etibar"`-dan əvvəl əlavə edir
 - `cixis` və `sabit` yazma: çıxış vaxtını skript qoyur

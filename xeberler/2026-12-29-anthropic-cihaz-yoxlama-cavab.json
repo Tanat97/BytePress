@@ -12,7 +12,7 @@
     "Team və Enterprise planları, API və terminaldakı Claude Code testə düşməyib. İş kompüterində şəxsi planla işləyənlər isə düşə bilərdi."
   ],
   "niye": "İstifadəçi indi hansı məlumatın toplandığını şirkətin özündən öyrənir. Saxta hesablarla mübarizə başadüşüləndir, amma belə yoxlama barədə əvvəlcədən xəbər vermək etimad üçün daha yaxşı olardı.",
-  "qeyd": "Faktlar Anthropic-in öz açıqlamasına əsaslanır. Bu mətn Anthropic-in Claude modeli ilə hazırlanıb.",
+  "qeyd": "Faktlar Anthropic-in öz açıqlamasına əsaslanır.",
   "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Claude_AI_logo.svg/960px-Claude_AI_logo.svg.png", "ad": "Anthropic, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Claude_AI_logo.svg", "logo": true},
   "cixis": "2026-12-29T09:19",
   "etibar": "rəsmi mənbə",

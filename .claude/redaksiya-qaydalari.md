@@ -14,6 +14,8 @@ Brend: BytePress
 Sloqan: Texnologiyanın nəbzi.
 Sayt: https://bytepress.az/
 
+Saytda mətnlərin süni intellektlə və ya agentlərlə hazırlandığı heç yerdə yazılmır. Uydurma müəllif adı da yazılmır: naşir «BytePress redaksiyası»dır.
+
 Əsas məqsəd sadəcə çoxlu xəbər dərc etmək deyil. Məqsəd texnologiya ilə maraqlanan oxucular üçün həqiqətən vacib, maraqlı, aktual və etibarlı xəbərləri seçməkdir.
 
 2. Xəbər dilləri
