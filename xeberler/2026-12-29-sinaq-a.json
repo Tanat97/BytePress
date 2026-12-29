@@ -1,0 +1,73 @@
+{
+  "id": "sinaq-a",
+  "tarix": "2026-12-25",
+  "movzu": "İstifadəçi yenilikləri",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 63,
+  "bal_izah": {
+    "texnoloji": 14,
+    "maraq": 14,
+    "aktual": 12,
+    "iqtisadi": 9,
+    "menbe": 13,
+    "innovasiya": 1
+  },
+  "vaciblik": 6,
+  "basliq": "Nexi: kiberhücumda təxminən 42 min kart əməliyyatının məlumatları oğurlanıb",
+  "xulase": "İtaliyanın ödəniş şirkəti icazəsiz girişi 10 dekabrda aşkarlayıb. Bəzi hallarda kartın təhlükəsizlik kodu da ələ keçib.",
+  "metn": [
+    "İtaliyanın ödəniş şirkəti Nexi kiberhücum zamanı təxminən 42 min əməliyyatın kart məlumatlarının oğurlandığını açıqlayıb. Şirkətin hesablamasına görə, bu, onun ildə emal etdiyi təxminən 42 milyard əməliyyatın 0,0001 faizinə bərabərdir.",
+    "Nexi icazəsiz girişi 10 dekabrda aşkarlayıb. Hadisə barədə ilk məlumatı isə 21 dekabrda öz saytında yerləşdirib: orada kart rekvizitləri də daxil olmaqla ödəniş əməliyyatlarına dair məlumatların oğurlandığı bildirilirdi. Şirkətin sözlərinə görə, məhdud sayda halda kartın arxasındakı təhlükəsizlik kodu (CVV), daha az halda isə müştərilərin əlaqə məlumatları da hücumçuların əlinə keçib.",
+    "Nexi fırıldaqçılığa qarşı yoxlamaları gücləndirdiyini, səlahiyyətli qurumlara və kart sistemlərinə məlumat verdiyini deyir. Şirkətin açıqlamasına görə, tətbiqdə təsdiq və ya biometrik doğrulama tələb olunan ödənişləri yalnız oğurlanmış məlumatlarla etmək mümkün deyil. Nexi zərər çəkən müştərilərə də xəbər verdiyini bildirib.",
+    "Şirkətin açıqlamaları bayram ərəfəsinə təsadüf edib. Həmin həftə ölkənin Milli Kibertəhlükəsizlik Agentliyi il sonu tətillərində süni intellektin köməyi ilə edilən haker hücumlarının artdığı barədə xəbərdarlıq edərək şirkətləri daha diqqətli olmağa çağırmışdı."
+  ],
+  "niye": "Sızan məlumatlar arasında CVV kodlarının da olması bu hücumun təkcə şirkətə deyil, kart sahiblərinə də toxunduğunu göstərir.",
+  "istinad": "BytePress-in [Reuters](https://www.example.com/tech/tech-news/2026/12/26/hackers-stole-payment-data-in-cyber-incident-at-italy039s-nexi-company-blog-says) agentliyinə istinadən verdiyi məlumata görə, rəqəmlər Nexi-nin 25 dekabrda yaydığı açıqlamaya əsaslanır.",
+  "seo": {
+    "basliq": "Nexi: 42 min kart əməliyyatının məlumatları oğurlanıb",
+    "tesvir": "İtaliyanın ödəniş şirkəti Nexi kiberhücumda təxminən 42 min əməliyyatın kart məlumatlarının, bəzi hallarda isə CVV kodlarının oğurlandığını açıqlayıb.",
+    "slug": "sinaq-a",
+    "acar_sozler": [
+      "Nexi",
+      "kiberhücum",
+      "kart məlumatları",
+      "CVV",
+      "kibertəhlükəsizlik",
+      "İtaliya"
+    ],
+    "alt": "Ödəniş kartları və istifadəçi yenilikləri mövzusunda BytePress illüstrasiyası"
+  },
+  "ru": {
+    "basliq": "Nexi: в результате кибератаки украдены данные около 42 тысяч операций по картам",
+    "xulase": "Итальянский платёжный оператор обнаружил несанкционированный доступ 10 декабря. В части случаев злоумышленники получили и коды безопасности карт.",
+    "metn": [
+      "Итальянская платёжная компания Nexi сообщила, что в ходе кибератаки были похищены карточные данные примерно по 42 тысячам транзакций. По подсчётам самой компании, это 0,0001% от около 42 млрд операций, которые она обрабатывает за год.",
+      "Несанкционированный доступ Nexi выявила 10 декабря, а 21 декабря разместила на своём сайте первое сообщение об инциденте: в нём говорилось о краже данных платёжных операций, включая реквизиты карт. Как уточнила компания, в ограниченном числе случаев к злоумышленникам попали коды безопасности CVV, ещё реже — контактные данные клиентов.",
+      "В Nexi заявили, что усилили антифрод-проверки, уведомили профильные органы и платёжные системы, а также сообщили о случившемся пострадавшим клиентам. По заявлению компании, одних только украденных данных недостаточно, чтобы провести платёж, требующий подтверждения в приложении или биометрической проверки.",
+      "Сообщения компании пришлись на предпраздничные дни. На той же неделе Национальное агентство кибербезопасности Италии призвало компании к повышенной бдительности, предупредив, что в период новогодних каникул растёт угроза хакерских атак с использованием искусственного интеллекта."
+    ],
+    "niye": "То, что среди утёкших данных оказались и коды CVV, показывает: атака затронула не только саму компанию, но и держателей карт.",
+    "istinad": "Как сообщает [Reuters](https://www.example.com/tech/tech-news/2026/12/26/hackers-stole-payment-data-in-cyber-incident-at-italy039s-nexi-company-blog-says) agentliyinə istinadən verdiyi məlumata görə, rəqəmlər Nexi-nin 25 dekabrda yaydığı açıqlamaya əsaslanır.",
+    "seo": {
+      "basliq": "Nexi: украдены данные 42 тысяч операций по картам",
+      "tesvir": "Итальянская платёжная компания Nexi сообщила о краже карточных данных примерно по 42 тысячам транзакций, в части случаев — вместе с кодами CVV.",
+      "slug": "sinaq-a-ru",
+      "acar_sozler": [
+        "Nexi",
+        "кибератака",
+        "данные карт",
+        "CVV",
+        "кибербезопасность",
+        "Италия"
+      ],
+      "alt": "Иллюстрация BytePress на тему платёжных карт и новинок для пользователей"
+    }
+  },
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {
+      "ad": "X",
+      "url": "https://example.com/a"
+    }
+  ]
+}
