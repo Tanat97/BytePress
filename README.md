@@ -17,6 +17,8 @@ Süni intellekt agentləri dünya mediasını araşdırır, xəbərləri 100 bal
 | `planla.ps1` | Bala görə 20 dəqiqəlik çıxış vaxtları verir |
 | `yayimla.ps1` | Xəbərləri yoxlayır, `docs/index.html` səhifəsini qurur |
 | `derc.ps1` | Planlayır, qurur və GitHub-a göndərir |
-| `sablon/index.html` | Saytın dizaynı |
+| `sablon/index.html` | Saytın dizaynı (tünd göy və mavi, BytePress loqosu ilə) |
+| `docs/img/` | Loqo, favicon və paylaşım şəkli (`og.png`) |
+| `docs/fonts/` | Saytın şriftləri (Montserrat, IBM Plex Sans, JetBrains Mono; açıq lisenziya) |
 
 Mətnlər Anthropic-in Claude modeli ilə hazırlanır. «Qeyri-rəsmi» nişanı etibarlı nəşrin yazdığı sızma və şayiələr üçündür.

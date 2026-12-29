@@ -1,0 +1,3 @@
+Fonts in this folder: Montserrat (Copyright 2024 The Montserrat.Git Project Authors), IBM Plex Sans (Copyright IBM Corp.), JetBrains Mono (Copyright 2020 The JetBrains Mono Project Authors).
+All three are licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org
+Files taken from the Fontsource packages (@fontsource-variable/montserrat, ibm-plex-sans, jetbrains-mono).

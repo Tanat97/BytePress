@@ -44,6 +44,9 @@ Köhnə 216 xəbərin mətninə toxunulmayıb. Rus versiyasında onlar azərbayc
 
 ## 3. Sayt
 
+- Dizayn `sablon/index.html`-dədir: tünd göy fon, loqonun mavi rəngi, əsas səhifədə günün əsas xəbəri, «Ən son» siyahısı, «Son dəqiqə» zolağı, hər mövzu üçün blok, videolar və bütün xəbərlər. Xəbər səhifəsində oxuma vaxtı, paylaşma düymələri, yan tərəfdə ən son xəbərlər və oxşar xəbərlər var.
+- Şablonda `/*XEBERLER*/` işarəsi bir dəfə qalmalıdır: `yayimla.ps1` və admin panel xəbərləri ora yazır. Xəbər faylının quruluşu dizayn üçün dəyişməyib.
+- Loqo, favicon və paylaşım şəkli `docs/img/`, şriftlər `docs/fonts/` qovluğundadır (kənar şrift serverinə müraciət yoxdur).
 - Başlıqda AZ | RU düyməsi. Seçim brauzerdə yadda qalır.
 - Ünvanlar: AZ lent `#lent`, AZ xəbər `#<id>`; RU lent `#ru`, RU xəbər `#ru/<rus slug>`.
 - Səhifənin başlığı və meta description seçilmiş dilin SEO sahələrindən qurulur, şəklin `alt` mətni də.
