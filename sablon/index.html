@@ -71,6 +71,7 @@ article p{max-width:68ch}
 footer{background:var(--hero);margin-top:64px;padding-block:40px}
 footer .wrap{display:grid;grid-template-columns:1fr 2fr;gap:20px 48px}
 footer h2{font-size:24px}footer p{margin:0 0 12px;max-width:68ch;font-size:15px}
+@media(max-width:780px){.ust{flex-wrap:wrap;gap:12px}.sag{width:100%}#axtar{width:auto;flex:1}}
 @media(max-width:940px){.tor{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}.bas{grid-template-columns:1fr}}
 @media(max-width:580px){.tor{grid-template-columns:1fr}.bas{padding-bottom:28px}footer .wrap{grid-template-columns:1fr}.logo{font-size:24px}.ust{flex-wrap:wrap;gap:12px}.sag{width:100%}#axtar{width:auto;flex:1}nav{gap:22px}article{font-size:17px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -132,7 +133,7 @@ const alt=x=>(ru(x)||x).seo?.alt||"";
 const sekil=(x,boyuk)=>{const v=x.video&&yt(x.video.url),s=x.sekil?x.sekil.url:v?`https://i.ytimg.com/vi/${v}/hqdefault.jpg`:"";
  return`<span class="sekil${x.sekil?.logo?" lg":""}" data-m="${mv(x)}">${s?`<img src="${url(s)}" alt="${e(alt(x))}" ${boyuk?"":'loading="lazy"'} referrerpolicy="no-referrer">`:ill(mv(x))}${x.video&&!boyuk?'<span class="oyna"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 1l14 8-14 8z" fill="#2d2540"/></svg></span>':""}</span>`};
 document.addEventListener("error",v=>{const p=v.target.parentElement;if(v.target.tagName==="IMG"&&p?.dataset.m)v.target.outerHTML=ill(p.dataset.m)},true);
-const azn=x=>az1(x)?`<i lang="az">AZ</i><span>${t("azq")}</span>`:"";
+const azn=x=>az1(x)?`<i>${t("azq")}</i>`:"";
 const kart=(x,bas)=>`<a class="kart${bas?" bas":""}" href="${e(link(x))}" style="${c(x)}"${az1(x)?' lang="az"':""}>${sekil(x,bas&&!x.video)}<div>${bas?`<p class="gx">${cx(x).slice(0,10)===baki().slice(0,10)?t("gun"):vaxt(cx(x).slice(0,10))+t("gunq")}</p>`:""}<div class="m"><b>${e(ad(x.movzu))}</b><span>${vaxt(cx(x))}</span>${x.cixis>baki(36e5)?`<em>${t("tez")}</em>`:""}${x.etibar==="qeyri-rəsmi"?`<span>${t("qr")}</span>`:""}${azn(x)}</div><h3>${e(T(x,"basliq"))}</h3>${bas?`<p>${e(T(x,"xulase"))}</p>`:""}</div></a>`;
 let arxiv=false,movzu="",vid=false,tez=true,q="";
 const hedd=()=>new Date(Date.parse(cx(X[X.length-1]).slice(0,10)+"T00:00Z")-3*864e5).toISOString().slice(0,10);
