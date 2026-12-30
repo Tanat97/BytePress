@@ -44,7 +44,8 @@ Köhnə 216 xəbərin mətninə toxunulmayıb. Rus versiyasında onlar azərbayc
 
 ## 3. Sayt
 
-- Dizayn `sablon/index.html`-dədir: tünd göy fon, loqonun mavi rəngi, əsas səhifədə günün əsas xəbəri, «Ən son» siyahısı, «Son dəqiqə» zolağı, hər mövzu üçün blok, videolar və bütün xəbərlər. Xəbər səhifəsində oxuma vaxtı, paylaşma düymələri, yan tərəfdə ən son xəbərlər və oxşar xəbərlər var.
+- Dizayn `sablon/index.html`-dədir: tünd göy fon, loqonun mavi rəngi, əsas səhifədə ən son dərc olunmuş xəbər (böyük kart), «Ən son» siyahısı, «Son dəqiqə» zolağı, hər mövzu üçün blok, videolar və bütün xəbərlər. Xəbər səhifəsində oxuma vaxtı, paylaşma düymələri, yan tərəfdə ən son xəbərlər və oxşar xəbərlər var.
+- Sıra və vaxt: bütün siyahılar (böyük kart, «Ən son», «Son dəqiqə», mövzu blokları, videolar, bütün xəbərlər, yan siyahı) dərc vaxtına (`cixis`) görə ən yenidən ən köhnəyə düzülür və kartlarda dərc vaxtı Bakı vaxtı ilə göstərilir: bu gün çıxıbsa yalnız saat, əks halda gün, ay və saat. Xəbər səhifəsində də yalnız dərc vaxtı yazılır. Növbədən əvvəlki xəbərlərdə (`cixis` = `2026-12-23T09:00`) əsl dərc vaxtı qeyd olunmayıb, onlarda `tarix` götürülür.
 - Şablonda `/*XEBERLER*/` işarəsi bir dəfə qalmalıdır: `yayimla.ps1` və admin panel xəbərləri ora yazır. Xəbər faylının quruluşu dizayn üçün dəyişməyib.
 - Loqo, favicon və paylaşım şəkli `docs/img/`, şriftlər `docs/fonts/` qovluğundadır (kənar şrift serverinə müraciət yoxdur).
 - Başlıqda AZ | RU düyməsi. Seçim brauzerdə yadda qalır.
