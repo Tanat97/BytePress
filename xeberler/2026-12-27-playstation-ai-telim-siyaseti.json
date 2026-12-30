@@ -1,0 +1,49 @@
+{
+  "id": "playstation-ai-telim-siyaseti",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-27",
+  "movzu": "İstifadəçi yenilikləri",
+  "nov": "Proqram yenilikləri",
+  "bal": 64,
+  "bal_izah": {"texnoloji": 14, "maraq": 18, "aktual": 13, "iqtisadi": 6, "menbe": 12, "innovasiya": 1},
+  "vaciblik": 6,
+  "basliq": "Sony PlayStation məxfilik siyasətinə oyunçu məlumatları ilə AI təlimi bəndini əlavə edib",
+  "xulase": "Yenilənmiş siyasət 29 sentyabrdan qüvvədədir, oyunçulara isə bu barədə məktublar yalnız dekabrın sonunda gəlib. AI təlimindən ayrıca imtina seçimi yoxdur.",
+  "metn": [
+    "Sony Interactive Entertainment-in PlayStation məxfilik siyasətinin 10-cu versiyasında şirkətin istifadəçilərin şəxsi məlumatlarından süni intellekt və maşın öyrənməsi modellərini hazırlamaq və öyrətmək üçün istifadə edə biləcəyi yazılıb. Notebookcheck-in yazdığına görə, siyasət 29 sentyabrdan qüvvədədir, oyunçular isə «Global Privacy Policy Update» məktubunu dekabrın sonunda alıblar.",
+    "Bənddə hansı məlumatların və hansı funksiyaların nəzərdə tutulduğu göstərilmir. PlayStation-ın tərifinə görə, şəxsi məlumatlara səsli və yazılı mesajlar, istifadəçi məzmunu, oyun yazıları və oyundakı hərəkətlər daxildir. Mövcud məxfilik ayarları arasında AI təlimindən imtina seçimi yoxdur. Kotaku-nun yazdığına görə, Britaniya versiyasında qanunla müəyyən edilmiş hallarda məlumatların emalını məhdudlaşdırmaq hüququ qeyd olunur. Sony oyunçu məlumatlarının artıq AI təlimində işlədilib-işlədilmədiyini açıqlamayıb."
+  ],
+  "niye": "Siyasət xidmətdən istifadəni davam etdirməyi yeni şərtlərin qəbulu sayır, məktubda isə oyunçudan heç bir addım tələb olunmadığı yazılıb. Bu səbəbdən dəyişiklik ayrıca razılıq olmadan PlayStation hesablarına şamil olunur.",
+  "istinad": "Dəyişiklik barədə ilk dəfə [Notebookcheck](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) yazıb, Sony isə bu mövzuda rəsmi şərh verməyib.",
+  "seo": {
+    "basliq": "PlayStation məxfilik siyasəti: oyunçu məlumatları ilə AI təlimi",
+    "tesvir": "Sony PlayStation məxfilik siyasətinə şəxsi məlumatlarla AI modellərini öyrətmək bəndini əlavə edib. Siyasət sentyabrdan qüvvədədir, imtina seçimi yoxdur.",
+    "slug": "playstation-ai-telim-siyaseti",
+    "acar_sozler": ["PlayStation", "Sony", "məxfilik siyasəti", "süni intellekt", "AI təlimi", "şəxsi məlumatlar"],
+    "alt": "İstifadəçi yenilikləri mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "Sony разрешила себе обучать ИИ на данных игроков PlayStation",
+    "xulase": "Обновлённая политика конфиденциальности действует с 29 сентября, но письма об этом игроки получили только в конце декабря. Отдельно отказаться от обучения ИИ нельзя.",
+    "metn": [
+      "В десятой версии политики конфиденциальности PlayStation компания Sony Interactive Entertainment оставила за собой право использовать персональные данные пользователей для разработки и обучения моделей искусственного интеллекта и машинного обучения. По данным Notebookcheck, политика действует с 29 сентября, а письмо «Global Privacy Policy Update» игроки получили лишь в конце декабря.",
+      "Какие именно данные и для каких функций будут использоваться, в документе не уточняется. По определению PlayStation, к персональным данным относятся голосовые и текстовые сообщения, пользовательский контент, игровые записи и действия в играх. Среди настроек конфиденциальности отдельного отказа от обучения ИИ нет. Как пишет Kotaku, британская версия политики упоминает право ограничить обработку данных в случаях, предусмотренных законом. Используются ли данные игроков для обучения ИИ уже сейчас, Sony не сообщила."
+    ],
+    "niye": "Политика считает продолжение пользования сервисом согласием с новыми условиями, а в письме говорится, что от игрока ничего не требуется. Поэтому изменение распространяется на аккаунты PlayStation без отдельного согласия.",
+    "istinad": "Первым об изменении написал [Notebookcheck](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html), официальных комментариев Sony не давала.",
+    "seo": {
+      "basliq": "Sony будет обучать ИИ на данных игроков PlayStation",
+      "tesvir": "Sony добавила в политику конфиденциальности PlayStation право обучать ИИ на персональных данных. Политика действует с сентября, отказаться нельзя.",
+      "slug": "sony-obuchenie-ii-na-dannykh-igrokov-playstation",
+      "acar_sozler": ["PlayStation", "Sony", "политика конфиденциальности", "искусственный интеллект", "обучение ИИ", "персональные данные"],
+      "alt": "Иллюстрация на тему новинок для пользователей"
+    }
+  },
+  "cixis": "2026-12-30T10:22",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Notebookcheck", "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"},
+    {"ad": "Kotaku", "url": "https://kotaku.com/sony-updates-playstation-privacy-policy-to-retroactively-allow-for-the-developing-and-training-of-ai-and-users-seemingly-cant-opt-out-2001014144"},
+    {"ad": "PlayStation, məxfilik siyasəti", "url": "https://www.playstation.com/en-gb/legal/privacy-policy/"}
+  ]
+}

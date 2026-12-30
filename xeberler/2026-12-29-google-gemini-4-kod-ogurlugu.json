@@ -1,0 +1,59 @@
+{
+  "id": "google-gemini-4-kod-ogurlugu",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-29",
+  "movzu": "Şirkətlər və startaplar",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 86,
+  "bal_izah": {"texnoloji": 22, "maraq": 18, "aktual": 18, "iqtisadi": 11, "menbe": 15, "innovasiya": 2},
+  "vaciblik": 9,
+  "basliq": "Google: hücumçu Gemini 4 Hydrogen və Carbon modellərinin kodunu test mühitindən kopyalayıb",
+  "xulase": "Google 24–25 dekabrda Gemini modellərinin yerləşdiyi ayrıca bulud test mühitinə müdaxilə olunduğunu açıqlayıb. Şirkətin sözlərinə görə, müştəri və istifadəçi məlumatlarına giriş əlaməti yoxdur.",
+  "metn": [
+    "Google 29 dekabrda yaydığı açıqlamada bildirib ki, 24 və 25 dekabrda naməlum hücumçu Gemini modellərinin yerləşdiyi ayrıca bulud test mühitinə daxil olub. Şirkətin məlumatına görə, hücumçu bir əməkdaşın hesab məlumatları ilə bağlı zəiflikdən istifadə edib və geniş istifadədə olan iki modelin, Gemini 4 Hydrogen və Gemini 4 Carbon-un kodunun surətlərini götürüb.",
+    "Açıqlamanı Google-un təhlükəsizlik mühəndisliyi üzrə vitse-prezidenti Heather Adkins və Google Cloud-un informasiya təhlükəsizliyi direktoru Chris Betz imzalayıb. Onların yazdığına görə, təhlükəsizlik komandası hücumçunun girişini bağlayıb. Google modellərə müdaxilə, daxili iştirak, eləcə də müştəri, istifadəçi və təlim məlumatlarına icazəsiz giriş əlaməti görmədiyini bildirir. Hücumçunun digər modellərə, o cümlədən hələ təqdim olunmamış yeni nəsil modellərə çatdığına dair iz də tapılmayıb. Məhsullar adi rejimdə işləyir.",
+    "Alphabet eyni məlumatı ABŞ Qiymətli Kağızlar və Birjalar Komissiyasına (SEC) təqdim etdiyi 8-K hesabatında «mühüm kibertəhlükəsizlik insidentləri» bəndi altında açıqlayıb. Google hüquq-mühafizə orqanları ilə birlikdə hücumçunu müəyyənləşdirməyə çalışır. Oğurluğun həcmi barədə təfərrüat verilməyib, açıqlamada model çəkilərindən yox, «kod»dan danışılır.",
+    "Reuters-in yazdığına görə, ekspertlər bunu böyük Silikon Vadisi şirkətindən süni intellekt texnologiyasının ilk açıqlanmış oğurluğu adlandırıb. Xəbərdən sonra Alphabet səhmləri təxminən 2 faiz ucuzlaşıb, günortaya doğru isə itkinin bir hissəsini bərpa edib.",
+    "Google AI modellərinin kodunu əldə etmək, «distillə etmək» və çıxarmaq cəhdlərini həm özündə, həm də digər AI şirkətlərində tez-tez gördüyünü yazır. Şirkət buna qarşı avtomatik aşkarlama, distillyasiyaya qarşı tədbirlər və Secure AI Framework (SAIF) çərçivəsindəki qoruma qatlarından istifadə etdiyini bildirir."
+  ],
+  "niye": "Google-un açıqlamasına görə, AI modellərinin kodunu ələ keçirmək cəhdləri sənayedə geniş yayılıb. Bu dəfə cəhd uğurlu olub və şirkət insidenti birja hesabatında da açıqlamalı olub.",
+  "qeyd": "Model kodunun hansı hissəsinin götürüldüyü və bunun hücumçuya nə qədər fayda verəcəyi açıqlanmayıb.",
+  "istinad": "Məlumat [Google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) şirkətinin rəsmi açıqlamasına və Alphabet-in SEC-ə təqdim etdiyi hesabata əsaslanır, birjanın reaksiyası barədə məlumatı isə Reuters yayıb.",
+  "seo": {
+    "basliq": "Google: Gemini 4 Hydrogen və Carbon kodu oğurlanıb",
+    "tesvir": "Google 24–25 dekabrda Gemini test mühitinə müdaxilə olunduğunu və iki modelin kodunun kopyalandığını açıqlayıb. İstifadəçi məlumatlarına giriş əlaməti yoxdur.",
+    "slug": "google-gemini-4-kod-ogurlugu",
+    "acar_sozler": ["Google", "Gemini 4", "Gemini 4 Hydrogen", "Gemini 4 Carbon", "kiberhücum", "Alphabet", "süni intellekt"],
+    "alt": "Google Gemini loqosu"
+  },
+  "ru": {
+    "basliq": "Google: злоумышленник скопировал код моделей Gemini 4 Hydrogen и Carbon из тестовой среды",
+    "xulase": "Google сообщила о вторжении в отдельную облачную среду для тестирования моделей Gemini 24–25 декабря. По словам компании, признаков доступа к данным клиентов и пользователей нет.",
+    "metn": [
+      "Неизвестный злоумышленник 24 и 25 декабря проник в изолированную облачную тестовую среду, где размещены модели Gemini, сообщила Google 29 декабря. По данным компании, атакующий воспользовался уязвимостью, связанной с учётными данными одного из сотрудников, и получил копии кода двух широко доступных моделей — Gemini 4 Hydrogen и Gemini 4 Carbon.",
+      "Заявление подписали вице-президент Google по инженерной безопасности Heather Adkins и директор по информационной безопасности Google Cloud Chris Betz. Команда безопасности закрыла злоумышленнику доступ к среде. Признаков вмешательства в модели, участия сотрудников, а также несанкционированного доступа к данным клиентов, пользователей или обучающим данным компания не обнаружила. Нет и следов того, что атакующий добрался до других моделей, включая ещё не представленные модели нового поколения. Продукты Google работают в обычном режиме.",
+      "Alphabet раскрыла инцидент и в отчёте по форме 8-K для Комиссии по ценным бумагам и биржам США (SEC), в разделе о существенных инцидентах кибербезопасности. Google вместе с правоохранительными органами пытается установить личность злоумышленника. Масштаб кражи компания не уточнила: в заявлении речь идёт о «коде», а не о весах моделей.",
+      "Как пишет Reuters, эксперты назвали случившееся первой публично раскрытой кражей ИИ-технологий у крупной компании из Кремниевой долины. После новости акции Alphabet подешевели почти на 2%, но к середине дня частично отыграли потери.",
+      "По словам Google, попытки получить, «дистиллировать» или вывести код ИИ-моделей компания регулярно видит как у себя, так и у других разработчиков. Для защиты она использует автоматическое обнаружение, меры против дистилляции и многоуровневые механизмы Secure AI Framework (SAIF)."
+    ],
+    "niye": "По словам Google, попытки завладеть кодом ИИ-моделей в отрасли распространены. На этот раз попытка удалась, и компании пришлось раскрыть инцидент в биржевой отчётности.",
+    "qeyd": "Какая именно часть кода моделей была получена и насколько она полезна злоумышленнику, не раскрывается.",
+    "istinad": "Информация основана на официальном [заявлении Google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) и отчёте Alphabet в SEC, данные о реакции рынка приводит Reuters.",
+    "seo": {
+      "basliq": "Google: украден код моделей Gemini 4 Hydrogen и Carbon",
+      "tesvir": "Google сообщила о вторжении в тестовую среду Gemini 24–25 декабря и краже кода двух моделей. Признаков доступа к данным пользователей нет.",
+      "slug": "google-ukraden-kod-modeley-gemini-4",
+      "acar_sozler": ["Google", "Gemini 4", "Gemini 4 Hydrogen", "Gemini 4 Carbon", "кибератака", "Alphabet", "искусственный интеллект"],
+      "alt": "Логотип Google Gemini"
+    }
+  },
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Google_Gemini_logo_2025.svg/960px-Google_Gemini_logo_2025.svg.png", "ad": "Google LLC, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Google_Gemini_logo_2025.svg", "logo": true},
+  "cixis": "2026-12-30T09:42",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Google", "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"},
+    {"ad": "Alphabet, SEC 8-K", "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"},
+    {"ad": "Reuters (SCMP)", "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach"},
+    {"ad": "9to5Google", "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"}
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "mistral-vibe-muadixile",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-28",
+  "movzu": "İstifadəçi yenilikləri",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 68,
+  "bal_izah": {"texnoloji": 18, "maraq": 15, "aktual": 15, "iqtisadi": 7, "menbe": 12, "innovasiya": 1},
+  "vaciblik": 7,
+  "basliq": "Mistral AI: noyabrda Vibe sandbox-larına müdaxilə olub, müştəri kodu ifşa oluna bilər",
+  "xulase": "Fransanın Mistral AI şirkəti noyabrın əvvəlində baş vermiş müdaxilə barədə Vibe istifadəçilərinə 24 dekabrda məlumat verməyə başlayıb və onlardan gizli açarları dəyişməyi xahiş edib.",
+  "metn": [
+    "Mistral AI Vibe kodlaşdırma və məhsuldarlıq alətlərinin işlədiyi bulud sandbox-larından «məhdud sayda»sına icazəsiz giriş olduğunu açıqlayıb. SecurityWeek-in yazdığına görə, müdaxilə noyabrın əvvəlində baş verib. Yalnız 3 və 4 noyabrda yaradılmış və hücum zamanı aktiv olan sandbox-lar risk altında olub, 4 noyabrdan sonra Vibe-a göndərilən məlumatlar təsirlənməyib.",
+    "Şirkətin müştərilərə göndərdiyi məktuba görə, istifadə qaydasından asılı olaraq ifşa oluna biləcək məlumatlar arasında GitHub repozitoriyalarındakı mənbə kodu, Vibe-a yüklənmiş fayllar, sessiyaların məzmunu və tarixçəsi var. Mistral hər sandbox-da hansı məlumatın olduğunu və nəyin kopyalandığını dəqiq təsdiqləyə bilmədiyini yazıb. Şirkət istifadəçilərə həmin mühitlərdə saxlanmış ola biləcək parol, açar və digər gizli məlumatları dəyişməyi tövsiyə edir.",
+    "The Hacker News-un məlumatına görə, Mistral girişin bir neçə saat ərzində dayandırıldığını, oğurlanmış «sistem etimadnamələrinin» ləğv edildiyini və təsirlənən bütün sandbox-ların bağlandığını bildirib. Müştərilərə bildirişlər isə 24 dekabrda, müdaxilədən təxminən yeddi həftə sonra göndərilməyə başlayıb.",
+    "Şirkət müdaxiləni nə vaxt aşkarladığını, hücumçunun içəri necə daxil olduğunu və neçə müştərinin təsirləndiyini açıqlamayıb. The Hacker News bazar ertəsinədək Mistral-ın təhlükəsizlik bülletenləri səhifəsində rəsmi bildiriş dərc olunmadığını da qeyd edir. Bloomberg-in yaydığı məlumata görə, şirkət müvafiq qurumlarla birlikdə müstəqil araşdırma aparıldığını bildirib."
+  ],
+  "niye": "Vibe kimi kodlaşdırma agentləri istifadəçinin GitHub repozitoriyalarına və gizli açarlarına çıxış alır. Belə mühitə müdaxilə yalnız AI şirkətinin deyil, onun müştərilərinin kodunu da riskə atır.",
+  "qeyd": "Mistral müştərilərə göndərdiyi məktubu öz saytında dərc etməyib. Məktubun məzmunu SecurityWeek və The Hacker News-un materiallarından götürülüb.",
+  "istinad": "BytePress-in [SecurityWeek](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/) nəşrinə istinadən verdiyi məlumata əsasən, Mistral insidenti AFP agentliyinə də təsdiqləyib.",
+  "seo": {
+    "basliq": "Mistral AI Vibe sandbox-larına müdaxilə barədə xəbərdarlıq edib",
+    "tesvir": "Mistral AI noyabrın əvvəlində Vibe sandbox-larına icazəsiz giriş olduğunu açıqlayıb. İstifadəçilərin kodu və faylları ifşa oluna bilər, açarları dəyişmək tövsiyə olunur.",
+    "slug": "mistral-vibe-muadixile",
+    "acar_sozler": ["Mistral AI", "Mistral Vibe", "kibertəhlükəsizlik", "məlumat sızması", "GitHub", "AI kodlaşdırma agenti"],
+    "alt": "Kibertəhlükəsizlik və istifadəçi yenilikləri mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "Mistral AI: в ноябре посторонний получил доступ к песочницам Vibe, код клиентов мог быть раскрыт",
+    "xulase": "Французская Mistral AI только 24 декабря начала уведомлять пользователей Vibe о вторжении, случившемся в начале ноября, и попросила их сменить секретные ключи.",
+    "metn": [
+      "Mistral AI сообщила о несанкционированном доступе к «ограниченному числу» облачных песочниц, на которых работают инструменты Vibe для программирования и продуктивности. Как пишет SecurityWeek, вторжение произошло в начале ноября. Под угрозой оказались только песочницы, созданные 3 и 4 ноября и активные во время атаки. Данные, переданные в Vibe после 4 ноября, не затронуты.",
+      "В письме клиентам компания предупреждает, что в зависимости от сценария использования могли быть раскрыты исходный код из репозиториев GitHub, загруженные в Vibe файлы, а также содержимое и история сессий. Mistral признаёт, что не может точно сказать, какие данные находились в каждой песочнице и что именно скопировано. Пользователям рекомендуют сменить пароли, ключи и другие секреты, которые могли храниться в этих средах.",
+      "По данным The Hacker News, Mistral заявила, что пресекла доступ в течение нескольких часов, отозвала украденные «системные учётные данные» и закрыла все затронутые песочницы. Уведомления клиентам начали приходить 24 декабря — примерно через семь недель после вторжения.",
+      "Когда именно компания обнаружила взлом, как злоумышленник проник внутрь и сколько клиентов пострадало, Mistral не раскрывает. The Hacker News также отмечает, что по состоянию на понедельник официального уведомления на странице бюллетеней безопасности Mistral не было. Как сообщает Bloomberg, компания заявила, что совместно с профильными ведомствами провела независимое расследование."
+    ],
+    "niye": "ИИ-агенты для программирования вроде Vibe получают доступ к репозиториям GitHub и секретным ключам пользователя. Взлом такой среды ставит под угрозу не только саму ИИ-компанию, но и код её клиентов.",
+    "qeyd": "Письмо клиентам Mistral не публиковала на своём сайте. Его содержание приводится по материалам SecurityWeek и The Hacker News.",
+    "istinad": "Как сообщает BytePress со ссылкой на издание [SecurityWeek](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/), Mistral также подтвердила инцидент агентству AFP.",
+    "seo": {
+      "basliq": "Mistral AI предупредила о взломе песочниц Vibe",
+      "tesvir": "Mistral AI сообщила о несанкционированном доступе к песочницам Vibe в начале ноября. Код и файлы пользователей могли быть раскрыты, ключи советуют сменить.",
+      "slug": "mistral-ai-vzlom-pesochnits-vibe",
+      "acar_sozler": ["Mistral AI", "Mistral Vibe", "кибербезопасность", "утечка данных", "GitHub", "ИИ-агент для программирования"],
+      "alt": "Иллюстрация на тему кибербезопасности и новинок для пользователей"
+    }
+  },
+  "cixis": "2026-12-30T10:02",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "SecurityWeek", "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"},
+    {"ad": "The Hacker News", "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"}
+  ]
+}
