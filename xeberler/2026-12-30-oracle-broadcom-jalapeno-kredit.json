@@ -1,0 +1,56 @@
+{
+  "id": "oracle-broadcom-jalapeno-kredit",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-30T06:48",
+  "movzu": "İnvestorlar və müsahibələr",
+  "nov": "Texnologiya iqtisadiyyatı",
+  "bal": 74,
+  "bal_izah": {"texnoloji": 15, "maraq": 15, "aktual": 19, "iqtisadi": 13, "menbe": 10, "innovasiya": 2},
+  "vaciblik": 7,
+  "basliq": "The Information: Oracle OpenAI-ın Jalapeño çiplərini almaq üçün Broadcom-dan 16 milyard dollara yaxın borc götürür",
+  "xulase": "Məlumata görə, Oracle çipləri alıb OpenAI-a icarəyə verə bilər. Şirkətlər xəbəri şərh etməyib, Reuters da onu müstəqil təsdiqləyə bilməyib.",
+  "metn": [
+    "Oracle OpenAI-ın xüsusi Jalapeño çiplərini almaq üçün Broadcom-dan təxminən 16 milyard dollar borc götürməyi razılaşdırıb. Bunu 29 dekabrda məsələdən xəbərdar mənbələrə istinadən The Information yazıb, Reuters isə nəşrin məlumatını yayıb. Mənbələrə görə, Broadcom Oracle-a 15,7 milyard dollara qədər kredit verməyə razılıq verib.",
+    "Sxemə görə, Oracle çiplərin sahibi ola və onları OpenAI-a icarəyə verə bilər. Bu, OpenAI üçün ilk belə maliyyələşmə razılaşması adlandırılır. The Information-ın yazdığına görə, çip alışlarının ümumi məbləği kreditdən çox ola bilər.",
+    "OpenAI Jalapeño çipini iyunda təqdim edib. Çipi şirkətin mühəndisləri Broadcom ilə birgə AI çıxarışı (inference), yəni ChatGPT kimi tətbiqlərdə sorğuların emalı üçün hazırlayıb.",
+    "Oracle bu ayın əvvəlində təqdim etdiyi hesabatda 15,7 milyard dollara qədər kredit müqaviləsi bağladığını göstərib, amma kreditorun adını açıqlamayıb. Broadcom da eyni məbləğdə kredit verdiyini ayrıca bildirib: kredit bir müştərinin AI avadanlığı alışını maliyyələşdirmək üçündür, müştərinin adı çəkilməyib.",
+    "Reuters The Information-ın məlumatını dərhal təsdiqləyə bilmədiyini yazıb. Oracle, Broadcom və OpenAI agentliyin şərh sorğularına cavab verməyib, sorğular iş saatlarından sonra göndərilib."
+  ],
+  "niye": "Razılaşma təsdiqlənsə, OpenAI öz çipləri ilə hesablama gücünü avadanlığın bütün dəyərini əvvəlcədən ödəmədən artırmaq imkanı qazanacaq. Kreditin çipi hazırlayan Broadcom-dan gəlməsi də diqqət çəkir.",
+  "qeyd": "Xəbərin ilkin mənbəyi The Information-dır, BytePress nəşrin məqaləsini birbaşa oxuya bilməyib. Şirkətlər məlumatı təsdiqləməyib. Başlıqda təxminən 16 milyard, mətnin içində isə 15,7 milyard dollara qədər kredit göstərilir.",
+  "istinad": "BytePress-in The Information nəşrinin məlumatını yayan [Reuters](https://www.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24) agentliyinə istinadən verdiyi məlumata əsasən, agentlik xəbəri müstəqil təsdiqləyə bilməyib.",
+  "seo": {
+    "basliq": "Oracle OpenAI çipləri üçün Broadcom-dan borc götürür",
+    "tesvir": "The Information-ın məlumatına görə, Oracle OpenAI-ın Jalapeño çiplərini almaq üçün Broadcom-dan 15,7 milyard dollara qədər kredit götürür.",
+    "slug": "oracle-broadcom-jalapeno-kredit",
+    "acar_sozler": ["Oracle", "Broadcom", "OpenAI", "Jalapeño", "AI çipləri", "kredit"],
+    "alt": "Texnologiya iqtisadiyyatı mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "The Information: Oracle займёт у Broadcom почти $16 млрд на чипы Jalapeño для OpenAI",
+    "xulase": "Oracle может купить чипы и сдавать их в аренду OpenAI. Компании новость не прокомментировали, Reuters не удалось её независимо подтвердить.",
+    "metn": [
+      "Oracle договорилась занять у Broadcom около $16 млрд на покупку специализированных чипов Jalapeño, разработанных для OpenAI. Об этом 29 декабря со ссылкой на осведомлённые источники сообщила The Information, её данные распространило Reuters. По словам источников, Broadcom согласилась предоставить Oracle кредит на сумму до $15,7 млрд.",
+      "Схема предполагает, что Oracle сможет владеть чипами и сдавать их в аренду OpenAI. Это называют первой подобной схемой финансирования для OpenAI. По данным The Information, общий объём закупок чипов может превысить сумму кредита.",
+      "OpenAI представила Jalapeño в июне. Инженеры компании разработали чип вместе с Broadcom для инференса — обработки запросов в приложениях вроде ChatGPT.",
+      "В начале месяца Oracle сообщила в отчётности о кредитном соглашении на сумму до $15,7 млрд, не назвав кредитора. Broadcom отдельно раскрыла выдачу кредита того же размера на финансирование закупок ИИ-оборудования одним из клиентов, имя которого не указала.",
+      "Reuters не смогло сразу подтвердить сообщение The Information. Oracle, Broadcom и OpenAI не ответили на запросы агентства, отправленные в нерабочее время."
+    ],
+    "niye": "Если сделка подтвердится, OpenAI сможет наращивать вычислительные мощности на собственных чипах, не оплачивая всё оборудование сразу. Примечательно и то, что кредит выдаёт сам разработчик чипа — Broadcom.",
+    "qeyd": "Первоисточник — The Information, ознакомиться с её статьёй напрямую BytePress не удалось. Компании информацию не подтвердили. В заголовке говорится почти о $16 млрд, в тексте — о кредите до $15,7 млрд.",
+    "istinad": "Как сообщает BytePress со ссылкой на агентство [Reuters](https://www.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24), распространившее данные The Information, независимо подтвердить их агентству не удалось.",
+    "seo": {
+      "basliq": "Oracle займёт у Broadcom деньги на чипы для OpenAI",
+      "tesvir": "По данным The Information, Oracle берёт у Broadcom кредит до $15,7 млрд на покупку чипов Jalapeño, разработанных для OpenAI, и сдачу их в аренду.",
+      "slug": "oracle-zaymyot-u-broadcom-na-chipy-jalapeno",
+      "acar_sozler": ["Oracle", "Broadcom", "OpenAI", "Jalapeño", "ИИ-чипы", "кредит"],
+      "alt": "Иллюстрация на тему технологической экономики"
+    }
+  },
+  "cixis": "2026-12-30T15:33",
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "Reuters (MarketScreener)", "url": "https://www.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24"},
+    {"ad": "Investing.com", "url": "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068"}
+  ]
+}

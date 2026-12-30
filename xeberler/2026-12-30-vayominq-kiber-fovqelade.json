@@ -1,0 +1,54 @@
+{
+  "id": "vayominq-kiber-fovqelade",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-30",
+  "movzu": "Şirkətlər və startaplar",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 68,
+  "bal_izah": {"texnoloji": 15, "maraq": 14, "aktual": 19, "iqtisadi": 5, "menbe": 13, "innovasiya": 2},
+  "vaciblik": 7,
+  "basliq": "ABŞ-ın Vayominq ştatı kiberhücumlara görə fövqəladə vəziyyət elan edib, 34-ə yaxın dövlət saytı bağlanıb",
+  "xulase": "Ştatın baş informasiya direktoru son iki hücumda süni intellektdən istifadə edildiyini düşünür. Vayominq dekabrda belə addım atan dördüncü ştatdır.",
+  "metn": [
+    "Vayominq qubernatoru Mark Gordon 28 dekabrda ştatın hökumət sistemlərinə edilən bir sıra kiberhücumlardan sonra fövqəladə vəziyyət elan edən sərəncam imzalayıb. SecurityWeek-in yazdığına görə, ştat rəsmiləri şəxsi məlumatların oğurlandığını təsdiqləyib, amma hansı məlumatların götürüldüyünü və neçə nəfərin təsirləndiyini açıqlamayıb.",
+    "Nəşrin məlumatına görə, problemlər dekabrın əvvəlində başlayıb. Təxminən 8 dekabrda ştatın maliyyə sistemi təchizatçısı CGI şübhəli fəaliyyət aşkarlayaraq sistemlərini söndürüb. Bir gün sonra Vayominq serverləri kütləvi istismar hücumuna məruz qalıb və bu barədə ştata CrowdStrike xəbər verib. 20 və 25 dekabrda isə veb serverlərdəki və tətbiqlərdəki zəifliklərdən istifadə olunub, məlumat sızması əsasən Milad günündəki hücumla əlaqələndirilir.",
+    "Ştatın baş informasiya direktoru Jeff Clines son iki hücumun sürətini və mürəkkəbliyini onlarda süni intellektdən istifadə edildiyinin əlaməti sayıb. Onun sözlərinə görə, oxşar hücumlar 25-dən çox ştatda qeydə alınıb. Vayominq-dən əvvəl Merilend, Missuri və Kanzas da fövqəladə vəziyyət elan edib.",
+    "Ştatın texnologiya departamentinin 29 dekabr tarixli yeniləməsinə görə, hücuma məruz qalan serverlər şəbəkədən ayrılıb və təxminən 34 qurumun saytı və tətbiqi təhlükəsizlik yoxlaması üçün bağlanıb. Bərpa işlərinə federal kibertəhlükəsizlik agentliyi CISA və Vayominq Milli Qvardiyası cəlb olunub. Rəsmilər sakinlərə bank və kart hesablarını izləməyi, güclü parollardan və iki mərhələli girişdən istifadə etməyi tövsiyə edir."
+  ],
+  "niye": "Hücumlar ABŞ ştatlarının veb tətbiqlərinə qarşı ölkə miqyaslı kampaniyanın bir hissəsi kimi təsvir olunur. Rəsmilər süni intellektin hücumları sürətləndirdiyini düşünür, bu da dövlət sistemlərinin müdafiəsinə tələbləri artırır.",
+  "qeyd": "Ştatın rəsmi səhifəsində 29 dekabr tarixli yeniləmədə şəxsi məlumatlara girişin hələ araşdırıldığı yazılıb, süni intellektdən bəhs edilmir. Məlumat oğurluğunun təsdiqi və AI ilə bağlı fikir SecurityWeek-in yazısındandır.",
+  "istinad": "BytePress-in [SecurityWeek](https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/) nəşrinə istinadən verdiyi məlumata əsasən, Vayominq dekabrda kiber fövqəladə vəziyyət elan edən dördüncü ştatdır.",
+  "seo": {
+    "basliq": "Vayominq kiberhücumlara görə fövqəladə vəziyyət elan edib",
+    "tesvir": "Vayominq dövlət sistemlərinə edilən kiberhücumlardan sonra fövqəladə vəziyyət elan edib. Rəsmilər son iki hücumda süni intellektdən istifadə edildiyini düşünür.",
+    "slug": "vayominq-kiber-fovqelade",
+    "acar_sozler": ["Vayominq", "kiberhücum", "fövqəladə vəziyyət", "süni intellekt", "CISA", "kibertəhlükəsizlik"],
+    "alt": "Kibertəhlükəsizlik mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "Штат Вайоминг ввёл режим ЧС из-за кибератак, отключены сайты около 34 ведомств",
+    "xulase": "Главный ИТ-директор штата считает, что в двух последних атаках использовался искусственный интеллект. Вайоминг стал четвёртым штатом, принявшим такую меру в декабре.",
+    "metn": [
+      "Губернатор Вайоминга Mark Gordon 28 декабря подписал указ о введении чрезвычайного положения после серии кибератак на государственные системы штата. Как пишет SecurityWeek, власти подтвердили кражу персональных данных, но не уточнили, какие именно сведения похищены и сколько людей пострадало.",
+      "По данным издания, проблемы начались в начале декабря. Около 8 декабря поставщик финансовой системы штата, компания CGI, обнаружила подозрительную активность и отключила свои системы. Днём позже серверы Вайоминга подверглись массовой эксплуатации уязвимостей, о чём штат предупредила CrowdStrike. 20 и 25 декабря злоумышленники воспользовались уязвимостями веб-серверов и приложений, утечку данных связывают в первую очередь с атакой в Рождество.",
+      "Главный ИТ-директор штата Jeff Clines счёл скорость и сложность двух последних атак признаком использования ИИ. По его словам, похожие атаки зафиксированы более чем в 25 штатах. До Вайоминга чрезвычайное положение ввели Мэриленд, Миссури и Канзас.",
+      "Согласно обновлению технологического департамента штата от 29 декабря, атакованные серверы отключены от сети, а сайты и приложения примерно 34 ведомств временно закрыты для проверки. К восстановлению привлечены федеральное агентство по кибербезопасности CISA и Национальная гвардия Вайоминга. Жителям советуют следить за банковскими и карточными счетами, использовать надёжные пароли и двухфакторную аутентификацию."
+    ],
+    "niye": "Атаки описываются как часть общенациональной кампании против веб-приложений американских штатов. Власти полагают, что ИИ ускоряет атаки, а это повышает требования к защите государственных систем.",
+    "qeyd": "В обновлении на официальном сайте штата от 29 декабря говорится, что доступ к персональным данным ещё проверяется, а об ИИ не упоминается. Подтверждение кражи данных и мнение об использовании ИИ приводятся по материалу SecurityWeek.",
+    "istinad": "Как сообщает BytePress со ссылкой на издание [SecurityWeek](https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/), Вайоминг стал четвёртым штатом, объявившим киберчрезвычайное положение в декабре.",
+    "seo": {
+      "basliq": "Вайоминг ввёл режим ЧС из-за кибератак",
+      "tesvir": "Вайоминг объявил чрезвычайное положение после кибератак на госсистемы штата. Власти считают, что в двух последних атаках использовался ИИ.",
+      "slug": "vayoming-vvyol-rezhim-chs-iz-za-kiberatak",
+      "acar_sozler": ["Вайоминг", "кибератака", "чрезвычайное положение", "искусственный интеллект", "CISA", "кибербезопасность"],
+      "alt": "Иллюстрация на тему кибербезопасности"
+    }
+  },
+  "cixis": "2026-12-30T15:53",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "SecurityWeek", "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"},
+    {"ad": "Wyoming ETS", "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"}
+  ]
+}
