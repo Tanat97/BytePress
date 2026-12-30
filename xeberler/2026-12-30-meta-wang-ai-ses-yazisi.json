@@ -1,0 +1,59 @@
+{
+  "id": "meta-wang-ai-ses-yazisi",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-30",
+  "movzu": "Şirkətlər və startaplar",
+  "nov": "Texnologiya iqtisadiyyatı",
+  "bal": 61,
+  "bal_izah": {"texnoloji": 8, "maraq": 17, "aktual": 19, "iqtisadi": 5, "menbe": 12, "innovasiya": 0},
+  "vaciblik": 6,
+  "basliq": "Meta-nın AI rəhbəri qapalı tədbirdə: AI biznesi insanlardan yaxşı quracaq",
+  "xulase": "The New York Times Alexandr Wang-ın startap rəhbərləri ilə qapalı söhbətinin səs yazısını əldə edib. Onun AI-ın iqtisadiyyata təsiri barədə dedikləri Meta-nın ictimai mövqeyindən fərqlənir.",
+  "metn": [
+    "Meta-nın baş AI direktoru Alexandr Wang qapalı tədbirdə deyib ki, süni intellekt pul qazanmaqda və biznes qurmaqda insanlardan üstün olacaq. 29 yaşlı rəhbərin 2026-cı ilin yayında startap rəhbərləri üçün keçirilən görüşdəki söhbətinin səs yazısını The New York Times əldə edib. Engadget və TechCrunch yazının məzmununu bu qəzetin materialına əsasən ötürüb.",
+    "Tədbiri Greenoaks investisiya şirkəti keçirib. Engadget-in yazdığına görə, söhbət 45 dəqiqə davam edib. «AI biznes qurmaqda insanlardan mütləq daha yaxşı olacaq», — nəşr Wang-ın sözlərini belə çatdırır. Onun fikrincə, süni intellektin pul qazanmaqda üstünlüyünü hamı qəbul edəcək.",
+    "Hökumətlərin AI-ın yaratdığı sərvəti yenidən bölüşdürdüyü ssenaridən danışan Wang dünyanın bəlkə də Norveçə bənzəyəcəyini deyib, kapitalizmi isə «yanlış məqsəd» adlandırıb. O, Meta-nın öz modeli olan Llama 4 haqqında da tənqidi danışıb və onu «pis model» sayıb.",
+    "TechCrunch-un yazdığına görə, Wang Meta kimi texnologiya nəhənglərinin iqtisadiyyatın içini boşalda biləcəyini bildirib. Şirkətin rəhbəri Mark Zuckerberg isə açıq çıxışlarında başqa mövqe tutur: AI işçiləri əvəz etməməli, onların imkanlarını artırmalıdır.",
+    "Meta nümayəndəsi Engadget-in sorğusuna cavabında Wang-ın şərhinə istinad edib. Wang sözlərinin kontekstdən çıxarıldığını, ondan AI-ın gələcəyi ilə bağlı provokativ ssenariləri nəzərdən keçirməyin xüsusi olaraq xahiş edildiyini bildirib. Greenoaks-ın təsisçisi Neil Mehta da oxşar izahat verib: o, Wang-ı provokativ danışmağa və narahatedici ssenarilərə toxunmağa qəsdən təhrik etdiyini söyləyib.",
+    "Wang X-dəki paylaşımında tədbirdə işlətdiyi ifadələrə görə üzr istəyib və məsuliyyəti öz üzərinə götürüb. Səs yazısında o, insanların ağlı barədə təhqiramiz söz işlədir. TechCrunch-un yazdığına görə, Wang AI risklərinə ciddi yanaşdığını və onları azaltmağın mümkün olduğuna inandığını da bildirib."
+  ],
+  "niye": "Mark Zuckerberg açıq çıxışlarında AI-ın işçiləri əvəz etməli olmadığını deyir. Səs yazısı isə şirkətin AI istiqamətinə cavabdeh olan şəxsin qapalı auditoriya qarşısında iqtisadiyyat üçün daha sərt ssenarilərdən danışdığını göstərir.",
+  "qeyd": "Məlumatın yeganə ilkin mənbəyi The New York Times-dır. BytePress qəzetin məqaləsini birbaşa oxuya bilməyib, sitatlar və təfərrüatlar Engadget və TechCrunch-un ona əsaslanan materiallarından götürülüb. Bu iki nəşr müstəqil təsdiq sayılmır.",
+  "istinad": "BytePress-in Engadget və TechCrunch vasitəsilə [The New York Times](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html) qəzetinə istinadən verdiyi məlumata əsasən, səs yazısı 2026-cı ilin yayında keçirilən qapalı tədbirə aiddir.",
+  "seo": {
+    "basliq": "Meta-nın AI rəhbəri: AI biznesi insandan yaxşı quracaq",
+    "tesvir": "NYT-nin əldə etdiyi səs yazısında Alexandr Wang AI-ın iqtisadiyyata təsirindən danışır. Sözləri Meta-nın ictimai mövqeyindən fərqlənir.",
+    "slug": "meta-wang-ai-ses-yazisi",
+    "acar_sozler": ["Meta", "Alexandr Wang", "süni intellekt", "AI və iqtisadiyyat", "Mark Zuckerberg", "Greenoaks"],
+    "alt": "Alexandr Wang mikrofonla danışır, yanında iki nəfər oturub"
+  },
+  "ru": {
+    "basliq": "Директор Meta по ИИ на закрытой встрече: ИИ будет строить бизнес лучше людей",
+    "xulase": "The New York Times получила запись закрытой беседы Alexandr Wang с руководителями стартапов. Его прогнозы о влиянии ИИ на экономику расходятся с тем, что Meta говорит публично.",
+    "metn": [
+      "Искусственный интеллект превзойдёт людей в умении зарабатывать и создавать бизнес, заявил директор Meta по ИИ Alexandr Wang на закрытой встрече с руководителями стартапов. Мероприятие прошло летом 2026 года, запись разговора получила The New York Times. Engadget и TechCrunch пересказывают её содержание по материалу газеты.",
+      "Организатором выступила инвестиционная компания Greenoaks. Беседа, по данным Engadget, длилась 45 минут. «ИИ определённо будет строить бизнес лучше, чем люди», — цитирует издание 29-летнего топ-менеджера. Превосходство ИИ в зарабатывании денег, считает он, признают все.",
+      "Говоря о сценарии, при котором государства перераспределяют созданное ИИ богатство, Wang предположил, что мир, возможно, станет похож на Норвегию. Капитализм он назвал «ложной целью». Раскритиковал он и собственную разработку Meta: модель Llama 4 он назвал «плохой».",
+      "Как пишет TechCrunch, Wang также допустил, что технологические гиганты вроде Meta могут выхолостить экономику. Публично глава компании Mark Zuckerberg придерживается другой линии: ИИ должен не заменять работников, а расширять их возможности.",
+      "Представитель Meta в ответ на запрос Engadget сослался на комментарий самого Wang. Тот заявил, что его слова вырваны из контекста и что его специально просили порассуждать о провокационных сценариях будущего ИИ. Похожее объяснение дал основатель Greenoaks Neil Mehta: по его словам, он намеренно подталкивал собеседника к провокационным высказываниям и разговору о неудобных сценариях.",
+      "Сам Wang в публикации в X извинился за выражения, которые использовал на встрече, и признал, что ответственность лежит на нём. На записи он оскорбительно отзывается об уме людей. Как пишет TechCrunch, Wang также заявил, что серьёзно относится к рискам ИИ и верит, что их можно снизить."
+    ],
+    "niye": "Публично Mark Zuckerberg говорит, что ИИ не должен заменять работников. Запись показывает, что руководитель ИИ-направления Meta в закрытой аудитории обсуждал более жёсткие сценарии для экономики.",
+    "qeyd": "Единственный первоисточник — The New York Times. Ознакомиться со статьёй газеты напрямую BytePress не удалось: цитаты и подробности взяты из основанных на ней материалов Engadget и TechCrunch, которые не являются независимым подтверждением.",
+    "istinad": "Как сообщает BytePress со ссылкой на газету [The New York Times](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html), материал которой пересказали Engadget и TechCrunch, запись была сделана на закрытом мероприятии летом 2026 года.",
+    "seo": {
+      "basliq": "Директор Meta по ИИ: ИИ будет строить бизнес лучше людей",
+      "tesvir": "В записи закрытой встречи, полученной NYT, Alexandr Wang говорит о влиянии ИИ на экономику. Его слова расходятся с публичной позицией Meta.",
+      "slug": "direktor-meta-po-ii-biznes-luchshe-lyudey",
+      "acar_sozler": ["Meta", "Alexandr Wang", "искусственный интеллект", "ИИ и экономика", "Mark Zuckerberg", "Greenoaks"],
+      "alt": "Alexandr Wang говорит в микрофон, рядом сидят двое мужчин"
+    }
+  },
+  "sekil": {"url": "https://live.staticflickr.com/65535/52530746641_9208a8c829_b.jpg", "ad": "Village Global, CC BY 2.0", "sehife": "https://www.flickr.com/photos/188046830@N04/52530746641", "izah": "Arxiv fotosu, xəbərdəki tədbirdən deyil"},
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "The New York Times", "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"},
+    {"ad": "Engadget", "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"},
+    {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"}
+  ]
+}
