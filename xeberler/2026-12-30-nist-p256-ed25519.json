@@ -1,0 +1,86 @@
+{
+  "id": "nist-p256-ed25519",
+  "dil": [
+    "az",
+    "ru"
+  ],
+  "tarix": "2026-12-30",
+  "movzu": "Siyasət və çiplər",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 79,
+  "bal_izah": {
+    "texnoloji": 22,
+    "maraq": 12,
+    "aktual": 20,
+    "iqtisadi": 6,
+    "menbe": 15,
+    "innovasiya": 4
+  },
+  "vaciblik": 8,
+  "basliq": "ABŞ P-256 və Ed25519 şifrələmə alqoritmlərindən imtina tarixini 2027-ci ilin sonuna çəkib",
+  "xulase": "NIST qərarı kvant kompüterləri sahəsindəki irəliləyiş və ABŞ-ın aparıcı AI laboratoriyalarının yeni riyazi kəşfləri ilə izah edir. Əvvəlki planda bu tarix 2030-dan sonraya qoyulmuşdu.",
+  "metn": [
+    "ABŞ-ın Milli Standartlar və Texnologiya İnstitutu (NIST) 30 dekabrda şifrələmə alqoritmlərindən keçid cədvəlini kəskin sürətləndirib. Yeni cədvələ görə, P-256 və Ed25519 daxil olmaqla 384 bitdən kiçik elliptik əyrilərə əsaslanan alqoritmlər artıq köhnəlmiş sayılır. 2027-ci il dekabrın 31-dən sonra isə onlardan yeni imzalar və açar mübadiləsi üçün istifadə qadağan olunacaq. Əvvəlki imzaların yoxlanmasına isə köhnə istifadə kimi icazə veriləcək.",
+    "Qərar NSA, CISA, NIST, Milli Kəşfiyyat Direktorluğu və Milli Kiber Direktor Ofisinin birgə bəyanatından sonra gəlib. NIST iki səbəb göstərir: kvant kompüterləri sahəsində davam edən irəliləyiş və ABŞ-ın aparıcı AI laboratoriyalarının ənənəvi açıq açarlı şifrələməyə təsir edən yeni kəşfləri. Bəyanatlarda hansı laboratoriyaların və hansı kəşflərin nəzərdə tutulduğu açıqlanmayıb.",
+    "Cədvəldə daha uzunmüddətli addımlar da var. RSA və P-384 kimi daha böyük əyrilər 2028-ci ildən sonra köhnəlmiş sayılacaq, kvant hücumlarına həssas açıq açarlı alqoritmlərin hamısının 2032-ci ildən sonra ümumi qadağası planlaşdırılır. NIST bunların yerinə ML-KEM, ML-DSA və SLH-DSA standartlarını tövsiyə edir və öz kvant davamlı standartlarına əminliyini bildirir.",
+    "The Hacker News-un yazdığına görə, NIST-in oktyabrdakı hesabatında bu əyrilərdən imtina yalnız 2030-dan sonra nəzərdə tutulurdu. Böyük Britaniyanın Milli Kibertəhlükəsizlik Mərkəzinin rəhbəri Richard Horne isə ABŞ-ın yeniləməsinin kvant davamlı şifrələməyə keçid hesablamalarını dəyişmədiyini bildirib."
+  ],
+  "niye": "P-256 və Ed25519 bu gün saytların, tətbiqlərin və SSH bağlantılarının böyük hissəsini qoruyur. Qərar şirkətlərə sistemlərini yeniləmək üçün cəmi bir il vaxt verir.",
+  "qeyd": "AI laboratoriyalarının hansı kəşfləri etdiyi rəsmi sənədlərdə açıqlanmayıb, yayılmış sistemlərə hücum faktı da göstərilməyib. Qadağa əsasən ABŞ federal sistemləri üçün standartdır.",
+  "istinad": "BytePress-in [NIST](https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition) institutunun rəsmi açıqlamasına istinadən verdiyi məlumata əsasən, yeni tarixlər əvvəlki keçid təlimatlarını əvəz edir.",
+  "seo": {
+    "basliq": "NIST P-256 və Ed25519-dan imtinanı 2027-yə çəkib",
+    "tesvir": "NIST P-256 və Ed25519 alqoritmlərini köhnəlmiş elan edib və 2027-ci ilin sonundan yeni imzalar üçün qadağan edir. Səbəb kvant irəliləyişi və AI kəşfləridir.",
+    "slug": "nist-p256-ed25519",
+    "acar_sozler": [
+      "NIST",
+      "şifrələmə",
+      "P-256",
+      "Ed25519",
+      "kvant kompüteri",
+      "NSA",
+      "kibertəhlükəsizlik"
+    ],
+    "alt": "Kibertəhlükəsizlik mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "США перенесли отказ от алгоритмов шифрования P-256 и Ed25519 на конец 2027 года",
+    "xulase": "NIST объясняет решение прогрессом в области квантовых компьютеров и новыми математическими открытиями ведущих американских ИИ-лабораторий. Прежний план предусматривал этот срок после 2030 года.",
+    "metn": [
+      "Национальный институт стандартов и технологий США (NIST) 30 декабря резко ускорил график перехода с алгоритмов шифрования. Согласно новому графику, алгоритмы на эллиптических кривых меньше 384 бит, включая P-256 и Ed25519, уже считаются устаревшими. После 31 декабря 2027 года их запретят использовать для новых подписей и обмена ключами. Проверка уже существующих подписей останется разрешённой как устаревшее использование.",
+      "Решение последовало за совместным заявлением NSA, CISA, NIST, Офиса директора национальной разведки и Офиса национального директора по кибербезопасности. NIST называет две причины: продолжающийся прогресс в области квантовых компьютеров и новые открытия ведущих американских ИИ-лабораторий, затрагивающие традиционную криптографию с открытым ключом. Какие лаборатории и какие открытия имеются в виду, в заявлениях не раскрывается.",
+      "В графике есть и более долгосрочные шаги. RSA и кривые от P-384 и выше станут устаревшими после 2028 года, а общий запрет всех уязвимых для квантовых атак алгоритмов с открытым ключом запланирован после 2032 года. Взамен NIST рекомендует стандарты ML-KEM, ML-DSA и SLH-DSA и выражает уверенность в своих постквантовых стандартах.",
+      "Как пишет The Hacker News, в октябрьском отчёте NIST отказ от этих кривых предусматривался только после 2030 года. Глава британского Национального центра кибербезопасности Richard Horne заявил, что обновление США не меняет расчётов по переходу на постквантовое шифрование."
+    ],
+    "niye": "P-256 и Ed25519 сегодня защищают значительную часть сайтов, приложений и SSH-соединений. Решение даёт компаниям всего год на обновление систем.",
+    "qeyd": "Какие открытия сделали ИИ-лаборатории, в официальных документах не раскрывается, фактов атак на действующие системы не приводится. Запрет является прежде всего стандартом для федеральных систем США.",
+    "istinad": "BytePress со ссылкой на официальное заявление [NIST](https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition) сообщает, что новые сроки заменяют прежние руководства по переходу.",
+    "seo": {
+      "basliq": "NIST перенёс отказ от P-256 и Ed25519 на 2027 год",
+      "tesvir": "NIST объявил P-256 и Ed25519 устаревшими и запрещает их для новых подписей с конца 2027 года из-за квантового прогресса и открытий ИИ-лабораторий.",
+      "slug": "nist-otkaz-ot-p256-ed25519",
+      "acar_sozler": [
+        "NIST",
+        "шифрование",
+        "P-256",
+        "Ed25519",
+        "квантовый компьютер",
+        "NSA",
+        "кибербезопасность"
+      ],
+      "alt": "Иллюстрация на тему кибербезопасности"
+    }
+  },
+  "cixis": "2026-12-31T21:24",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {
+      "ad": "NIST",
+      "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+    },
+    {
+      "ad": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+    }
+  ]
+}

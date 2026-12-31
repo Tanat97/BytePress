@@ -1,0 +1,54 @@
+{
+  "id": "zoho-musteri-melumati",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-30",
+  "movzu": "Şirkətlər və startaplar",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 72,
+  "bal_izah": {"texnoloji": 15, "maraq": 15, "aktual": 20, "iqtisadi": 6, "menbe": 15, "innovasiya": 1},
+  "vaciblik": 7,
+  "basliq": "Zoho iki əməkdaşının hesabı ələ keçirildikdən sonra müştəri məlumatlarının oğurlandığını təsdiqləyib",
+  "xulase": "Hakerlər müştərilərin adlarını, əlaqə məlumatlarını, abunə və ödəniş təfərrüatlarını kopyalayıb. Şirkət müştərilərin tətbiqlərdəki məlumatlarına və parollara toxunulmadığını bildirir.",
+  "metn": [
+    "Biznes proqramları istehsalçısı Zoho 30 dekabrda dərc etdiyi təhlükəsizlik bildirişində müştəri məlumatlarının oğurlandığını təsdiqləyib. Şirkətin açıqlamasına görə, ABŞ-da müştərilərlə işləyən iki əməkdaş sosial mühəndislik hücumuna aldanaraq giriş məlumatlarını hücumçuya verib. Hücumçu bu girişdən istifadə edərək Zoho-nun müştərilərlə əlaqə qeydlərini kopyalayıb.",
+    "Zoho-ya görə, oğurlanmış məlumatlar arasında ad, vəzifə, e-poçt, telefon, şirkət adı və ünvanı, abunə, yenilənmə, hesab-faktura, ödəniş və müqavilə təfərrüatları, həmçinin satış və dəstək komandaları ilə yazışma qeydləri ola bilər. Müştərilərin Zoho tətbiqlərində saxladığı məlumatlar, kart və bank hesabı nömrələri, parollar və giriş tokenləri isə təsirlənməyib.",
+    "Şirkət əməkdaş hesablarını təhlükəsizləşdirdiyini, başqa şübhəli fəaliyyəti yoxladığını və ABŞ hüquq-mühafizə orqanlarını məlumatlandırdığını bildirib. Neçə müştərinin təsirləndiyi açıqlanmayıb, Zoho onlarla birbaşa əlaqə saxladığını deyir.",
+    "Zoho xəbərdarlıq edir ki, ödəniş təfərrüatları dələduzların saxta hesab-fakturalarını daha inandırıcı edə bilər. Şirkət müştərilərə bank hesabının dəyişdirilməsi ilə bağlı istəkləri ödənişdən əvvəl ayrıca yoxlamağı, maliyyə komandalarını xəbərdar etməyi tövsiyə edir. The Hacker News-a görə, hücumun nə vaxt başladığı hələ məlum deyil."
+  ],
+  "niye": "Zoho dünyada milyonlarla biznesin istifadə etdiyi CRM və ofis proqramları təklif edir. Oğurlanan ödəniş təfərrüatları müştərilərə qarşı saxta hesab-faktura dələduzluğu üçün istifadə oluna bilər.",
+  "qeyd": "Təsirlənən müştərilərin sayı və hücumun başlama tarixi açıqlanmayıb. Hansı məlumatların toxunulmaz qaldığı barədə fikir Zoho-nun öz açıqlamasıdır.",
+  "istinad": "BytePress-in [Zoho](https://www.zoho.com/blog/general/security-notice.html) şirkətinin rəsmi təhlükəsizlik bildirişinə istinadən verdiyi məlumata əsasən, şirkət ABŞ hüquq-mühafizə orqanlarını məlumatlandırıb.",
+  "seo": {
+    "basliq": "Zoho müştəri məlumatlarının oğurlandığını təsdiqləyib",
+    "tesvir": "Zoho iki əməkdaşının hesabı sosial mühəndisliklə ələ keçirildikdən sonra müştərilərin əlaqə və ödəniş təfərrüatlarının kopyalandığını açıqlayıb.",
+    "slug": "zoho-musteri-melumati",
+    "acar_sozler": ["Zoho", "məlumat sızması", "sosial mühəndislik", "kibertəhlükəsizlik", "CRM", "dələduzluq"],
+    "alt": "Kibertəhlükəsizlik mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "Zoho подтвердила кражу данных клиентов после взлома учётных записей двух сотрудников",
+    "xulase": "Злоумышленники скопировали имена клиентов, контактные данные, сведения о подписках и платежах. Компания утверждает, что данные в приложениях клиентов и пароли не затронуты.",
+    "metn": [
+      "Производитель бизнес-программ Zoho в опубликованном 30 декабря уведомлении о безопасности подтвердил кражу данных клиентов. По данным компании, два сотрудника в США, работающие с клиентами, поддались атаке социальной инженерии и передали злоумышленнику свои учётные данные. С помощью этого доступа атакующий скопировал записи Zoho о взаимодействии с клиентами.",
+      "По данным Zoho, среди похищенного могут быть имя, должность, электронная почта, телефон, название и адрес компании, сведения о подписке, продлении, счетах, платежах и договорах, а также записи переписки с отделами продаж и поддержки. Данные, которые клиенты хранят в приложениях Zoho, номера карт и банковских счетов, пароли и токены входа не затронуты.",
+      "Компания сообщила, что защитила учётные записи сотрудников, проверяет другую подозрительную активность и уведомила правоохранительные органы США. Число пострадавших клиентов не раскрывается, Zoho говорит, что связывается с ними напрямую.",
+      "Zoho предупреждает, что платёжные сведения могут сделать поддельные счета мошенников убедительнее. Компания советует клиентам отдельно проверять просьбы о смене банковского счёта перед оплатой и предупредить финансовые отделы. По данным The Hacker News, когда началась атака, пока неизвестно."
+    ],
+    "niye": "Zoho предлагает CRM и офисные программы, которыми пользуются миллионы компаний по всему миру. Похищенные платёжные сведения могут использоваться для мошенничества с поддельными счетами против клиентов.",
+    "qeyd": "Число пострадавших клиентов и дата начала атаки не раскрываются. Утверждение о том, какие данные не затронуты, принадлежит самой Zoho.",
+    "istinad": "BytePress со ссылкой на официальное уведомление о безопасности [Zoho](https://www.zoho.com/blog/general/security-notice.html) сообщает, что компания уведомила правоохранительные органы США.",
+    "seo": {
+      "basliq": "Zoho подтвердила кражу данных клиентов",
+      "tesvir": "Zoho сообщила, что после взлома учётных записей двух сотрудников через социальную инженерию были скопированы контактные и платёжные сведения клиентов.",
+      "slug": "zoho-krazha-dannyh-klientov",
+      "acar_sozler": ["Zoho", "утечка данных", "социальная инженерия", "кибербезопасность", "CRM", "мошенничество"],
+      "alt": "Иллюстрация на тему кибербезопасности"
+    }
+  },
+  "cixis": "2026-12-31T21:44",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Zoho", "url": "https://www.zoho.com/blog/general/security-notice.html"},
+    {"ad": "The Hacker News", "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"}
+  ]
+}
