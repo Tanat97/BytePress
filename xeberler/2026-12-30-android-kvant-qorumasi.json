@@ -1,0 +1,54 @@
+{
+  "id": "android-kvant-qorumasi",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-30",
+  "movzu": "İstifadəçi yenilikləri",
+  "nov": "Proqram yenilikləri",
+  "bal": 76,
+  "bal_izah": {"texnoloji": 22, "maraq": 12, "aktual": 19, "iqtisadi": 4, "menbe": 15, "innovasiya": 4},
+  "vaciblik": 7,
+  "basliq": "Google Android 12 və daha yeni telefonlarda internet bağlantılarını kvant kompüterlərinə qarşı qorumağa başlayır",
+  "xulase": "Yanvar ərzində telefonlar avtomatik olaraq kvant hücumlarına davamlı şifrələmə üsuluna keçəcək. İstifadəçilərdən heç nə tələb olunmur, tərtibatçılar isə tətbiqlərini yoxlamalıdır.",
+  "metn": [
+    "Google Android 12 və daha yeni versiyalı cihazlarda şəbəkə bağlantılarının şifrələnməsini kvant kompüterləri dövrünə uyğunlaşdırır. Bunu şirkətin mühəndisləri 29 dekabrda Android Developers bloqunda açıqlayıb. Yeniliyin əsası X25519MLKEM768 adlı hibrid açar mübadiləsidir: o, klassik şifrələməni kvant hücumlarına davamlı ML-KEM alqoritmi ilə birləşdirir və TLS 1.3 bağlantılarında əsas seçim olacaq.",
+    "Bloqa görə, dəyişiklik yanvar ərzində Google Play sistem yeniləmələri ilə telefonlara çatacaq və istifadəçidən heç bir ayar tələb etməyəcək. Chrome, WebView və Cronet bu dəstəyi artıq 2024-2025-ci illərdə alıb, indi isə tətbiqlərin çoxunun istifadə etdiyi standart şəbəkə kitabxanaları da keçid edir.",
+    "Google növbəti addımları da sadalayıb. ECDSA P-256 alqoritmi ilə imzalanmış ictimai kök və aralıq sertifikatlara etibar Chrome-un 2027-ci ilin martındakı keçidindən qısa müddət sonra dayandırılacaq. 2027-ci ilin əvvəlində ML-DSA alqoritmli şəxsi sertifikatlara, ilin sonunda isə Merkle Tree Certificates adlı kvant davamlı sertifikat sisteminə dəstək planlaşdırılır.",
+    "Şirkət bunu «indi topla, sonra deşifrə et» təhlükəsi ilə izah edir: bu gün ələ keçirilən şifrəli trafik gələcəkdə güclü kvant kompüterləri ilə açıla bilər. Google tərtibatçılara serverlərinin TLS 1.3 standartına tam uyğun olduğunu yoxlamağı, P-256 sertifikatlarından imtina etməyi və tətbiqlərə sərt bərkidilmiş sertifikat yoxlamalarını martdan əvvəl çıxarmağı tövsiyə edir."
+  ],
+  "niye": "Android dünyada ən çox istifadə olunan mobil sistemdir və bu keçid milyardlarla cihazın trafikini gələcək kvant təhlükələrinə qarşı qoruyacaq. Köhnə sertifikat ayarları olan tətbiqlər isə dəyişiklikdən sonra problem yaşaya bilər.",
+  "qeyd": "Tarixlər Google-un planıdır və yayılma tədricən olacaq. Hansı cihazların «dəstəklənən» sayıldığını bloq ayrıca sadalamır.",
+  "istinad": "BytePress-in [Android Developers](https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era) bloquna istinadən verdiyi məlumata əsasən, istifadəçilərin heç bir ayarı dəyişməsi lazım deyil.",
+  "seo": {
+    "basliq": "Android 12+ telefonlar kvant davamlı şifrələməyə keçir",
+    "tesvir": "Google yanvarda Android 12 və daha yeni cihazlarda TLS bağlantıları üçün kvant hücumlarına davamlı X25519MLKEM768 açar mübadiləsini əsas seçim edir.",
+    "slug": "android-kvant-qorumasi",
+    "acar_sozler": ["Android", "Google", "kvant kompüteri", "şifrələmə", "TLS", "ML-KEM", "kibertəhlükəsizlik"],
+    "alt": "Kibertəhlükəsizlik mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "Google начинает защищать интернет-соединения смартфонов на Android 12 и новее от квантовых компьютеров",
+    "xulase": "В течение января телефоны автоматически перейдут на устойчивый к квантовым атакам способ шифрования. От пользователей ничего не требуется, а разработчикам стоит проверить свои приложения.",
+    "metn": [
+      "Google адаптирует шифрование сетевых соединений на устройствах с Android 12 и новее к эпохе квантовых компьютеров. Об этом 29 декабря сообщили инженеры компании в блоге Android Developers. Основа обновления — гибридный обмен ключами X25519MLKEM768: он сочетает классическое шифрование с устойчивым к квантовым атакам алгоритмом ML-KEM и станет основным вариантом для соединений TLS 1.3.",
+      "Согласно блогу, изменение придёт на телефоны в течение января через системные обновления Google Play и не потребует от пользователя никаких настроек. Chrome, WebView и Cronet получили такую поддержку ещё в 2024–2025 годах, а теперь на неё переходят и стандартные сетевые библиотеки, которыми пользуется большинство приложений.",
+      "Google перечислила и следующие шаги. Доверие к публичным корневым и промежуточным сертификатам, подписанным алгоритмом ECDSA P-256, прекратится вскоре после перехода Chrome в марте 2027 года. В начале 2027 года планируется поддержка частных сертификатов на алгоритме ML-DSA, а позже в том же году — квантово-устойчивой системы сертификатов Merkle Tree Certificates.",
+      "Компания объясняет это угрозой «собери сейчас, расшифруй потом»: перехваченный сегодня зашифрованный трафик в будущем можно будет вскрыть мощными квантовыми компьютерами. Google советует разработчикам проверить полное соответствие серверов стандарту TLS 1.3, отказаться от сертификатов P-256 и убрать жёсткое закрепление сертификатов в приложениях до марта."
+    ],
+    "niye": "Android — самая распространённая мобильная система в мире, и этот переход защитит трафик миллиардов устройств от будущих квантовых угроз. Приложения со старыми настройками сертификатов после изменения могут работать с ошибками.",
+    "qeyd": "Сроки — это план Google, распространение будет постепенным. Какие устройства считаются «поддерживаемыми», в блоге отдельно не уточняется.",
+    "istinad": "BytePress со ссылкой на блог [Android Developers](https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era) сообщает, что пользователям не нужно менять никаких настроек.",
+    "seo": {
+      "basliq": "Смартфоны на Android 12+ переходят на квантово-устойчивое шифрование",
+      "tesvir": "Google в январе сделает основным для TLS-соединений на Android 12 и новее устойчивый к квантовым атакам обмен ключами X25519MLKEM768.",
+      "slug": "android-kvantovo-ustojchivoe-shifrovanie",
+      "acar_sozler": ["Android", "Google", "квантовый компьютер", "шифрование", "TLS", "ML-KEM", "кибербезопасность"],
+      "alt": "Иллюстрация на тему кибербезопасности"
+    }
+  },
+  "cixis": "2026-12-31T18:46",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Android Developers Blog", "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"},
+    {"ad": "9to5Google", "url": "https://9to5google.com/2026/12/30/android-quantum-era-security-updates/"}
+  ]
+}
