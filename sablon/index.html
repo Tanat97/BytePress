@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BYTEPRESS.AZ: texnologiyanın nəbzi</title>
 <meta name="description" id="metad" content="BytePress: Azərbaycan və rus dillərində texnologiya xəbərləri. Süni intellekt, çiplər, startaplar, investisiyalar, kibertəhlükəsizlik və yeni məhsullar.">
-<link rel="canonical" href="https://tanat97.github.io/zolaq/">
+<link rel="canonical" href="https://tanat97.github.io/BytePress/">
 <meta name="theme-color" content="#060d24">
 <meta property="og:site_name" content="BYTEPRESS.AZ">
 <meta property="og:type" content="website" id="ogtip">
 <meta property="og:title" id="ogt" content="BYTEPRESS.AZ: texnologiyanın nəbzi">
 <meta property="og:description" id="ogd" content="Azərbaycan və rus dillərində texnologiya xəbərləri: süni intellekt, çiplər, startaplar, investisiyalar və yeni məhsullar.">
-<meta property="og:image" content="https://tanat97.github.io/zolaq/img/og.png">
+<meta property="og:image" content="https://tanat97.github.io/BytePress/img/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="az_AZ"><meta property="og:locale:alternate" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" href="fonts/plex-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"BYTEPRESS.AZ","alternateName":"BytePress","slogan":"Texnologiyanın nəbzi","url":"https://tanat97.github.io/zolaq/","logo":"https://tanat97.github.io/zolaq/img/icon-512.png","inLanguage":["az","ru"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"BYTEPRESS.AZ","alternateName":"BytePress","slogan":"Texnologiyanın nəbzi","url":"https://tanat97.github.io/BytePress/","logo":"https://tanat97.github.io/BytePress/img/icon-512.png","inLanguage":["az","ru"]}</script>
 <script type="application/ld+json" id="ld"></script>
 <style>
 @font-face{font-family:"Montserrat";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/montserrat-cyrillic.woff2) format("woff2");unicode-range:U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116}
@@ -308,7 +308,7 @@ addEventListener("scroll",ireli,{passive:true});
 // SEO: başlıq və təsvir seçilmiş dilə və xəbərə görə
 const seo=x=>{const o=x&&(ru(x)||x).seo,tt=x?(o?.basliq||T(x,"basliq"))+" | BYTEPRESS.AZ":t("title"),d=x?o?.tesvir||T(x,"xulase"):t("desc");
  document.title=tt;$("metad").setAttribute("content",d);$("ogt").setAttribute("content",tt);$("ogd").setAttribute("content",d);$("ogtip").setAttribute("content",x?"article":"website");
- $("ld").textContent=x?JSON.stringify({"@context":"https://schema.org","@type":"NewsArticle",headline:T(x,"basliq"),description:d,inLanguage:az1(x)?"az":L,datePublished:cx(x).length>10?cx(x)+":00+04:00":cx(x),articleSection:ad(x.movzu),keywords:(o?.acar_sozler||[]).join(", "),image:x.sekil&&/^https:/.test(x.sekil.url)?[x.sekil.url]:undefined,publisher:{"@type":"NewsMediaOrganization",name:"BYTEPRESS.AZ",logo:{"@type":"ImageObject",url:"https://tanat97.github.io/zolaq/img/icon-512.png"}}}).replace(/</g,"\\u003c"):""};
+ $("ld").textContent=x?JSON.stringify({"@context":"https://schema.org","@type":"NewsArticle",headline:T(x,"basliq"),description:d,inLanguage:az1(x)?"az":L,datePublished:cx(x).length>10?cx(x)+":00+04:00":cx(x),articleSection:ad(x.movzu),keywords:(o?.acar_sozler||[]).join(", "),image:x.sekil&&/^https:/.test(x.sekil.url)?[x.sekil.url]:undefined,publisher:{"@type":"NewsMediaOrganization",name:"BYTEPRESS.AZ",logo:{"@type":"ImageObject",url:"https://tanat97.github.io/BytePress/img/icon-512.png"}}}).replace(/</g,"\\u003c"):""};
 // hash: "" (son seçilmiş dil), #lent, #<id> (AZ), #ru, #ru/<slug> (RU)
 const oxu=()=>{let h=decodeURIComponent(location.hash.slice(1)),d=L;
  if(h==="ru"||h.startsWith("ru/")){d="ru";h=h.slice(3)}else if(h)d="az";

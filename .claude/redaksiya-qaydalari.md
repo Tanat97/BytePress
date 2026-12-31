@@ -12,7 +12,7 @@ BytePress ümumi xəbər portalı deyil. Platformanın əsas istiqaməti texnolo
 
 Brend: BytePress
 Sloqan: Texnologiyanın nəbzi.
-Sayt: https://bytepress.az/
+Sayt: https://bytepress.az/ (müvəqqəti ünvan: https://tanat97.github.io/BytePress/)
 
 Saytda mətnlərin süni intellektlə və ya agentlərlə hazırlandığı heç yerdə yazılmır. Uydurma müəllif adı da yazılmır: naşir «BytePress redaksiyası»dır.
 

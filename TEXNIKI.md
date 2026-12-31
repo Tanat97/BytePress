@@ -73,7 +73,7 @@ Fayl: `.github/workflows/xeber.yml`.
 Repoda `ANTHROPIC_API_KEY` adlı sirr (secret) olmayana qədər axın heç nə etmir: hər 20 dəqiqədə yalnız bir neçə saniyəlik yoxlama işləyir və dayanır.
 
 1. https://console.anthropic.com saytında API açarı yaradın.
-2. GitHub: `zolaq` reposu → Settings → Secrets and variables → Actions → New repository secret.
+2. GitHub: `BytePress` reposu → Settings → Secrets and variables → Actions → New repository secret.
 3. Name: `ANTHROPIC_API_KEY`, Secret: açarın özü. Save.
 4. İstəyə bağlı: Variables bölməsində `BYTEPRESS_MODEL` dəyişəni ilə modeli seçmək olar (boşdursa, Claude Code-un standart modeli).
 5. Actions → «Xeber yoxlamasi (20 deqiqe)» → Run workflow ilə ilk axını əllə sınaqdan keçirin.

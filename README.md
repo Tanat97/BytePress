@@ -1,6 +1,6 @@
 # BYTEPRESS.AZ
 
-Texnologiyanın nəbzi. Azərbaycan və rus dillərində texnologiya xəbərləri: https://tanat97.github.io/zolaq/
+Texnologiyanın nəbzi. Azərbaycan və rus dillərində texnologiya xəbərləri: https://tanat97.github.io/BytePress/
 
 Süni intellekt agentləri dünya mediasını araşdırır, xəbərləri 100 ballıq sistemlə seçir, mənbələrlə tutuşdurur və iki dildə ayrıca yazır. Xəbərlər bala görə sıralanır və 20 dəqiqədən bir saytda çıxır. Redaksiya qaydaları: [`.claude/redaksiya-qaydalari.md`](.claude/redaksiya-qaydalari.md). Texniki quruluş və avtomatik yoxlama: [`TEXNIKI.md`](TEXNIKI.md).
 
@@ -12,7 +12,7 @@ Süni intellekt agentləri dünya mediasını araşdırır, xəbərləri 100 bal
 | `.github/workflows/xeber.yml` | Hər 20 dəqiqədən bir avtomatik yoxlama (açar əlavə olunanda işləyir) |
 | `.claude/commands/xeber.md` | Bütün axını işə salan `/xeber` əmri |
 | `sekil.ps1` | Başlıqdakı adlar üzrə açıq lisenziyalı foto və loqo axtarır |
-| `docs/admin.html` | Admin panel: https://tanat97.github.io/zolaq/admin.html |
+| `docs/admin.html` | Admin panel: https://tanat97.github.io/BytePress/admin.html |
 | `silinenler.json` | Adminin sildiyi xəbərlər, agentlər onları təkrar yazmır |
 | `planla.ps1` | Bala görə 20 dəqiqəlik çıxış vaxtları verir |
 | `yayimla.ps1` | Xəbərləri yoxlayır, `docs/index.html` səhifəsini qurur |

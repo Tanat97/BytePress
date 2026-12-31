@@ -1,7 +1,7 @@
 // BYTEPRESS.AZ admin paneli: xəbərləri birbaşa GitHub reposuna yazır. Açar yalnız api.github.com-a göndərilir.
 (() => {
 "use strict";
-const SAHIB = "Tanat97", REPO = "zolaq", BUDAQ = "main", YER = "zolaq-admin-acar";
+const SAHIB = "Tanat97", REPO = "BytePress", BUDAQ = "main", YER = "zolaq-admin-acar";
 const MOVZU = ["Süni intellekt", "Siyasət və çiplər", "İnvestorlar və müsahibələr", "Şirkətlər və startaplar", "İstifadəçi yenilikləri", "Trendlər"];
 const ETIBAR = ["iki mənbə", "rəsmi mənbə", "tək mənbə", "qeyri-rəsmi"];
 const SIRA = ["id", "dil", "tarix", "movzu", "nov", "bal", "bal_izah", "vaciblik", "basliq", "xulase", "metn", "niye", "qeyd", "istinad", "seo", "ru", "video", "sabit", "cixis", "sekil", "etibar", "menbeler"];
@@ -33,7 +33,7 @@ async function gql(query, variables) {
   if (!r.ok || j.errors) {
     const m = (j.errors || []).map(e => e.message).join("; ") || j.message || "HTTP " + r.status, e = new Error(m);
     e.kohne = (j.errors || []).some(x => x.type === "STALE_DATA") || /expected branch to point to|expectedHeadOid/i.test(m);
-    if (/not accessible by personal access token/i.test(m)) e.message = "Bu açarın yazmaq icazəsi yoxdur. «Contents: Read and write» və zolaq reposu seçilmiş yeni açar yaradın.";
+    if (/not accessible by personal access token/i.test(m)) e.message = "Bu açarın yazmaq icazəsi yoxdur. «Contents: Read and write» və BytePress reposu seçilmiş yeni açar yaradın.";
     throw e;
   }
   return j.data;
@@ -42,7 +42,7 @@ async function yukle() {
   const d = await gql(`query($o:String!,$n:String!){repository(owner:$o,name:$n){ref(qualifiedName:"refs/heads/${BUDAQ}"){target{oid ... on Commit{
     x:file(path:"xeberler"){object{... on Tree{entries{name object{... on Blob{text}}}}}} t:file(path:"sablon/index.html"){object{... on Blob{text}}} s:file(path:"silinenler.json"){object{... on Blob{text}}}}}}}}`, { o: SAHIB, n: REPO });
   const c = d.repository?.ref?.target;
-  if (!c) throw new Error("Bu açar zolaq reposunu görmür. Açar yaradanda həmin reponu seçin.");
+  if (!c) throw new Error("Bu açar BytePress reposunu görmür. Açar yaradanda həmin reponu seçin.");
   const yeni = c.x.object.entries.filter(f => f.name.endsWith(".json")).map(f => {
     let x; try { x = JSON.parse(f.object.text); } catch { throw new Error("Fayl oxunmadı: " + f.name); }
     return { fayl: f.name, xam: f.object.text, x };
