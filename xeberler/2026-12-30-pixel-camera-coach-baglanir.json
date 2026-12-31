@@ -1,0 +1,54 @@
+{
+  "id": "pixel-camera-coach-baglanir",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-30",
+  "movzu": "İstifadəçi yenilikləri",
+  "nov": "Proqram yenilikləri",
+  "bal": 62,
+  "bal_izah": {"texnoloji": 12, "maraq": 13, "aktual": 18, "iqtisadi": 3, "menbe": 14, "innovasiya": 2},
+  "vaciblik": 5,
+  "basliq": "Google Pixel telefonlarından AI ilə işləyən Camera Coach funksiyasını 31 yanvarda çıxarır",
+  "xulase": "Şirkət funksiyadan az istifadə edildiyini bildirir. Dəyişiklik Pixel 10a, Pixel 10 və Pixel 11 sahiblərinə aiddir.",
+  "metn": [
+    "Google Pixel smartfonlarının kamera tətbiqindəki Camera Coach funksiyasını 31 yanvardan söndürür. Android Authority-nin yazdığına görə, şirkət bunu nəşrə göndərdiyi məktubda təsdiqləyib və səbəbi belə izah edib: funksiyadan məhdud istifadə olunub. Google Pixel 10a, Pixel 10 və Pixel 11 sahiblərinə bu barədə e-poçtla məlumat göndərir.",
+    "Camera Coach Pixel 10 seriyası ilə birlikdə 2025-ci ildə təqdim olunmuşdu. Funksiya Gemini süni intellekti ilə kadrı təhlil edir, istifadəçidən necə şəkil istədiyini soruşur və addım-addım məsləhət verirdi: bucağı dəyişmək, yaxınlaşmaq, başqa rejimə keçmək kimi. O, səhnə üçün nümunə şəkillər də yarada bilirdi. Funksiyanı istifadəçi özü ayrıca işə salmalı idi.",
+    "PetaPixel 9to5Google-a istinadən yazır ki, Google bu addımla komandanın insanların hər gün istifadə etdiyi digər kamera imkanlarına fokuslanacağını bildirib. Şirkətin sözlərinə görə, foto məsləhətləri Camera və My Pixel tətbiqlərində qalır, kadrı düzləməyə kömək edən ipuçları da işləməyə davam edəcək. Pixel-də quraşdırılmış Gemini köməkçisi də fotoqrafiya suallarına cavab verə bilir.",
+    "Android Authority oxucuları arasında keçirilən sorğuda 305 nəfərin 68 faizi Camera Coach-dan heç istifadə etmədiyini bildirib. Bəzi istifadəçilər isə bu il Pixel 11 ilə gələn Magic Capture funksiyasının onu artıq lazımsız etdiyini düşünür."
+  ],
+  "niye": "Google buraxılış zamanı geniş reklam etdiyi AI funksiyalarından birini bir ildən çox sonra çıxarır. Bu, telefonlara əlavə olunan AI imkanlarının hamısının istifadəçilər arasında tutmadığını göstərir.",
+  "qeyd": "Sorğu nəticələri Android Authority oxucularının səsverməsidir, elmi araşdırma deyil. Magic Capture ilə bağlı fikir istifadəçi şərhlərindəndir.",
+  "istinad": "BytePress-in [Android Authority](https://www.androidauthority.com/google-killing-camera-coach-pixel-phones-3750531/) nəşrinə istinadən verdiyi məlumata əsasən, Google funksiyanın bağlanmasını nəşrə məktubla təsdiqləyib.",
+  "seo": {
+    "basliq": "Google Pixel-dən Camera Coach funksiyasını çıxarır",
+    "tesvir": "Google Pixel 10 və Pixel 11 telefonlarındakı AI əsaslı Camera Coach funksiyasını az istifadə olunduğu üçün 31 yanvarda söndürür.",
+    "slug": "pixel-camera-coach-baglanir",
+    "acar_sozler": ["Google", "Pixel", "Camera Coach", "Gemini", "Pixel 11", "kamera", "süni intellekt"],
+    "alt": "Smartfon kamerası mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "Google уберёт из смартфонов Pixel ИИ-функцию Camera Coach 31 января",
+    "xulase": "Компания объясняет решение тем, что функцией пользовались мало. Изменение касается владельцев Pixel 10a, Pixel 10 и Pixel 11.",
+    "metn": [
+      "Google отключит функцию Camera Coach в приложении камеры смартфонов Pixel с 31 января. Как пишет Android Authority, компания подтвердила это в письме изданию и объяснила, что функцией пользовались ограниченно. Владельцам Pixel 10a, Pixel 10 и Pixel 11 Google рассылает уведомления по электронной почте.",
+      "Camera Coach появилась вместе с серией Pixel 10 в 2025 году. Функция с помощью ИИ Gemini анализировала кадр, спрашивала, какой снимок хочет получить пользователь, и давала пошаговые советы: сменить ракурс, подойти ближе, переключить режим. Она также умела создавать примеры снимков для сцены. Включать функцию нужно было вручную.",
+      "PetaPixel со ссылкой на 9to5Google пишет, что, по словам Google, этот шаг позволит команде сосредоточиться на других возможностях камеры, которыми люди пользуются постоянно. Советы по съёмке, по данным компании, останутся в приложениях Camera и My Pixel, подсказки по выравниванию кадра тоже продолжат работать. Встроенный в Pixel ассистент Gemini также отвечает на вопросы о фотографии.",
+      "В опросе читателей Android Authority 68% из 305 проголосовавших ответили, что ни разу не пользовались Camera Coach. Часть пользователей считает, что функцию сделала ненужной Magic Capture, появившаяся в этом году на Pixel 11."
+    ],
+    "niye": "Google убирает одну из ИИ-функций, которые активно рекламировала на запуске, более чем через год. Это показывает, что не все ИИ-возможности в смартфонах приживаются у пользователей.",
+    "qeyd": "Результаты опроса отражают голосование читателей Android Authority, а не научное исследование. Мнение о Magic Capture взято из комментариев пользователей.",
+    "istinad": "BytePress со ссылкой на [Android Authority](https://www.androidauthority.com/google-killing-camera-coach-pixel-phones-3750531/) сообщает, что Google подтвердила отключение функции в письме изданию.",
+    "seo": {
+      "basliq": "Google уберёт Camera Coach из смартфонов Pixel",
+      "tesvir": "Google отключит ИИ-функцию Camera Coach на Pixel 10 и Pixel 11 с 31 января, так как ею мало пользовались.",
+      "slug": "google-uberet-camera-coach-iz-pixel",
+      "acar_sozler": ["Google", "Pixel", "Camera Coach", "Gemini", "Pixel 11", "камера", "ИИ"],
+      "alt": "Иллюстрация на тему камеры смартфона"
+    }
+  },
+  "cixis": "2026-12-31T11:11",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Android Authority", "url": "https://www.androidauthority.com/google-killing-camera-coach-pixel-phones-3750531/"},
+    {"ad": "PetaPixel", "url": "https://petapixel.com/2026/12/30/google-is-removing-the-legitimately-helpful-camera-coach-from-pixel-phones/"}
+  ]
+}
