@@ -1,0 +1,53 @@
+{
+  "id": "iphone-p7-stealer",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-30",
+  "movzu": "İstifadəçi yenilikləri",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 72,
+  "bal_izah": {"texnoloji": 20, "maraq": 15, "aktual": 19, "iqtisadi": 3, "menbe": 12, "innovasiya": 3},
+  "vaciblik": 7,
+  "basliq": "Minlərlə iPhone məlumat oğurlayan zərərli proqramla yoluxub, o, idarəetmə ünvanlarını brend loqolarında gizlədir",
+  "xulase": "iVerify-in araşdırmasına görə, P7 adlı proqram 90-dan çox ölkədə yayılıb və saxta video saytları vasitəsilə köhnə iOS versiyalı telefonlara düşür. Mütəxəssislər sistemi yeniləməyi tövsiyə edir.",
+  "metn": [
+    "Mobil təhlükəsizlik şirkəti iVerify iPhone istifadəçilərinə qarşı P7 adlı məlumat oğurlayan zərərli proqramla bağlı kampaniya aşkarlayıb. The Hacker News-un yazdığına görə, minlərlə cihaz 90-dan çox ölkə və ərazidə yoluxub. Siyahıda Meksika, Fransa, Almaniya, Nigeriya, Misir, Vyetnam və Filippin də var. Telefonlar əsasən saxta qısa serial və kitab saytları vasitəsilə yoluxur, bu saytlar iOS-dakı zəifliklərdən istifadə edən alət dəstini işə salır.",
+    "Proqram iCloud Keychain parollarını, Apple Notes qeydlərini, kriptovalyuta cüzdanlarına aid məlumatları, WeChat yazışmalarını, həmçinin WeChat, WhatsApp və Telegram-dakı şəkilləri oğurlayır. Yeni versiyalardan biri cüzdan tətbiqlərindəki mətn sahələrini saniyədə beş dəfə oxuyan klaviatura casusu da əlavə edib.",
+    "Kampaniyanın ən qeyri-adi tərəfi idarəetmə serverlərinin gizlədilmə üsuludur. Proqramın içində server ünvanı yoxdur: o, AWS, Alibaba və ya Tencent bulud xidmətlərindən Nike, Facebook və ya Telegram loqosunu yükləyir, server siyahısı isə şəklin piksellərində gizlədilib. Bu trafik telefonun tanınmış brendin şəklini yükləməsinə bənzədiyi üçün onu aşkarlamaq çətindir. iVerify alət dəstinin bir operator tərəfindən, ehtimal ki, materik Çindən bir neçə qrupa satıldığını və ya icarəyə verildiyini düşünür.",
+    "Nəşr köhnə iOS versiyalarından istifadə edənlərə iOS 27.3.1-ə, iOS 27-ni dəstəkləməyən cihazlarda isə iOS 18.7.13-ə yenilənməyi tövsiyə edir. Amazon kampaniyada istifadə olunan 25 bulud yaddaşından altısını artıq bağlayıb. Apple məsələ ilə bağlı açıqlama verməyib."
+  ],
+  "niye": "Kampaniya ölkə seçmədən geniş istifadəçi kütləsini hədəf alır və parollarla kripto cüzdanlarını oğurlayır. Yoluxmanın əsas səbəbi telefonun vaxtında yenilənməməsidir.",
+  "qeyd": "Yoluxmuş cihazların sayı və ölkələr iVerify-in məlumatıdır, müstəqil yoxlanmayıb. Hücumun Çinlə əlaqəsi şirkətin ehtimalıdır.",
+  "istinad": "BytePress-in [The Hacker News](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html) nəşrinə istinadən verdiyi məlumata əsasən, kampaniyanı iVerify şirkəti aşkarlayıb.",
+  "seo": {
+    "basliq": "P7 zərərli proqramı minlərlə iPhone-u yoluxdurub",
+    "tesvir": "iVerify iPhone-lardan parol, qeyd və kripto cüzdan məlumatlarını oğurlayan P7 proqramını aşkarlayıb. O, server ünvanlarını brend loqolarında gizlədir.",
+    "slug": "iphone-p7-stealer",
+    "acar_sozler": ["iPhone", "zərərli proqram", "iVerify", "iOS", "kriptovalyuta", "kibertəhlükəsizlik"],
+    "alt": "Kibertəhlükəsizlik mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "Тысячи iPhone заражены программой-похитителем данных, которая прячет адреса серверов в логотипах брендов",
+    "xulase": "По данным iVerify, программа P7 распространилась более чем в 90 странах и попадает на телефоны со старыми версиями iOS через поддельные видеосайты. Специалисты советуют обновить систему.",
+    "metn": [
+      "Компания по мобильной безопасности iVerify обнаружила кампанию против пользователей iPhone с программой-похитителем данных P7. Как пишет The Hacker News, заражены тысячи устройств более чем в 90 странах и территориях. В списке есть Мексика, Франция, Германия, Нигерия, Египет, Вьетнам и Филиппины. Телефоны заражаются в основном через поддельные сайты коротких сериалов и книг, которые запускают набор эксплойтов для уязвимостей iOS.",
+      "Программа похищает пароли из iCloud Keychain, заметки Apple Notes, данные криптовалютных кошельков, переписку WeChat, а также изображения из WeChat, WhatsApp и Telegram. В одной из новых версий появился кейлоггер, который пять раз в секунду считывает текстовые поля в приложениях-кошельках.",
+      "Самая необычная черта кампании — способ сокрытия управляющих серверов. Адреса сервера в самой программе нет: она загружает логотип Nike, Facebook или Telegram из облачных хранилищ AWS, Alibaba или Tencent, а список серверов спрятан в пикселях изображения. Такой трафик похож на загрузку картинки известного бренда, поэтому его сложно обнаружить. iVerify считает, что набор эксплойтов продаёт или сдаёт в аренду нескольким группам один оператор, вероятно, из материкового Китая.",
+      "Издание советует пользователям старых версий iOS обновиться до iOS 27.3.1, а на устройствах без поддержки iOS 27 — до iOS 18.7.13. Amazon уже отключила шесть из 25 облачных хранилищ, использованных в кампании. Apple не комментировала ситуацию."
+    ],
+    "niye": "Кампания нацелена на широкий круг пользователей без привязки к стране и крадёт пароли и криптокошельки. Главная причина заражения — несвоевременное обновление телефона.",
+    "qeyd": "Число заражённых устройств и список стран приводятся по данным iVerify и не проверены независимо. Связь атаки с Китаем — предположение компании.",
+    "istinad": "BytePress со ссылкой на [The Hacker News](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html) сообщает, что кампанию обнаружила компания iVerify.",
+    "seo": {
+      "basliq": "Программа P7 заразила тысячи iPhone",
+      "tesvir": "iVerify обнаружила программу P7, которая крадёт с iPhone пароли, заметки и данные криптокошельков и прячет адреса серверов в логотипах брендов.",
+      "slug": "iphone-p7-pohititel-dannyh",
+      "acar_sozler": ["iPhone", "вредоносная программа", "iVerify", "iOS", "криптовалюта", "кибербезопасность"],
+      "alt": "Иллюстрация на тему кибербезопасности"
+    }
+  },
+  "cixis": "2026-12-31T19:40",
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "The Hacker News", "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"}
+  ]
+}
