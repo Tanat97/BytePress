@@ -5664,6 +5664,113 @@ footer h2{font-size:18px;margin-bottom:12px}footer p{margin:0 0 12px;max-width:7
     {"ad": "Zoho", "url": "https://www.zoho.com/blog/general/security-notice.html"},
     {"ad": "The Hacker News", "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"}
   ]
+},
+{
+  "id": "apache-syncope-sizma",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-30",
+  "movzu": "Şirkətlər və startaplar",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 65,
+  "bal_izah": {"texnoloji": 18, "maraq": 12, "aktual": 15, "iqtisadi": 3, "menbe": 15, "innovasiya": 2},
+  "vaciblik": 6,
+  "basliq": "Apache Software Foundation-ın daxili sistemlərinə ictimai demo serveri vasitəsilə müdaxilə olunub",
+  "xulase": "Hücumçu Apache Syncope-un açıq demosundan istifadə edərək ehtiyat nüsxələrə və orada saxlanan giriş məlumatlarına çatıb. Fond layihələrin mənbə kodunun və buraxılışların zərər görmədiyini bildirir.",
+  "metn": [
+    "Açıq mənbəli proqram təminatının ən böyük təşkilatlarından olan Apache Software Foundation (ASF) daxili infrastrukturuna icazəsiz giriş olduğunu açıqlayıb. Fondun 21 dekabr tarixli təhlükəsizlik bildirişinə görə, müdaxilə 8 dekabrda aşkarlanıb. Kənar şəxslər bəzi daxili sistemlərə, o cümlədən ehtiyat nüsxələrə və orada saxlanan giriş məlumatlarına çatıb.",
+    "Araşdırma girişin mənbəyini ictimaiyyətə açıq olan Apache Syncope demo serverinə bağlayıb. Kimlik idarəetməsi proqramı olan Syncope-un bu demosu sınaq üçün ziyarətçilərə administrator giriş məlumatlarını verirdi. Proqrama standart olaraq daxil edilən komponent isə administratora serverdə əmr icra etməyə imkan yaradırdı. Zəiflik CVE-2026-149407 kodu ilə qeydə alınıb və 18 dekabrda çıxan Syncope 4.1.5 və 4.2.0 versiyalarında aradan qaldırılıb.",
+    "ASF demonu söndürdüyünü, hücumçunun istifadə etdiyi yolları bağladığını, risk altında olan giriş məlumatlarını dəyişdiyini və təsirlənən layihələrlə əlaqə saxladığını bildirib. Fondun sözlərinə görə, heç bir ASF layihəsinin mənbə kodu və ya buraxılışları zərər görməyib.",
+    "The Hacker News-un yazdığına görə, hansısa məlumatın kopyalanıb-kopyalanmadığı, ələ keçirilən girişlərin başqa yerdə istifadə olunub-olunmadığı və hücumun arxasında kimin dayandığı hələ məlum deyil. Syncope istifadə edən şirkətlərə yeni versiyaya keçmək və əmr icra edən konnektoru silmək tövsiyə olunur."
+  ],
+  "niye": "Apache layihələri dünyada saysız serverin və şirkət sisteminin əsasını təşkil edir. Hadisə açıq demo serverlərin belə ciddi təhlükəsizlik riski yarada biləcəyini göstərir.",
+  "qeyd": "Mənbə kodunun zərər görmədiyi barədə fikir ASF-in öz qiymətləndirməsidir. Bildiriş 21 dekabrda dərc olunub, geniş yayılması isə 30 dekabrda olub.",
+  "istinad": "BytePress-in [Apache Software Foundation](https://infra.apache.org/blog/security-notice-2026.html) fondunun rəsmi təhlükəsizlik bildirişinə istinadən verdiyi məlumata əsasən, müdaxilə 8 dekabrda aşkarlanıb.",
+  "seo": {
+    "basliq": "Apache Software Foundation-a Syncope demosu vasitəsilə müdaxilə olunub",
+    "tesvir": "Hücumçu Apache Syncope-un ictimai demo serveri vasitəsilə ASF-in daxili sistemlərinə, ehtiyat nüsxələrə və giriş məlumatlarına çatıb.",
+    "slug": "apache-syncope-sizma",
+    "acar_sozler": ["Apache", "ASF", "Syncope", "məlumat sızması", "açıq mənbə", "kibertəhlükəsizlik"],
+    "alt": "Kibertəhlükəsizlik mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "Во внутренние системы Apache Software Foundation проникли через публичный демо-сервер",
+    "xulase": "Злоумышленник через открытую демоверсию Apache Syncope получил доступ к резервным копиям и хранившимся там учётным данным. Фонд утверждает, что исходный код проектов и релизы не пострадали.",
+    "metn": [
+      "Apache Software Foundation (ASF), одна из крупнейших организаций в мире открытого ПО, сообщила о несанкционированном доступе к своей внутренней инфраструктуре. Согласно уведомлению фонда от 21 декабря, вторжение обнаружили 8 декабря. Посторонние получили доступ к некоторым внутренним системам, включая резервные копии и хранившиеся на них учётные данные.",
+      "Расследование связало доступ с публичным демо-сервером Apache Syncope. Эта демоверсия программы для управления идентификацией выдавала посетителям учётные данные администратора для тестирования. А входящий в программу по умолчанию компонент позволял администратору выполнять команды на сервере. Уязвимость получила идентификатор CVE-2026-149407 и устранена в версиях Syncope 4.1.5 и 4.2.0, вышедших 18 декабря.",
+      "ASF сообщила, что отключила демо, закрыла использованные злоумышленником пути, сменила учётные данные под угрозой и связалась с затронутыми проектами. По словам фонда, исходный код и релизы проектов ASF не пострадали.",
+      "Как пишет The Hacker News, пока неизвестно, были ли скопированы какие-либо данные, использовались ли похищенные учётные данные где-то ещё и кто стоит за атакой. Компаниям, использующим Syncope, рекомендуют обновиться и удалить коннектор, позволяющий выполнять команды."
+    ],
+    "niye": "Проекты Apache лежат в основе огромного числа серверов и корпоративных систем по всему миру. Инцидент показывает, что даже открытые демо-серверы могут создавать серьёзный риск.",
+    "qeyd": "Утверждение о том, что исходный код не пострадал, — оценка самого ASF. Уведомление опубликовано 21 декабря, широкую огласку история получила 30 декабря.",
+    "istinad": "BytePress со ссылкой на официальное уведомление о безопасности [Apache Software Foundation](https://infra.apache.org/blog/security-notice-2026.html) сообщает, что вторжение обнаружили 8 декабря.",
+    "seo": {
+      "basliq": "В Apache Software Foundation проникли через демо Syncope",
+      "tesvir": "Злоумышленник через публичный демо-сервер Apache Syncope получил доступ к внутренним системам, резервным копиям и учётным данным ASF.",
+      "slug": "apache-syncope-vzlom",
+      "acar_sozler": ["Apache", "ASF", "Syncope", "утечка данных", "открытое ПО", "кибербезопасность"],
+      "alt": "Иллюстрация на тему кибербезопасности"
+    }
+  },
+  "cixis": "2027-01-01T02:20",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Apache Software Foundation", "url": "https://infra.apache.org/blog/security-notice-2026.html"},
+    {"ad": "The Hacker News", "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"}
+  ]
+},
+{
+  "id": "macos-rpg-stealer",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-30",
+  "movzu": "İstifadəçi yenilikləri",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 69,
+  "bal_izah": {"texnoloji": 19, "maraq": 14, "aktual": 19, "iqtisadi": 2, "menbe": 12, "innovasiya": 3},
+  "vaciblik": 6,
+  "basliq": "Chrome yeniləməsi kimi görünən yeni macOS proqramı parolları və AI kod köməkçilərinin girişlərini oğurlayır",
+  "xulase": "Jamf Threat Labs-ın aşkarladığı RPG Stealer istifadəçini Terminal-a əmr yapışdırmağa aldadır. Proqram Claude Code, Codex, Cursor və GitHub Copilot kimi alətlərin giriş məlumatlarını da götürür.",
+  "metn": [
+    "Jamf Threat Labs macOS üçün RPG Stealer adlı yeni məlumat oğurlayan proqram aşkarlayıb. The Hacker News-un yazdığına görə, yoluxma ClickFix adlanan aldatma ilə başlayır: istifadəçi saytda gördüyü təlimata əsasən Terminal-a bir əmr yapışdırır və bu əmr zərərli yükləyicini endirir. Yükləyici etibarlı Apple tərtibatçı sertifikatı ilə imzalanmışdı, Apple onu xəbərdarlıqdan sonra ləğv edib.",
+    "Proqram özünü «Google Chrome təhlükəsizlik yeniləməsi tələb edir» pəncərəsi ilə göstərir və diskə tam giriş icazəsi istəyir. Saxta pəncərələr həmçinin sistem parolunu və Ledger, Trezor kripto cüzdanlarının bərpa ifadələrini soruşur. Arxa planda o, Apple xidmətinə bənzəyən adla özünü sistemə yerləşdirir və dayandırılsa yenidən işə düşür.",
+    "Oğurlanan məlumatların siyahısı genişdir: Chromium brauzerlərindən və Firefox-dan parollar və cookie faylları, Keychain, kripto cüzdanlar, parol menecerləri, mesajlaşma tətbiqləri, SSH açarları, bulud və Kubernetes ayarları. Proqram Claude Code, Codex, Gemini, Cursor və GitHub Copilot kimi AI kod alətlərinin giriş məlumatlarını da götürür.",
+    "Bundan başqa, operator yoluxmuş kompüterdə əmr icra edə, klaviatura vuruşlarını yaza və qurbanın brauzer sessiyalarından gizli istifadə edə bilir. Tədqiqatçılar hücumun kim tərəfindən aparıldığını müəyyənləşdirməyib, idarəetmə panelinin interfeysi rus dilindədir."
+  ],
+  "niye": "Proqram xüsusilə tərtibatçıları hədəf alır: onların AI alətləri və bulud açarları ələ keçirilərsə, şirkət sistemlərinə də yol açıla bilər. Sayt təlimatı ilə Terminal-a əmr yapışdırmaq ən çox yayılmış yoluxma yollarından birinə çevrilib.",
+  "qeyd": "Məlumat Jamf Threat Labs-ın araşdırmasına əsaslanır, yoluxmuş cihazların sayı açıqlanmayıb. Panelin rus dilində olması hücumçunun mənşəyini sübut etmir.",
+  "istinad": "BytePress-in [The Hacker News](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html) nəşrinə istinadən verdiyi məlumata əsasən, proqramı Jamf Threat Labs aşkarlayıb.",
+  "seo": {
+    "basliq": "RPG Stealer macOS-da parolları və AI alətlərinin girişini oğurlayır",
+    "tesvir": "Jamf Threat Labs Chrome yeniləməsi kimi görünən RPG Stealer proqramını aşkarlayıb. O, parolları, kripto cüzdanları və AI kod alətlərinin girişlərini oğurlayır.",
+    "slug": "macos-rpg-stealer",
+    "acar_sozler": ["macOS", "zərərli proqram", "RPG Stealer", "Jamf", "ClickFix", "kibertəhlükəsizlik"],
+    "alt": "Kibertəhlükəsizlik mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "Новая программа для macOS под видом обновления Chrome крадёт пароли и доступы к ИИ-помощникам для кода",
+    "xulase": "Обнаруженный Jamf Threat Labs RPG Stealer обманом заставляет пользователя вставить команду в Terminal. Программа забирает и учётные данные таких инструментов, как Claude Code, Codex, Cursor и GitHub Copilot.",
+    "metn": [
+      "Jamf Threat Labs обнаружила новую программу-похититель данных для macOS под названием RPG Stealer. Как пишет The Hacker News, заражение начинается с обмана ClickFix: пользователь по инструкции на сайте вставляет в Terminal команду, которая скачивает вредоносный загрузчик. Загрузчик был подписан действительным сертификатом разработчика Apple, который Apple отозвала после предупреждения.",
+      "Программа показывает окно «Google Chrome требует обновления безопасности» и просит полный доступ к диску. Поддельные окна также запрашивают пароль системы и фразы восстановления криптокошельков Ledger и Trezor. В фоне она закрепляется в системе под именем, похожим на службу Apple, и перезапускается, если её остановить.",
+      "Список похищаемых данных широк: пароли и cookie из браузеров на Chromium и Firefox, Keychain, криптокошельки, менеджеры паролей, мессенджеры, ключи SSH, облачные настройки и конфигурации Kubernetes. Программа забирает и учётные данные ИИ-инструментов для кода, таких как Claude Code, Codex, Gemini, Cursor и GitHub Copilot.",
+      "Кроме того, оператор может выполнять команды на заражённом компьютере, записывать нажатия клавиш и скрытно пользоваться сессиями браузера жертвы. Исследователи не установили, кто стоит за атакой, интерфейс панели управления на русском языке."
+    ],
+    "niye": "Программа особенно опасна для разработчиков: если их ИИ-инструменты и облачные ключи будут похищены, это может открыть путь и к системам компаний. Вставка команды в Terminal по инструкции с сайта стала одним из самых распространённых способов заражения.",
+    "qeyd": "Сведения основаны на исследовании Jamf Threat Labs, число заражённых устройств не раскрывается. Русскоязычная панель не доказывает происхождение злоумышленника.",
+    "istinad": "BytePress со ссылкой на [The Hacker News](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html) сообщает, что программу обнаружила Jamf Threat Labs.",
+    "seo": {
+      "basliq": "RPG Stealer крадёт на macOS пароли и доступы к ИИ-инструментам",
+      "tesvir": "Jamf Threat Labs обнаружила RPG Stealer под видом обновления Chrome. Он крадёт пароли, криптокошельки и учётные данные ИИ-инструментов для кода.",
+      "slug": "macos-rpg-stealer-chrome",
+      "acar_sozler": ["macOS", "вредоносная программа", "RPG Stealer", "Jamf", "ClickFix", "кибербезопасность"],
+      "alt": "Иллюстрация на тему кибербезопасности"
+    }
+  },
+  "cixis": "2027-01-01T02:00",
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "The Hacker News", "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"}
+  ]
 }
 ];</script>
 <script>
