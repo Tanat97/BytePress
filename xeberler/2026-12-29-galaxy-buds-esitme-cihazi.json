@@ -1,0 +1,54 @@
+{
+  "id": "galaxy-buds-esitme-cihazi",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-29",
+  "movzu": "İstifadəçi yenilikləri",
+  "nov": "Proqram yenilikləri",
+  "bal": 69,
+  "bal_izah": {"texnoloji": 14, "maraq": 14, "aktual": 18, "iqtisadi": 3, "menbe": 15, "innovasiya": 5},
+  "vaciblik": 6,
+  "basliq": "Samsung ABŞ-da Galaxy Buds qulaqlıqlarını eşitmə cihazına çevirən funksiyanı istifadəyə verib",
+  "xulase": "FDA-nın təsdiqlədiyi funksiya Galaxy Buds 4 Pro və Buds 3 Pro üçün əlçatandır. Onunla birlikdə beş dəqiqəlik eşitmə testi və səs-küydən qoruma rejimi də gəlib.",
+  "metn": [
+    "Samsung 29 dekabrda ABŞ-da Galaxy Buds qulaqlıqları üçün üç yeni funksiya təqdim edib: eşitmə cihazı, eşitmə testi və eşitmə qoruması. Şirkətin rəsmi açıqlamasına görə, eşitmə cihazı funksiyası ABŞ-ın Qida və Dərman İdarəsi (FDA) tərəfindən təsdiqlənib və qulaqlıqları reseptsiz satılan eşitmə cihazı kimi işlətməyə imkan verir. Funksiya 18 yaşdan yuxarı, yüngül və orta dərəcəli eşitmə zəifliyi hiss edən insanlar üçündür.",
+    "Eşitmə testi təxminən beş dəqiqə çəkir, nəticədə audioqram çıxarır və eşitməni normaldan ağır dərəcəyə qədər yeddi səviyyədən birinə aid edir. Eşitmə cihazı rejimi bu nəticələrə əsasən səsi fərdi qaydada gücləndirir. İstifadəçi səs səviyyəsini, səsin istiqamətini və fon səs-küyünün azaldılmasını özü tənzimləyə bilir. Qoruma funksiyası isə ətraf rejimində səs-küy 80 desibeli keçəndə səsi avtomatik olaraq 20 desibelə qədər azaldır.",
+    "Funksiyalar Galaxy Buds 4 Pro və Galaxy Buds 3 Pro modellərində işləyir. Onlar üçün Android 17 və ya daha yeni versiyalı Samsung Galaxy telefonu lazımdır, Hearing Care tətbiqini isə Galaxy Store-dan ayrıca yükləmək gərəkir. Test nəticələrinə və səs təsirinə dair məlumatlara Samsung Health-də baxmaq olur.",
+    "Android Headlines-in yazdığına görə, FDA funksiyanı avqustda, Cənubi Koreya isə noyabrda təsdiqləmişdi. Samsung əvvəlcə ABŞ-da istifadəyə verilməni 2027-ci il üçün planlaşdırırdı. Apple AirPods Pro-da oxşar eşitmə funksiyalarını artıq bir müddətdir təklif edir."
+  ],
+  "niye": "Adi simsiz qulaqlıqların rəsmi təsdiqli eşitmə cihazına çevrilməsi bu cihazları daha əlçatan edir. Bu sahədə Samsung artıq Apple ilə bərabər səviyyədədir.",
+  "qeyd": "Funksiya hələlik yalnız ABŞ-da əlçatandır, digər ölkələr barədə açıqlama yoxdur. Testin dəqiqliyi barədə fikir Samsung-un özünə məxsusdur.",
+  "istinad": "BytePress-in [Samsung](https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/) şirkətinin rəsmi açıqlamasına istinadən verdiyi məlumata əsasən, funksiyalar 29 dekabrdan ABŞ-da istifadəyə verilib.",
+  "seo": {
+    "basliq": "Galaxy Buds ABŞ-da eşitmə cihazı funksiyası alıb",
+    "tesvir": "Samsung Galaxy Buds 4 Pro və Buds 3 Pro üçün FDA təsdiqli eşitmə cihazı, eşitmə testi və eşitmə qoruması funksiyalarını ABŞ-da istifadəyə verib.",
+    "slug": "galaxy-buds-esitme-cihazi",
+    "acar_sozler": ["Samsung", "Galaxy Buds", "eşitmə cihazı", "FDA", "eşitmə testi", "qulaqlıq"],
+    "alt": "Simsiz qulaqlıqlar mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "Samsung запустила в США функцию, превращающую наушники Galaxy Buds в слуховой аппарат",
+    "xulase": "Одобренная FDA функция доступна для Galaxy Buds 4 Pro и Buds 3 Pro. Вместе с ней появились пятиминутный тест слуха и защита от шума.",
+    "metn": [
+      "Samsung 29 декабря представила в США три новые функции для наушников Galaxy Buds: слуховой аппарат, тест слуха и защиту слуха. Согласно официальному заявлению компании, функция слухового аппарата одобрена Управлением по контролю за продуктами и лекарствами США (FDA) и позволяет использовать наушники как безрецептурный слуховой аппарат. Она предназначена для людей старше 18 лет с ощущаемой лёгкой или умеренной потерей слуха.",
+      "Тест слуха занимает около пяти минут, строит аудиограмму и относит слух к одному из семи уровней, от нормы до тяжёлой потери. Режим слухового аппарата на основе этих результатов индивидуально усиливает звук. Пользователь может сам настраивать громкость, направление звука и подавление фонового шума. Функция защиты в режиме окружающего звука автоматически снижает громкость до 20 децибел, когда шум превышает 80 децибел.",
+      "Функции работают на Galaxy Buds 4 Pro и Galaxy Buds 3 Pro. Для них нужен смартфон Samsung Galaxy с Android 17 или новее, а приложение Hearing Care нужно отдельно скачать из Galaxy Store. Результаты тестов и данные о звуковой нагрузке можно посмотреть в Samsung Health.",
+      "Как пишет Android Headlines, FDA одобрило функцию в августе, а Южная Корея в ноябре. Изначально Samsung планировала запуск в США на 2027 год. Apple уже некоторое время предлагает похожие функции здоровья слуха в AirPods Pro."
+    ],
+    "niye": "Превращение обычных беспроводных наушников в официально одобренный слуховой аппарат делает такие устройства доступнее. В этой области Samsung теперь на одном уровне с Apple.",
+    "qeyd": "Пока функция доступна только в США, о других странах не сообщается. Утверждение о точности теста принадлежит самой Samsung.",
+    "istinad": "BytePress со ссылкой на официальное заявление [Samsung](https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/) сообщает, что функции стали доступны в США с 29 декабря.",
+    "seo": {
+      "basliq": "Galaxy Buds получили функцию слухового аппарата в США",
+      "tesvir": "Samsung запустила в США одобренную FDA функцию слухового аппарата, тест слуха и защиту слуха для Galaxy Buds 4 Pro и Buds 3 Pro.",
+      "slug": "galaxy-buds-sluhovoj-apparat-ssha",
+      "acar_sozler": ["Samsung", "Galaxy Buds", "слуховой аппарат", "FDA", "тест слуха", "наушники"],
+      "alt": "Иллюстрация на тему беспроводных наушников"
+    }
+  },
+  "cixis": "2026-12-31T18:08",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Samsung Newsroom", "url": "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds/"},
+    {"ad": "Android Headlines", "url": "https://www.androidheadlines.com/2026/12/galaxy-buds-4-pro-3-pro-hearing-aid-test-protection-us.html"}
+  ]
+}
