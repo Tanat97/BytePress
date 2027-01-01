@@ -1,0 +1,54 @@
+{
+  "id": "fransa-vergi-sayti-kiberhucum",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-31",
+  "movzu": "Siyasət və çiplər",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 66,
+  "bal_izah": {"texnoloji": 15, "maraq": 13, "aktual": 17, "iqtisadi": 6, "menbe": 13, "innovasiya": 2},
+  "vaciblik": 6,
+  "basliq": "Fransa kiberhücum dalğasına görə vergi saytını və sürücülük vəsiqəsi müraciətlərini dayandırıb",
+  "xulase": "Vergi xidmətinin onlayn xidmətləri 5 yanvara qədər bağlıdır. Baş nazir Sebastyan Lekornu hücumların miqyasının görünməmiş olduğunu deyir.",
+  "metn": [
+    "Fransa hökuməti dövlət sistemlərinə qarşı kiberhücumların artması səbəbindən bir neçə onlayn xidməti müvəqqəti dayandırıb. The Record-un 31 dekabr tarixli məlumatına görə, Dövlət Maliyyə Baş İdarəsinin (DGFiP) vergi saytındakı onlayn xidmətlər 5 yanvara qədər bağlıdır. Bu müddətdə vətəndaşlar və şirkətlər şəxsi kabinetlərinə daxil ola, inzibati formaları yükləyə bilmirlər. İdarə gecikən müraciət və ödənişlərə güzəşt ediləcəyini bildirib.",
+    "Daxili işlər naziri Loran Nünyez isə pasport, şəxsiyyət vəsiqəsi və sürücülük vəsiqəsi verən France Titres agentliyinin sistemlərinə müdaxilədən sonra sürücülük vəsiqəsi müraciətlərinin dayandırıldığını təsdiqləyib. Bu, il ərzində France Titres-ə ikinci müdaxilədir.",
+    "Baş nazir Sebastyan Lekornu ölkənin \"görünməmiş miqyasda və intensivlikdə kiberhücum dalğası\" ilə üzləşdiyini bildirib. O, hücum aşkarlandıqda zəifliklər aradan qaldırılana qədər rəqəmsal xidmətlərin müvəqqəti dayandırılacağını deyib: \"Bu müvəqqəti fasilələri qəbul etməli olacağıq, onlar daha böyük zərərin qarşısını alır\". Lekornu yanvardan hər nazir üçün kibertəhlükəsizlik prioritetlərini müəyyən edəcəyini də açıqlayıb.",
+    "Selectra-nın yazdığına görə, dekabrda kadastr saytı, yol cərimələrinin ödəniş səhifəsi və Milli Assambleyanın saytı da hücumlardan sonra müvəqqəti bağlanıb. Fransanın kibertəhlükəsizlik agentliyi ANSSI süni intellektin köməyi ilə aparılan hücumların artdığı barədə xəbərdarlıq edir."
+  ],
+  "niye": "Dövlət xidmətlərinin profilaktik olaraq bağlanması kiberhücumların artıq milyonlarla vətəndaşın gündəlik işinə birbaşa təsir etdiyini göstərir.",
+  "qeyd": "Hücumların arxasında kimin dayandığı və hansı məlumatların zərər gördüyü açıqlanmayıb. Xidmətlərin 5 yanvarda açılması hökumətin planıdır.",
+  "istinad": "BytePress-in [The Record](https://therecord.media/france-cyberattacks-website-offline) saytına istinadən verdiyi məlumata əsasən, Fransanın vergi saytındakı onlayn xidmətlər 5 yanvara qədər bağlı qalacaq.",
+  "seo": {
+    "basliq": "Fransa kiberhücumlara görə vergi saytını 5 yanvara qədər bağlayıb",
+    "tesvir": "Kiberhücum dalğası fonunda Fransa vergi saytının onlayn xidmətlərini və sürücülük vəsiqəsi müraciətlərini dayandırıb. Lekornu müvəqqəti fasilələrin davam edəcəyini deyir.",
+    "slug": "fransa-vergi-sayti-kiberhucum",
+    "acar_sozler": ["Fransa", "kiberhücum", "DGFiP", "France Titres", "Lekornu", "kibertəhlükəsizlik"],
+    "alt": "Kibertəhlükəsizlik mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "Франция из-за волны кибератак приостановила налоговый сайт и приём заявлений на водительские права",
+    "xulase": "Онлайн-сервисы налоговой службы закрыты до 5 января. Премьер-министр Себастьен Лекорню говорит о беспрецедентном масштабе атак.",
+    "metn": [
+      "Правительство Франции временно отключило ряд онлайн-сервисов из-за роста кибератак на государственные системы. По данным The Record от 31 декабря, онлайн-сервисы на налоговом сайте Главного управления государственных финансов (DGFiP) закрыты до 5 января. В это время граждане и компании не могут войти в личные кабинеты и скачать административные формы. Управление пообещало снисхождение к задержанным обращениям и платежам.",
+      "Министр внутренних дел Лоран Нуньес подтвердил приостановку приёма заявлений на водительские права после вторжения в системы агентства France Titres, которое выдаёт паспорта, удостоверения личности и водительские права. Это уже второе вторжение в France Titres за год.",
+      "Премьер-министр Себастьен Лекорню заявил, что страна столкнулась с «волной кибератак беспрецедентного масштаба и интенсивности». По его словам, при обнаружении атаки цифровые сервисы будут временно отключаться, пока уязвимости не устранят: «Придётся мириться с этими временными перерывами, они предотвращают гораздо больший ущерб». Лекорню также сообщил, что с января определит приоритеты кибербезопасности для каждого министра.",
+      "Как пишет Selectra, в декабре после атак временно закрывались также сайт кадастра, страница оплаты дорожных штрафов и сайт Национального собрания. Французское агентство кибербезопасности ANSSI предупреждает о росте атак с применением искусственного интеллекта."
+    ],
+    "niye": "Профилактическое отключение госуслуг показывает, что кибератаки уже напрямую влияют на повседневные дела миллионов граждан.",
+    "qeyd": "Кто стоит за атаками и какие данные пострадали, не раскрывается. Открытие сервисов 5 января пока остаётся планом правительства.",
+    "istinad": "Как сообщает BytePress со ссылкой на сайт [The Record](https://therecord.media/france-cyberattacks-website-offline), онлайн-сервисы налогового сайта Франции будут закрыты до 5 января.",
+    "seo": {
+      "basliq": "Франция из-за кибератак закрыла налоговый сайт до 5 января",
+      "tesvir": "На фоне волны кибератак Франция приостановила онлайн-сервисы налогового сайта и приём заявлений на водительские права. Лекорню предупредил о новых перерывах.",
+      "slug": "fransa-vergi-sayti-kiberhucum",
+      "acar_sozler": ["Франция", "кибератака", "DGFiP", "France Titres", "Лекорню", "кибербезопасность"],
+      "alt": "Иллюстрация на тему кибербезопасности"
+    }
+  },
+  "cixis": "2027-01-01T14:44",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "The Record", "url": "https://therecord.media/france-cyberattacks-website-offline"},
+    {"ad": "Selectra", "url": "https://selectra.info/telecom/actualites/marche/sites-publics-2026-coupures-cyberattaques"}
+  ]
+}
