@@ -1,0 +1,54 @@
+{
+  "id": "fcc-starcloud-kosmik-data-merkezi",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-31",
+  "movzu": "Trendlər",
+  "nov": "Texnologiya iqtisadiyyatı",
+  "bal": 80,
+  "bal_izah": {"texnoloji": 20, "maraq": 16, "aktual": 16, "iqtisadi": 10, "menbe": 14, "innovasiya": 4},
+  "vaciblik": 7,
+  "basliq": "ABŞ tənzimləyicisi kosmosda ikinci süni intellekt data mərkəzinə icazə verib: Starcloud 88 min peyk buraxa biləcək",
+  "xulase": "FCC Nvidia-nın dəstəklədiyi Starcloud startapına aşağı orbitdə data mərkəzi kimi işləyəcək 88 minə qədər peyk yerləşdirməyə icazə verib. Bu, SpaceX-in Starmind layihəsindən sonra ikinci belə icazədir.",
+  "metn": [
+    "ABŞ Federal Rabitə Komissiyası (FCC) 31 dekabrda Starcloud şirkətinin aşağı Yer orbitində data mərkəzi kimi işləyəcək 88 minə qədər peyk yerləşdirmək planını təsdiqləyib. Vaşinqton ştatında yerləşən və iki il əvvəl qurulan startapı çip istehsalçısı Nvidia dəstəkləyir. Bu, kosmosda süni intellekt hesablama mərkəzi üçün verilən ikinci icazədir. Noyabrda FCC SpaceX-ə Starmind layihəsi çərçivəsində bir milyona qədər orbital hesablama modulu buraxmağa razılıq vermişdi.",
+    "Engadget-in yazdığına görə, Starcloud peykləri 30 dekabr 2033-cü ilədək buraxmağa başlamalı, bütün 88 min peyki isə 30 dekabr 2040-cı ilədək orbitə çıxarmalıdır. Şirkətin fevralda verdiyi müraciətə əsasən, peyklər müxtəlif hündürlüklərdə, qalınlığı 50 kilometrdən çox olmayan ayrı zolaqlarda yerləşəcək. Al Jazeera şirkətin yerləşdirməyə 2028-ci ildə başlamağı planlaşdırdığını bildirir.",
+    "FCC sədri Brendan Carr data mərkəzlərinin ABŞ-ın süni intellekt sahəsindəki liderliyi üçün vacib olduğunu deyib. Starcloud-un həmtəsisçisi və baş direktoru Filip Conston isə icazəyə görə Carr-a təşəkkür edərək orbital iqtisadiyyatın Amerika və dünya üçün böyük qazanc olduğunu yazıb. Şirkət kosmosdakı data mərkəzlərinin süni intellektin artan enerji tələbatını ödəyə biləcəyini və Yer üzündəki data mərkəzlərinə qarşı ictimai narazılıqdan yan keçəcəyini iddia edir.",
+    "Layihəni tənqid edənlər də var. Mütəxəssislər vakuumda istiliyin yalnız şüalanma yolu ilə çıxdığını, bunun üçün çox böyük radiator panelləri lazım olacağını xatırladır. Amerika Astronomiya Cəmiyyəti isə aprel ayında hər peykin təxminən beş il işləyəcəyini, bu səbəbdən hər il 17 600-ə yaxın peykin dəyişdirilməli olacağını qeyd edib. Alimlər həmçinin atmosferə daxil olub yanan peyklərin yuxarı qatlara metal hissəciklər buraxdığından, bunun uzun müddətdə iqlimə təsir edə biləcəyindən narahatdır. Böyük peyk qruplarının toqquşma riskini və kosmik tullantıların sayını artıracağı da bildirilir."
+  ],
+  "niye": "Süni intellektin enerji tələbatı sürətlə artır və şirkətlər hesablama gücünü kosmosa çıxarmağa çalışır. İcazə bu yarışın artıq tənzimləyici səviyyədə real mərhələyə keçdiyini göstərir.",
+  "qeyd": "İcazə peyklərin buraxılacağına zəmanət vermir, texnologiya hələ geniş miqyasda sınaqdan keçməyib. Soyutma və enerji ilə bağlı üstünlüklər şirkətin öz iddiasıdır.",
+  "istinad": "BytePress-in [Al Jazeera](https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space) saytına istinadən verdiyi məlumata əsasən, FCC Starcloud-a 88 minə qədər peyk yerləşdirməyə icazə verib.",
+  "seo": {
+    "basliq": "FCC Starcloud-a 88 min peykli kosmik data mərkəzi icazəsi verib",
+    "tesvir": "ABŞ-ın FCC komissiyası Nvidia-nın dəstəklədiyi Starcloud-a aşağı orbitdə süni intellekt data mərkəzi kimi işləyəcək 88 minə qədər peyk buraxmağa icazə verib.",
+    "slug": "fcc-starcloud-kosmik-data-merkezi",
+    "acar_sozler": ["FCC", "Starcloud", "kosmik data mərkəzi", "süni intellekt", "peyk", "Nvidia", "SpaceX Starmind"],
+    "alt": "Orbitdə data mərkəzi peyki illüstrasiyası"
+  },
+  "ru": {
+    "basliq": "Регулятор США одобрил второй ИИ-дата-центр в космосе: Starcloud сможет запустить 88 тысяч спутников",
+    "xulase": "FCC разрешила поддерживаемому Nvidia стартапу Starcloud разместить на низкой орбите до 88 тысяч спутников, которые будут работать как дата-центр. Это второе такое разрешение после проекта SpaceX Starmind.",
+    "metn": [
+      "Федеральная комиссия связи США (FCC) 31 декабря одобрила план компании Starcloud разместить на низкой околоземной орбите до 88 тысяч спутников, которые будут работать как дата-центр. Стартап из штата Вашингтон, основанный два года назад, поддерживает производитель чипов Nvidia. Это второе разрешение на вычислительный центр ИИ в космосе. В ноябре FCC позволила SpaceX запустить до миллиона орбитальных вычислительных модулей в рамках проекта Starmind.",
+      "Как пишет Engadget, Starcloud должна начать запуск спутников до 30 декабря 2033 года, а вывести на орбиту все 88 тысяч до 30 декабря 2040 года. Согласно заявке компании, поданной в феврале, спутники будут размещены на разных высотах в отдельных слоях толщиной не более 50 километров. Al Jazeera сообщает, что компания планирует начать развёртывание в 2028 году.",
+      "Председатель FCC Брендан Карр заявил, что дата-центры важны для лидерства США в области искусственного интеллекта. Сооснователь и гендиректор Starcloud Филип Джонстон поблагодарил Карра за разрешение и написал, что орбитальная экономика станет большим выигрышем для Америки и всего мира. Компания утверждает, что космические дата-центры помогут покрыть растущие энергетические потребности ИИ и избежать общественного недовольства наземными дата-центрами.",
+      "У проекта есть и критики. Эксперты напоминают, что в вакууме тепло уходит только через излучение, а для этого понадобятся очень большие радиаторные панели. Американское астрономическое общество в апреле отметило, что каждый спутник проработает около пяти лет, поэтому ежегодно придётся заменять примерно 17 600 аппаратов. Учёные также обеспокоены тем, что сгорающие в атмосфере спутники выбрасывают в верхние слои частицы металлов, что в долгосрочной перспективе может повлиять на климат. Отмечается и то, что крупные группировки повышают риск столкновений и количество космического мусора."
+    ],
+    "niye": "Энергопотребление ИИ быстро растёт, и компании пытаются вынести вычислительные мощности в космос. Разрешение показывает, что эта гонка уже перешла в реальную стадию на уровне регулирования.",
+    "qeyd": "Разрешение не гарантирует, что спутники будут запущены, технология пока не испытана в больших масштабах. Преимущества в охлаждении и энергетике заявлены самой компанией.",
+    "istinad": "Как сообщает BytePress со ссылкой на сайт [Al Jazeera](https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space), FCC разрешила Starcloud разместить до 88 тысяч спутников.",
+    "seo": {
+      "basliq": "FCC одобрила космический дата-центр Starcloud на 88 тыс. спутников",
+      "tesvir": "Федеральная комиссия связи США разрешила поддерживаемой Nvidia компании Starcloud запустить до 88 тысяч спутников, которые будут работать как ИИ-дата-центр на орбите.",
+      "slug": "fcc-starcloud-kosmik-data-merkezi",
+      "acar_sozler": ["FCC", "Starcloud", "космический дата-центр", "искусственный интеллект", "спутники", "Nvidia", "SpaceX Starmind"],
+      "alt": "Иллюстрация спутника-дата-центра на орбите"
+    }
+  },
+  "cixis": "2027-01-01T13:40",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"},
+    {"ad": "Engadget", "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center"}
+  ]
+}
