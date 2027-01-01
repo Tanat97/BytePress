@@ -1,0 +1,54 @@
+{
+  "id": "kolorado-ai-qanunlari",
+  "dil": ["az", "ru"],
+  "tarix": "2027-01-01",
+  "movzu": "Siyasət və çiplər",
+  "nov": "Texnologiya iqtisadiyyatı",
+  "bal": 75,
+  "bal_izah": {"texnoloji": 16, "maraq": 15, "aktual": 18, "iqtisadi": 8, "menbe": 15, "innovasiya": 3},
+  "vaciblik": 7,
+  "basliq": "Koloradoda çatbotlar və avtomatlaşdırılmış qərarlarla bağlı yeni süni intellekt qanunları qüvvəyə minib",
+  "xulase": "1 yanvardan çatbot operatorları istifadəçiyə süni intellektlə danışdığını bildirməli, azyaşlıları qorumalıdır. Şirkətlər isə işə qəbul, kredit və sığorta kimi qərarlarda AI istifadə etdiklərini açıqlamalıdır.",
+  "metn": [
+    "ABŞ-ın Kolorado ştatında süni intellektlə bağlı iki yeni qanun 1 yanvarda qüvvəyə minib. Ştat qanunverici orqanının saytına görə, HB 26-1263 qanunu ictimaiyyətə açıq danışıq AI xidmətlərinin, yəni çatbotların operatorları üçün tələblər müəyyən edir. Qanun 29 mayda imzalanıb.",
+    "Operatorlar istifadəçilərə xidmətin süni intellekt olduğunu bildirməli, istifadəçilərin yaşını ümumi qəbul olunmuş üsullarla təxmin etməlidir. Azyaşlı olduğu bilinən istifadəçilərə onları daha çox cəlb etmək üçün xal və mükafatlar təklif olunmamalı, açıq cinsi məzmun və emosional asılılıq yaradan cavablar bloklanmalıdır. Valideynlərə hesab və məxfilik ayarları verilməlidir. Çatbotlar öz cavablarını lisenziyalı həkim, hüquqşünas və ya psixoloqun xidməti kimi təqdim edə bilməz. Böhran anlarında istifadəçi yardım xidmətlərinə yönləndirilməlidir.",
+    "MLQ.ai-nin yazdığına görə, eyni gün qüvvəyə minən SB 26-189 qanunu 2024-cü il AI aktını yenidən yazır. O, təhsil, işə qəbul, mənzil, kredit, sığorta və səhiyyə kimi sahələrdə mühüm qərarlara təsir edən avtomatlaşdırılmış sistemləri əhatə edir. Bu sistemləri istifadə edən şirkətlər istehlakçıya bu barədə məlumat verməli, mənfi qərar çıxarılarsa, sistemin rolunu 30 gün ərzində sadə dildə izah etməlidir. İstehlakçılar insan tərəfindən yenidən baxılmasını tələb edə biləcək.",
+    "Hər iki qanunun icrasına ştatın baş prokuroru nəzarət edir. Pozuntular istehlakçı hüquqlarının qorunması qanunu çərçivəsində aldadıcı ticarət təcrübəsi sayılır və hər biri üçün 20 min dollara qədər cərimə nəzərdə tutula bilər."
+  ],
+  "niye": "Kolorado ABŞ-da süni intellektin gündəlik həyatda istifadəsinə ilk geniş qaydalar qoyan ştatlardandır. Bu qanunlar böyük AI şirkətlərinin məhsullarını bütün ölkə üçün dəyişməsinə təsir edə bilər.",
+  "qeyd": "SB 26-189-un icra qaydaları 14 yanvarda qüvvəyə minir, baş prokurorluğun ilk üç ayda cərimə tətbiq etməyəcəyi bildirilir. Cərimə məbləği hüquq firmalarının qiymətləndirməsidir.",
+  "istinad": "BytePress-in [Kolorado ştatının qanunverici orqanının](https://leg.colorado.gov/bills/hb26-1263) rəsmi saytına istinadən verdiyi məlumata əsasən, çatbot operatorları üçün tələblər 1 yanvardan qüvvədədir.",
+  "seo": {
+    "basliq": "Koloradoda çatbot və AI qərarları qanunları qüvvəyə minib",
+    "tesvir": "1 yanvardan Koloradoda çatbotlar AI olduğunu bildirməli və azyaşlıları qorumalı, şirkətlər isə avtomatlaşdırılmış qərarlarda AI istifadəsini açıqlamalıdır.",
+    "slug": "kolorado-ai-qanunlari",
+    "acar_sozler": ["Kolorado", "süni intellekt qanunu", "çatbot", "HB 26-1263", "SB 26-189", "avtomatlaşdırılmış qərar"],
+    "alt": "Çatbot və qanun illüstrasiyası"
+  },
+  "ru": {
+    "basliq": "В Колорадо вступили в силу новые законы об ИИ для чат-ботов и автоматизированных решений",
+    "xulase": "С 1 января операторы чат-ботов должны сообщать пользователям, что они общаются с ИИ, и защищать несовершеннолетних. А компании обязаны раскрывать использование ИИ в решениях о найме, кредитах и страховании.",
+    "metn": [
+      "В американском штате Колорадо 1 января вступили в силу два новых закона об искусственном интеллекте. Согласно сайту законодательного собрания штата, закон HB 26-1263 устанавливает требования к операторам общедоступных разговорных ИИ-сервисов, то есть чат-ботов. Закон был подписан 29 мая.",
+      "Операторы должны сообщать пользователям, что сервис является искусственным интеллектом, и оценивать возраст пользователей общепринятыми методами. Пользователям, о которых известно, что они несовершеннолетние, нельзя предлагать баллы и награды для повышения вовлечённости, а откровенный сексуальный контент и ответы, вызывающие эмоциональную зависимость, должны блокироваться. Родителям нужно предоставить настройки аккаунта и конфиденциальности. Чат-боты не могут выдавать свои ответы за услуги лицензированного врача, юриста или психолога. В кризисных ситуациях пользователя следует направлять в службы помощи.",
+      "Как пишет MLQ.ai, вступивший в силу в тот же день закон SB 26-189 переписывает закон об ИИ 2024 года. Он охватывает автоматизированные системы, влияющие на важные решения в образовании, найме, жилье, кредитовании, страховании и здравоохранении. Компании, использующие такие системы, должны уведомлять об этом потребителя, а в случае отрицательного решения в течение 30 дней простым языком объяснить роль системы. Потребители смогут потребовать пересмотра решения человеком.",
+      "За исполнением обоих законов следит генеральный прокурор штата. Нарушения считаются недобросовестной торговой практикой по закону о защите прав потребителей, и за каждое может грозить штраф до 20 тысяч долларов."
+    ],
+    "niye": "Колорадо стал одним из первых штатов США, установивших широкие правила использования ИИ в повседневной жизни. Эти законы могут повлиять на то, как крупные ИИ-компании меняют свои продукты для всей страны.",
+    "qeyd": "Правила исполнения SB 26-189 вступают в силу 14 января, сообщается, что первые три месяца прокуратура не будет применять штрафы. Размер штрафа указан по оценке юридических фирм.",
+    "istinad": "Как сообщает BytePress со ссылкой на официальный сайт [законодательного собрания штата Колорадо](https://leg.colorado.gov/bills/hb26-1263), требования к операторам чат-ботов действуют с 1 января.",
+    "seo": {
+      "basliq": "В Колорадо вступили в силу законы о чат-ботах и ИИ-решениях",
+      "tesvir": "С 1 января чат-боты в Колорадо обязаны сообщать, что они ИИ, и защищать несовершеннолетних, а компании раскрывать использование ИИ в автоматизированных решениях.",
+      "slug": "kolorado-ai-qanunlari",
+      "acar_sozler": ["Колорадо", "закон об ИИ", "чат-бот", "HB 26-1263", "SB 26-189", "автоматизированные решения"],
+      "alt": "Иллюстрация чат-бота и закона"
+    }
+  },
+  "cixis": "2027-01-01T18:40",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Kolorado Qanunverici Orqanı", "url": "https://leg.colorado.gov/bills/hb26-1263"},
+    {"ad": "MLQ.ai", "url": "https://mlq.ai/news/colorados-rewritten-ai-law-and-chatbot-rules-take-effect-jan-1/"}
+  ]
+}
