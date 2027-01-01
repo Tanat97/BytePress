@@ -1,0 +1,53 @@
+{
+  "id": "plaud-sizma",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-31",
+  "movzu": "Şirkətlər və startaplar",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 67,
+  "bal_izah": {"texnoloji": 17, "maraq": 14, "aktual": 17, "iqtisadi": 4, "menbe": 14, "innovasiya": 1},
+  "vaciblik": 6,
+  "basliq": "Süni intellektli səsyazma cihazı istehsalçısı Plaud bəzi müştərilərin yazılarına icazəsiz giriş olduğunu açıqlayıb",
+  "xulase": "Hücumçular şirkətin AWS bulud yaddaşının bir hissəsinə çatıb, bəzi istifadəçilərin səs yazıları, transkriptləri və süni intellekt xülasələri zərər görüb. Şirkət təsirlənən istifadəçilərə 90 günlük pulsuz abunə təklif edir.",
+  "metn": [
+    "Süni intellektlə işləyən səsyazma cihazları və qeyd tətbiqi ilə tanınan Plaud kiberhücuma məruz qaldığını açıqlayıb. Şirkətin rəsmi təhlükəsizlik bildirişinə görə, 15 dekabrda Amazon Web Services (AWS) üzərindəki bulud yaddaşının məhdud bir hissəsində şübhəli fəaliyyət aşkarlanıb. 31 dekabrda isə hansı müştəri fayllarının zərər gördüyü müəyyənləşdirilib.",
+    "Bildirişə əsasən, müştərilərin bir qismi üçün səs yazıları, onların mətn transkriptləri və süni intellektin hazırladığı xülasələr icazəsiz əldə olunub. Zərər görən istifadəçilərin sayı açıqlanmayıb, şirkət yalnız \"bir qrup\" iş sahəsinin təsirləndiyini bildirir. Plaud indiyədək məlumatların hansısa şəkildə sui-istifadə olunduğuna dair sübut olmadığını deyir.",
+    "Şirkət icazəsiz girişi bağladığını, hüquq-mühafizə orqanlarına məlumat verdiyini və müstəqil kibertəhlükəsizlik mütəxəssisləri cəlb etdiyini açıqlayıb. Plaud cihazlarının təhlükəsiz qaldığı və xidmətin fasiləsiz işlədiyi bildirilir. Təsirlənən fərdi istifadəçilərə 90 günlük pulsuz Pro abunəlik və ya mövcud planlarına əlavə 90 gün, komanda hesablarına isə əlavə 90 gün verilir.",
+    "Plaud istifadəçilərə hadisə ilə bağlı gözlənilməz məktub, zəng və mesajlara qarşı ehtiyatlı olmağı tövsiyə edir. Şirkət heç vaxt parol, təsdiq kodu və ya tam ödəniş məlumatı istəmədiyini vurğulayır, hesablarda iki mərhələli doğrulamanı aktivləşdirməyi məsləhət görür."
+  ],
+  "niye": "Plaud cihazları görüşləri, müsahibələri və şəxsi söhbətləri yazmaq üçün istifadə olunur. Belə yazıların sızması həm şəxsi, həm də iş məlumatları üçün ciddi risk yaradır.",
+  "qeyd": "Məlumat yalnız şirkətin öz bildirişinə əsaslanır, zərər görənlərin sayı və hücumçu barədə açıqlama yoxdur.",
+  "istinad": "BytePress-in [Plaud](https://security.plaud.ai/notice) şirkətinin rəsmi təhlükəsizlik bildirişinə istinadən verdiyi məlumata əsasən, şübhəli fəaliyyət 15 dekabrda aşkarlanıb.",
+  "seo": {
+    "basliq": "Plaud sızması: bəzi müştərilərin səs yazılarına giriş olub",
+    "tesvir": "Plaud AWS bulud yaddaşının bir hissəsinə icazəsiz giriş olduğunu, bəzi müştərilərin yazıları, transkriptləri və AI xülasələrinin zərər gördüyünü açıqlayıb.",
+    "slug": "plaud-sizma",
+    "acar_sozler": ["Plaud", "məlumat sızması", "səsyazma cihazı", "AWS", "süni intellekt", "kibertəhlükəsizlik"],
+    "alt": "Süni intellektli səsyazma cihazı illüstrasiyası"
+  },
+  "ru": {
+    "basliq": "Производитель ИИ-диктофонов Plaud сообщил о несанкционированном доступе к записям части клиентов",
+    "xulase": "Злоумышленники получили доступ к части облачного хранилища компании в AWS, пострадали аудиозаписи, расшифровки и ИИ-сводки некоторых пользователей. Компания предлагает пострадавшим 90 дней бесплатной подписки.",
+    "metn": [
+      "Компания Plaud, известная диктофонами с искусственным интеллектом и приложением для заметок, сообщила о кибератаке. Согласно официальному уведомлению о безопасности, 15 декабря подозрительная активность была обнаружена в ограниченной части облачного хранилища в Amazon Web Services (AWS). 31 декабря компания установила, какие файлы клиентов пострадали.",
+      "По данным уведомления, посторонние получили доступ к аудиозаписям, их текстовым расшифровкам и сводкам, подготовленным ИИ, у части клиентов. Число пострадавших не раскрывается, компания говорит лишь о «группе» рабочих пространств. Plaud утверждает, что пока нет доказательств того, что данные были как-либо использованы во вред.",
+      "Компания сообщила, что закрыла несанкционированный доступ, уведомила правоохранительные органы и привлекла независимых экспертов по кибербезопасности. По её словам, устройства Plaud остаются защищёнными, а сервис работал без перебоев. Пострадавшие частные пользователи получают 90 дней бесплатной подписки Pro или 90 дополнительных дней к текущему плану, командные аккаунты также получают 90 дополнительных дней.",
+      "Plaud советует пользователям с осторожностью относиться к неожиданным письмам, звонкам и сообщениям об инциденте. Компания подчёркивает, что никогда не запрашивает пароль, код подтверждения или полные платёжные данные, и рекомендует включить двухэтапную проверку в аккаунте."
+    ],
+    "niye": "Устройства Plaud используют для записи встреч, интервью и личных разговоров. Утечка таких записей создаёт серьёзные риски как для личных, так и для рабочих данных.",
+    "qeyd": "Сведения основаны только на уведомлении самой компании, число пострадавших и данные о злоумышленнике не раскрываются.",
+    "istinad": "Как сообщает BytePress со ссылкой на официальное уведомление о безопасности компании [Plaud](https://security.plaud.ai/notice), подозрительную активность обнаружили 15 декабря.",
+    "seo": {
+      "basliq": "Утечка Plaud: доступ к аудиозаписям части клиентов",
+      "tesvir": "Plaud сообщила о несанкционированном доступе к части облачного хранилища в AWS: пострадали записи, расшифровки и ИИ-сводки некоторых клиентов.",
+      "slug": "plaud-sizma",
+      "acar_sozler": ["Plaud", "утечка данных", "ИИ-диктофон", "AWS", "искусственный интеллект", "кибербезопасность"],
+      "alt": "Иллюстрация ИИ-диктофона"
+    }
+  },
+  "cixis": "2027-01-01T17:37",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Plaud", "url": "https://security.plaud.ai/notice"}
+  ]
+}
