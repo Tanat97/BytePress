@@ -1,0 +1,54 @@
+{
+  "id": "yunanistan-sosial-sebeke-qadagasi",
+  "dil": ["az", "ru"],
+  "tarix": "2027-01-01",
+  "movzu": "Siyasət və çiplər",
+  "nov": "Texnologiya iqtisadiyyatı",
+  "bal": 76,
+  "bal_izah": {"texnoloji": 14, "maraq": 18, "aktual": 19, "iqtisadi": 8, "menbe": 14, "innovasiya": 3},
+  "vaciblik": 7,
+  "basliq": "Yunanıstanda 15 yaşdan kiçik uşaqlara sosial şəbəkə qadağası qüvvəyə minib",
+  "xulase": "Yunanıstan bu addımı atan ilk Aİ ölkəsi olub. Yaş yoxlaması platformaların üzərinə düşür, qaydalara əməl etməyənlərə qlobal dövriyyənin 6 faizinə qədər cərimə tətbiq oluna bilər.",
+  "metn": [
+    "Yunanıstanda 15 yaşdan kiçik uşaqların sosial şəbəkə hesabı açmasına qadağa 1 yanvarda qüvvəyə minib. ABC News-da dərc olunan Associated Press materialına görə, Yunanıstan bu cür ölkə miqyaslı qadağa tətbiq edən ilk Avropa İttifaqı ölkəsidir. Qanun parlament tərəfindən oktyabrda qəbul edilib və Facebook, Instagram, TikTok kimi profil yaratmağa və məzmun paylaşmağa imkan verən xidmətləri əhatə edir. Mesajlaşma tətbiqləri qadağaya daxil deyil.",
+    "Greek City Times-ın yazdığına görə, yaş doğum ilinə görə hesablanır, yəni 2027-ci ildə 2013-cü və sonrakı illərdə doğulan bütün uşaqlar qadağaya düşür. Əvvəl açılmış hesablar üçün istisna yoxdur, valideyn razılığı da yaş həddini aradan qaldırmır. Rəsmilər hesabların bir gecədə bağlanmayacağını, platformalara uyğunlaşmaq üçün vaxt lazım olduğunu bildirir.",
+    "Yaşın yoxlanılması platformaların məsuliyyətidir. Hökumət Kids Wallet adlı dövlət tətbiqini tövsiyə edir: valideyn QR kodu skan etdikdə platformaya yalnız istifadəçinin 15 yaşdan böyük və ya kiçik olduğu bildirilir, şəxsi məlumat ötürülmür. Rəqəmsal idarəetmə naziri Dimitris Papasterqiu \"uşaqlara xidmət göstərməməyə cavabdeh olan platformalardır\" deyib. Qaydaları pozan şirkətlər Aİ-nin Rəqəmsal Xidmətlər Aktına əsasən qlobal dövriyyənin 6 faizinə qədər cərimələnə bilər.",
+    "Qadağanın tənqidçiləri də var. Uşaq psixiatrı Atanasios Kanellopulos bunun yeniyetmələri sosial şəbəkələrdən gizli istifadəyə yönəldə biləcəyini deyir. Avstraliya 2025-ci ilin dekabrında 16 yaşdan kiçiklərə qadağa qoyub, lakin hökumət çox uşağın yaş yoxlamasından yan keçdiyini etiraf edib. İspaniya, Danimarka və Böyük Britaniya da oxşar məhdudiyyətləri müzakirə edir."
+  ],
+  "niye": "Yunanıstanın addımı Aİ-də uşaqların sosial şəbəkələrdən istifadəsinin məhdudlaşdırılması üçün nümunə ola bilər. Bu, Meta və TikTok kimi şirkətlərin Avropada yaş yoxlamasını sərtləşdirməsinə səbəb ola bilər.",
+  "qeyd": "Mövcud hesabların nə vaxt tam bağlanacağı dəqiq açıqlanmayıb. Meta və TikTok AP-nin sorğusuna cavab verməyib.",
+  "istinad": "BytePress-in [ABC News](https://abcnews.com/Technology/wireStory/social-media-ban-children-15-effect-greece-new-139253499) saytında dərc olunan Associated Press materialına istinadən verdiyi məlumata əsasən, qadağa 1 yanvarda qüvvəyə minib.",
+  "seo": {
+    "basliq": "Yunanıstanda 15 yaşdan kiçiklərə sosial şəbəkə qadağası başladı",
+    "tesvir": "Yunanıstan 15 yaşdan kiçiklərə sosial şəbəkə qadağası tətbiq edən ilk Aİ ölkəsi oldu. Yaş yoxlaması platformalara həvalə edilib, cərimə dövriyyənin 6 faizinə qədərdir.",
+    "slug": "yunanistan-sosial-sebeke-qadagasi",
+    "acar_sozler": ["Yunanıstan", "sosial şəbəkə qadağası", "uşaqlar", "yaş yoxlaması", "Kids Wallet", "Rəqəmsal Xidmətlər Aktı"],
+    "alt": "Smartfonda sosial şəbəkə istifadə edən yeniyetmə illüstrasiyası"
+  },
+  "ru": {
+    "basliq": "В Греции вступил в силу запрет соцсетей для детей младше 15 лет",
+    "xulase": "Греция стала первой страной ЕС, принявшей такую меру. Проверка возраста возложена на платформы, нарушителям грозит штраф до 6% мирового оборота.",
+    "metn": [
+      "В Греции 1 января вступил в силу запрет на создание аккаунтов в соцсетях для детей младше 15 лет. По данным Associated Press, опубликованным на ABC News, Греция стала первой страной Европейского союза с подобным общенациональным запретом. Закон был принят парламентом в октябре и распространяется на сервисы, позволяющие создавать профили и делиться контентом, такие как Facebook, Instagram и TikTok. Мессенджеры под запрет не попадают.",
+      "Как пишет Greek City Times, возраст считается по году рождения, то есть в 2027 году под запрет попадают все дети 2013 года рождения и младше. Исключений для ранее созданных аккаунтов нет, а согласие родителей не отменяет возрастной порог. Чиновники отмечают, что аккаунты не исчезнут за одну ночь: платформам нужно время на адаптацию.",
+      "Проверка возраста лежит на платформах. Правительство рекомендует государственное приложение Kids Wallet: когда родитель сканирует QR-код, платформа узнаёт только, старше пользователь 15 лет или младше, а личные данные не передаются. Министр цифрового управления Димитрис Папастергиу заявил, что «именно платформы отвечают за то, чтобы не оказывать услуги детям». Нарушителям по Акту ЕС о цифровых услугах грозит штраф до 6% мирового оборота.",
+      "У запрета есть и критики. Детский психиатр Афанасиос Канеллопулос считает, что он может подтолкнуть подростков пользоваться соцсетями тайно. Австралия в декабре 2025 года запретила соцсети детям младше 16 лет, но правительство признало, что многие дети обходят проверку возраста. Испания, Дания и Великобритания также обсуждают подобные ограничения."
+    ],
+    "niye": "Шаг Греции может стать примером для ограничения доступа детей к соцсетям в ЕС. Это может заставить Meta и TikTok ужесточить проверку возраста в Европе.",
+    "qeyd": "Точный срок полного закрытия существующих аккаунтов не объявлен. Meta и TikTok не ответили на запрос AP.",
+    "istinad": "Как сообщает BytePress со ссылкой на материал Associated Press, опубликованный на сайте [ABC News](https://abcnews.com/Technology/wireStory/social-media-ban-children-15-effect-greece-new-139253499), запрет вступил в силу 1 января.",
+    "seo": {
+      "basliq": "В Греции начал действовать запрет соцсетей для детей до 15",
+      "tesvir": "Греция стала первой страной ЕС с запретом соцсетей для детей младше 15 лет. Проверка возраста возложена на платформы, штраф до 6% оборота.",
+      "slug": "yunanistan-sosial-sebeke-qadagasi",
+      "acar_sozler": ["Греция", "запрет соцсетей", "дети", "проверка возраста", "Kids Wallet", "Акт о цифровых услугах"],
+      "alt": "Иллюстрация подростка со смартфоном"
+    }
+  },
+  "cixis": "2027-01-01T22:20",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "ABC News (AP)", "url": "https://abcnews.com/Technology/wireStory/social-media-ban-children-15-effect-greece-new-139253499"},
+    {"ad": "Greek City Times", "url": "https://greekcitytimes.com/2026/12/30/social-media-ban-for-children-under-15-begins-january-1/"}
+  ]
+}
