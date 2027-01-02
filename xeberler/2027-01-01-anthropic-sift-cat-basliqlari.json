@@ -1,0 +1,52 @@
+{
+  "id": "anthropic-sift-cat-basliqlari",
+  "dil": ["az", "ru"],
+  "tarix": "2027-01-01",
+  "movzu": "Süni intellekt",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 78,
+  "bal_izah": {"texnoloji": 17, "maraq": 18, "aktual": 19, "iqtisadi": 5, "menbe": 15, "innovasiya": 4},
+  "vaciblik": 7,
+  "basliq": "Anthropic Claude söhbət başlıqlarını təxminən iki il yarım fırıldaqla mübarizə şirkətinə göndərdiyini etiraf edib",
+  "xulase": "Şirkət çat, layihə və artefakt başlıqlarının səhvən Sift-ə ötürüldüyünü bildirib. Tam söhbətlərin paylaşılmadığı, məlumatların silinəcəyi açıqlanıb.",
+  "metn": [
+    "Anthropic Claude istifadəçilərinin çat, layihə və artefakt başlıqlarını saxta hesablar və fırıldaqla mübarizədə istifadə etdiyi Sift şirkətinə \"qəsdən olmayaraq\" göndərdiyini açıqlayıb. Şirkətin rəsmi dəstək səhifəsinə görə, Claude-un veb versiyasında və Claude Desktop tətbiqində bu, 2024-cü ilin iyunundan 2026-cı ilin dekabrına qədər davam edib. Claude Code və Claude Duet-in bəzi versiyaları da siyahıdadır.",
+    "Başlıqlar adətən Claude-un yaratdığı qısa xülasələrdir, lakin istifadəçinin sorğusunu sözbəsöz təkrarlaya və ya istifadəçi tərəfindən dəyişdirilə bilər. Bəzi hallarda səhifə ünvanları, mobil tətbiqlərdə isə məhdud sayda istifadəçinin məkan məlumatı da ötürülüb. Anthropic tam söhbətlərin paylaşılmadığını, Sift-in bu məlumatları model öyrətmək üçün istifadə etmədiyini bildirir. Claude API, Amazon Bedrock, Google Vertex AI və terminaldakı Claude Code təsirlənməyib.",
+    "The Hacker News-un yazdığına görə, problemi süni intellekt tədqiqatçısı David Bellamy aşkarlayıb. Anthropic problemi bütün istifadəçilər üçün aradan qaldırdığını, Sift ilə məlumatların silinməsi üzərində işlədiyini və bütün digər podratçılarla paylaşılan məlumatları yoxladığını açıqlayıb. Mobil istifadəçilərə 1.260709 və ya daha yeni versiyaya keçmək, veb və masaüstü istifadəçilərə açıq pəncərələri yeniləmək tövsiyə olunur. Şirkətin texniki direktoru Rahul Patil üzr istəyərək məxfilik prinsiplərini dərc edəcəklərini bildirib."
+  ],
+  "niye": "Milyonlarla insan Claude ilə şəxsi və iş məsələlərini müzakirə edir. Söhbət başlıqlarının üçüncü tərəfə getməsi AI xidmətlərində məlumat məxfiliyinə olan etimadı birbaşa sınağa çəkir.",
+  "qeyd": "Araşdırma davam edir, şirkət başqa səhv paylaşım aşkarlanarsa səhifəni yeniləyəcəyini bildirib.",
+  "istinad": "BytePress-in [Anthropic](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) şirkətinin rəsmi dəstək səhifəsinə istinadən verdiyi məlumata əsasən, başlıqlar 2024-cü ilin iyunundan Sift-ə göndərilib.",
+  "seo": {
+    "basliq": "Anthropic Claude çat başlıqlarını səhvən Sift-ə göndərib",
+    "tesvir": "Anthropic Claude çat, layihə və artefakt başlıqlarının təxminən iki il yarım fırıldaqla mübarizə şirkəti Sift-ə ötürüldüyünü etiraf edib. Tam söhbətlər paylaşılmayıb.",
+    "slug": "anthropic-sift-cat-basliqlari",
+    "acar_sozler": ["Anthropic", "Claude", "Sift", "məxfilik", "çat başlıqları", "məlumat paylaşımı"],
+    "alt": "Süni intellekt və məxfilik illüstrasiyası"
+  },
+  "ru": {
+    "basliq": "Anthropic признала, что около двух с половиной лет отправляла заголовки чатов Claude антифрод-компании",
+    "xulase": "Компания сообщила, что заголовки чатов, проектов и артефактов по ошибке передавались Sift. Полные переписки не передавались, данные будут удалены.",
+    "metn": [
+      "Anthropic сообщила, что «непреднамеренно» отправляла заголовки чатов, проектов и артефактов пользователей Claude компании Sift, которую использует для борьбы с фейковыми аккаунтами и мошенничеством. Согласно официальной странице поддержки, в веб-версии Claude и приложении Claude Desktop это продолжалось с июня 2024 года по декабрь 2026 года. В списке также некоторые версии Claude Code и Claude Duet.",
+      "Заголовки обычно представляют собой короткие сводки, созданные Claude, но могут дословно повторять запрос пользователя или быть им изменены. В некоторых случаях передавались адреса страниц, а в мобильных приложениях у ограниченного числа пользователей и данные о местоположении. Anthropic утверждает, что полные переписки не передавались, а Sift не использует эти данные для обучения моделей. Claude API, Amazon Bedrock, Google Vertex AI и Claude Code в терминале не затронуты.",
+      "Как пишет The Hacker News, проблему обнаружил исследователь ИИ Дэвид Беллами. Anthropic заявила, что устранила проблему для всех пользователей, работает с Sift над удалением данных и проверяет данные, передаваемые всем другим подрядчикам. Мобильным пользователям советуют обновиться до версии 1.260709 или новее, пользователям веба и десктопа обновить открытые вкладки. Технический директор компании Рахул Патил извинился и пообещал опубликовать принципы конфиденциальности."
+    ],
+    "niye": "Миллионы людей обсуждают с Claude личные и рабочие вопросы. Передача заголовков чатов третьей стороне напрямую проверяет доверие к конфиденциальности ИИ-сервисов.",
+    "qeyd": "Расследование продолжается, компания обещает обновить страницу, если найдёт другие случаи ошибочной передачи.",
+    "istinad": "Как сообщает BytePress со ссылкой на официальную страницу поддержки [Anthropic](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider), заголовки отправлялись Sift с июня 2024 года.",
+    "seo": {
+      "basliq": "Anthropic по ошибке отправляла заголовки чатов Claude в Sift",
+      "tesvir": "Anthropic признала, что около двух с половиной лет заголовки чатов, проектов и артефактов Claude передавались антифрод-компании Sift. Полные переписки не передавались.",
+      "slug": "anthropic-sift-cat-basliqlari",
+      "acar_sozler": ["Anthropic", "Claude", "Sift", "конфиденциальность", "заголовки чатов", "передача данных"],
+      "alt": "Иллюстрация ИИ и конфиденциальности"
+    }
+  },
+  "cixis": "2027-01-02T12:04",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Anthropic", "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"},
+    {"ad": "The Hacker News", "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"}
+  ]
+}

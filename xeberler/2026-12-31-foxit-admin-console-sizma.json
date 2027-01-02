@@ -1,0 +1,52 @@
+{
+  "id": "foxit-admin-console-sizma",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-31",
+  "movzu": "Şirkətlər və startaplar",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 70,
+  "bal_izah": {"texnoloji": 20, "maraq": 12, "aktual": 18, "iqtisadi": 4, "menbe": 14, "innovasiya": 2},
+  "vaciblik": 6,
+  "basliq": "Foxit Admin Console-a hücum olub: müştərilərdən Microsoft Entra açarlarını ləğv etmək istənir",
+  "xulase": "PDF proqramları ilə tanınan Foxit hücumçuların idarəetmə panelindəki zəiflikdən müştərilərin inteqrasiya ayarlarına və giriş məlumatlarına çatdığını açıqlayıb.",
+  "metn": [
+    "PDF redaktorları və sənəd proqramları istehsalçısı Foxit 31 dekabrda təhlükəsizlik bildirişi yayıb. Şirkətin sözlərinə görə, hücumçular Foxit Admin Console-dakı müştərilər arası icazə zəifliyindən istifadə edərək bəzi müştərilərin inteqrasiya ayarlarına və giriş məlumatlarına çatıb. Hadisə ilə bağlı ilk icazəsiz fəaliyyət 24 noyabrda başlayıb, şübhəli aktivlik isə 29 dekabrda aşkarlanıb.",
+    "The Hacker News-un yazdığına görə, 31 dekabrda bir IP ünvanı oğurlanmış açarlarla təxminən 100 Microsoft Entra təşkilatındakı Foxit tətbiqlərinə daxil olub. Açar işlədiyi halda hücumçu Azure, Key Vault, yaddaş və Exchange Online kimi xidmətlər üçün tokenlər tələb edib. Foxit açarın icazələrindən asılı olaraq Microsoft Graph vasitəsilə kataloq məlumatlarına giriş mümkün olduğunu bildirir.",
+    "Şirkət təcili düzəliş buraxıb, lakin o, artıq ələ keçmiş açarları ləğv etmir. Foxit kataloq sinxronizasiyasından istifadə edən müştərilərə əlaqəli client secret açarını silməyi, şirkət təsdiqləyənə qədər yenisini yaratmamağı, Entra giriş jurnallarını və tətbiq icazələrini yoxlamağı tövsiyə edir. Təsirlənən müştərilərin sayı hələ müəyyən deyil, araşdırma davam edir."
+  ],
+  "niye": "Foxit çox şirkətdə Microsoft hesabları ilə inteqrasiya olunub. Ələ keçmiş açarlar korporativ kataloqlara və e-poçta yol aça bilər.",
+  "qeyd": "Açarların nə qədərinin istifadə olunduğu və hansı məlumatların götürüldüyü hələ araşdırılır.",
+  "istinad": "BytePress-in [Foxit](https://www.foxit.com/support/security-advisories/) şirkətinin 31 dekabr tarixli rəsmi təhlükəsizlik bildirişinə istinadən verdiyi məlumata əsasən, hücumçular Admin Console-dakı zəiflikdən istifadə edib.",
+  "seo": {
+    "basliq": "Foxit Admin Console sızması: Entra açarlarını ləğv edin",
+    "tesvir": "Foxit Admin Console-dakı zəiflik vasitəsilə hücumçular müştəri inteqrasiya ayarlarına çatıb. Şirkət Microsoft Entra açarlarını ləğv etməyi tövsiyə edir.",
+    "slug": "foxit-admin-console-sizma",
+    "acar_sozler": ["Foxit", "Admin Console", "Microsoft Entra", "məlumat sızması", "client secret", "kibertəhlükəsizlik"],
+    "alt": "Kibertəhlükəsizlik mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "Атака на Foxit Admin Console: клиентов просят отозвать ключи Microsoft Entra",
+    "xulase": "Известная PDF-программами компания Foxit сообщила, что злоумышленники через уязвимость в панели управления получили доступ к настройкам интеграций и учётным данным клиентов.",
+    "metn": [
+      "Производитель PDF-редакторов и программ для работы с документами Foxit 31 декабря опубликовал уведомление о безопасности. По словам компании, злоумышленники использовали уязвимость межклиентской авторизации в Foxit Admin Console и получили доступ к настройкам интеграций и учётным данным некоторых клиентов. Первая несанкционированная активность, связанная с инцидентом, началась 24 ноября, а подозрительную активность заметили 29 декабря.",
+      "Как пишет The Hacker News, 31 декабря с одного IP-адреса похищенными ключами выполнили вход в приложения Foxit примерно в 100 организациях Microsoft Entra. Если ключ срабатывал, злоумышленник запрашивал токены для Azure, Key Vault, хранилищ и Exchange Online. Foxit отмечает, что в зависимости от прав ключа возможен доступ к данным каталога через Microsoft Graph.",
+      "Компания выпустила экстренное исправление, однако оно не отзывает уже скомпрометированные ключи. Foxit рекомендует клиентам, использующим синхронизацию каталога, удалить связанный client secret, не создавать новый до подтверждения компании, проверить журналы входа Entra и права приложений. Число пострадавших клиентов пока не установлено, расследование продолжается."
+    ],
+    "niye": "Foxit во многих компаниях интегрирован с учётными записями Microsoft. Похищенные ключи могут открыть путь к корпоративным каталогам и почте.",
+    "qeyd": "Сколько ключей было использовано и какие данные похищены, пока выясняется.",
+    "istinad": "Как сообщает BytePress со ссылкой на официальное уведомление о безопасности компании [Foxit](https://www.foxit.com/support/security-advisories/) от 31 декабря, злоумышленники воспользовались уязвимостью в Admin Console.",
+    "seo": {
+      "basliq": "Утечка Foxit Admin Console: отзовите ключи Entra",
+      "tesvir": "Через уязвимость в Foxit Admin Console злоумышленники получили доступ к настройкам интеграций клиентов. Компания советует отозвать ключи Microsoft Entra.",
+      "slug": "foxit-admin-console-sizma",
+      "acar_sozler": ["Foxit", "Admin Console", "Microsoft Entra", "утечка данных", "client secret", "кибербезопасность"],
+      "alt": "Иллюстрация на тему кибербезопасности"
+    }
+  },
+  "cixis": "2027-01-02T12:44",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Foxit", "url": "https://www.foxit.com/support/security-advisories/"},
+    {"ad": "The Hacker News", "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"}
+  ]
+}

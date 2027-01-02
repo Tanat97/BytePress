@@ -6158,6 +6158,110 @@ footer h2{font-size:18px;margin-bottom:12px}footer p{margin:0 0 12px;max-width:7
   ]
 },
 {
+  "id": "foxit-admin-console-sizma",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-31",
+  "movzu": "Şirkətlər və startaplar",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 70,
+  "bal_izah": {"texnoloji": 20, "maraq": 12, "aktual": 18, "iqtisadi": 4, "menbe": 14, "innovasiya": 2},
+  "vaciblik": 6,
+  "basliq": "Foxit Admin Console-a hücum olub: müştərilərdən Microsoft Entra açarlarını ləğv etmək istənir",
+  "xulase": "PDF proqramları ilə tanınan Foxit hücumçuların idarəetmə panelindəki zəiflikdən müştərilərin inteqrasiya ayarlarına və giriş məlumatlarına çatdığını açıqlayıb.",
+  "metn": [
+    "PDF redaktorları və sənəd proqramları istehsalçısı Foxit 31 dekabrda təhlükəsizlik bildirişi yayıb. Şirkətin sözlərinə görə, hücumçular Foxit Admin Console-dakı müştərilər arası icazə zəifliyindən istifadə edərək bəzi müştərilərin inteqrasiya ayarlarına və giriş məlumatlarına çatıb. Hadisə ilə bağlı ilk icazəsiz fəaliyyət 24 noyabrda başlayıb, şübhəli aktivlik isə 29 dekabrda aşkarlanıb.",
+    "The Hacker News-un yazdığına görə, 31 dekabrda bir IP ünvanı oğurlanmış açarlarla təxminən 100 Microsoft Entra təşkilatındakı Foxit tətbiqlərinə daxil olub. Açar işlədiyi halda hücumçu Azure, Key Vault, yaddaş və Exchange Online kimi xidmətlər üçün tokenlər tələb edib. Foxit açarın icazələrindən asılı olaraq Microsoft Graph vasitəsilə kataloq məlumatlarına giriş mümkün olduğunu bildirir.",
+    "Şirkət təcili düzəliş buraxıb, lakin o, artıq ələ keçmiş açarları ləğv etmir. Foxit kataloq sinxronizasiyasından istifadə edən müştərilərə əlaqəli client secret açarını silməyi, şirkət təsdiqləyənə qədər yenisini yaratmamağı, Entra giriş jurnallarını və tətbiq icazələrini yoxlamağı tövsiyə edir. Təsirlənən müştərilərin sayı hələ müəyyən deyil, araşdırma davam edir."
+  ],
+  "niye": "Foxit çox şirkətdə Microsoft hesabları ilə inteqrasiya olunub. Ələ keçmiş açarlar korporativ kataloqlara və e-poçta yol aça bilər.",
+  "qeyd": "Açarların nə qədərinin istifadə olunduğu və hansı məlumatların götürüldüyü hələ araşdırılır.",
+  "istinad": "BytePress-in [Foxit](https://www.foxit.com/support/security-advisories/) şirkətinin 31 dekabr tarixli rəsmi təhlükəsizlik bildirişinə istinadən verdiyi məlumata əsasən, hücumçular Admin Console-dakı zəiflikdən istifadə edib.",
+  "seo": {
+    "basliq": "Foxit Admin Console sızması: Entra açarlarını ləğv edin",
+    "tesvir": "Foxit Admin Console-dakı zəiflik vasitəsilə hücumçular müştəri inteqrasiya ayarlarına çatıb. Şirkət Microsoft Entra açarlarını ləğv etməyi tövsiyə edir.",
+    "slug": "foxit-admin-console-sizma",
+    "acar_sozler": ["Foxit", "Admin Console", "Microsoft Entra", "məlumat sızması", "client secret", "kibertəhlükəsizlik"],
+    "alt": "Kibertəhlükəsizlik mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "Атака на Foxit Admin Console: клиентов просят отозвать ключи Microsoft Entra",
+    "xulase": "Известная PDF-программами компания Foxit сообщила, что злоумышленники через уязвимость в панели управления получили доступ к настройкам интеграций и учётным данным клиентов.",
+    "metn": [
+      "Производитель PDF-редакторов и программ для работы с документами Foxit 31 декабря опубликовал уведомление о безопасности. По словам компании, злоумышленники использовали уязвимость межклиентской авторизации в Foxit Admin Console и получили доступ к настройкам интеграций и учётным данным некоторых клиентов. Первая несанкционированная активность, связанная с инцидентом, началась 24 ноября, а подозрительную активность заметили 29 декабря.",
+      "Как пишет The Hacker News, 31 декабря с одного IP-адреса похищенными ключами выполнили вход в приложения Foxit примерно в 100 организациях Microsoft Entra. Если ключ срабатывал, злоумышленник запрашивал токены для Azure, Key Vault, хранилищ и Exchange Online. Foxit отмечает, что в зависимости от прав ключа возможен доступ к данным каталога через Microsoft Graph.",
+      "Компания выпустила экстренное исправление, однако оно не отзывает уже скомпрометированные ключи. Foxit рекомендует клиентам, использующим синхронизацию каталога, удалить связанный client secret, не создавать новый до подтверждения компании, проверить журналы входа Entra и права приложений. Число пострадавших клиентов пока не установлено, расследование продолжается."
+    ],
+    "niye": "Foxit во многих компаниях интегрирован с учётными записями Microsoft. Похищенные ключи могут открыть путь к корпоративным каталогам и почте.",
+    "qeyd": "Сколько ключей было использовано и какие данные похищены, пока выясняется.",
+    "istinad": "Как сообщает BytePress со ссылкой на официальное уведомление о безопасности компании [Foxit](https://www.foxit.com/support/security-advisories/) от 31 декабря, злоумышленники воспользовались уязвимостью в Admin Console.",
+    "seo": {
+      "basliq": "Утечка Foxit Admin Console: отзовите ключи Entra",
+      "tesvir": "Через уязвимость в Foxit Admin Console злоумышленники получили доступ к настройкам интеграций клиентов. Компания советует отозвать ключи Microsoft Entra.",
+      "slug": "foxit-admin-console-sizma",
+      "acar_sozler": ["Foxit", "Admin Console", "Microsoft Entra", "утечка данных", "client secret", "кибербезопасность"],
+      "alt": "Иллюстрация на тему кибербезопасности"
+    }
+  },
+  "cixis": "2027-01-02T12:44",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Foxit", "url": "https://www.foxit.com/support/security-advisories/"},
+    {"ad": "The Hacker News", "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"}
+  ]
+},
+{
+  "id": "zapier-sizma",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-31",
+  "movzu": "Şirkətlər və startaplar",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 74,
+  "bal_izah": {"texnoloji": 19, "maraq": 14, "aktual": 18, "iqtisadi": 6, "menbe": 15, "innovasiya": 2},
+  "vaciblik": 7,
+  "basliq": "Zapier-də sızma: müştəri məlumatları və Zap addımlarına yazılmış API açarları ələ keçmiş ola bilər",
+  "xulase": "Hücumçu şirkət əməkdaşının hesabı ilə daxili analitika alətinə daxil olub. Zapier Zap addımlarına birbaşa yazılmış bütün giriş məlumatlarını dəyişməyi tövsiyə edir.",
+  "metn": [
+    "Avtomatlaşdırma platforması Zapier 31 dekabrda təhlükəsizlik bülleteni yayaraq kənar şəxsin şirkətin daxili analitika aləti Looker-ə icazəsiz daxil olduğunu açıqlayıb. Bülletenə görə, hücumçu Zapier əməkdaşlarından birinin hesabından istifadə edib və 30 mart - 27 iyul 2026-cı il tarixləri arasında həmin hesabın icazələri ilə müştəri qeydlərini və Zap konfiqurasiyalarını sorğulayıb.",
+    "Sorğulanan məlumatlar arasında müştərilərin adları, e-poçt ünvanları, heşlənmiş parollar və dəstək müraciətlərinin bir hissəsi var. Aktiv, dayandırılmış və silinmiş Zap-ların ayarları da əldə olunub. Şirkət Webhooks, Code by Zapier addımlarına və ya URL-lərə birbaşa yazılmış API açarları, tokenlər və parolların ələ keçmiş sayılmalı olduğunu bildirir. Standart tətbiq bağlantılarında saxlanan giriş məlumatlarının zərər görməsinə dair sübut yoxdur.",
+    "Zapier təhlükəli girişi bağladığını, daxili alətlərdə SSO və çoxfaktorlu doğrulamanı məcburi etdiyini və müştərilər üçün Credential Cleanup Tool adlı alət buraxdığını açıqlayıb. Müştərilərə Zap addımlarındakı bütün giriş məlumatlarını dəyişmək, onları tətbiq bağlantılarına köçürmək və əlaqəli xidmətlərin jurnallarını yoxlamaq tövsiyə olunur. The Hacker News-un yazdığına görə, təsirlənən istifadəçilərin sayı hələ məlum deyil."
+  ],
+  "niye": "Zapier minlərlə şirkətin xidmətlərini bir-birinə bağlayır. Ələ keçən açarlar başqa sistemlərə də giriş imkanı verə bilər.",
+  "qeyd": "Hesabın necə ələ keçirildiyi və sızmanın tam miqyası açıqlanmayıb, araşdırma davam edir.",
+  "istinad": "BytePress-in [Zapier](https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool) şirkətinin 31 dekabr tarixli rəsmi təhlükəsizlik bülleteninə istinadən verdiyi məlumata əsasən, icazəsiz giriş 30 martdan 27 iyula qədər davam edib.",
+  "seo": {
+    "basliq": "Zapier sızması: Zap addımlarındakı API açarları risk altında",
+    "tesvir": "Zapier daxili analitika alətinə icazəsiz giriş olduğunu açıqlayıb. Müştəri qeydləri və Zap addımlarına yazılmış API açarları, tokenlər ələ keçmiş ola bilər.",
+    "slug": "zapier-sizma",
+    "acar_sozler": ["Zapier", "məlumat sızması", "API açarı", "Looker", "avtomatlaşdırma", "kibertəhlükəsizlik"],
+    "alt": "Kibertəhlükəsizlik mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "Утечка в Zapier: данные клиентов и API-ключи из шагов Zap могли быть похищены",
+    "xulase": "Злоумышленник через аккаунт сотрудника проник во внутренний аналитический инструмент компании. Zapier рекомендует сменить все учётные данные, прописанные прямо в шагах Zap.",
+    "metn": [
+      "Платформа автоматизации Zapier 31 декабря опубликовала бюллетень безопасности и сообщила о несанкционированном доступе постороннего лица к внутреннему аналитическому инструменту Looker. Согласно бюллетеню, злоумышленник использовал аккаунт одного из сотрудников Zapier и с 30 марта по 27 июля 2026 года с его правами запрашивал записи клиентов и конфигурации Zap.",
+      "Среди запрошенных данных имена клиентов, адреса электронной почты, хешированные пароли и часть обращений в поддержку. Также были получены настройки активных, приостановленных и удалённых Zap. Компания заявляет, что API-ключи, токены и пароли, прописанные напрямую в шагах Webhooks, Code by Zapier или в URL, следует считать скомпрометированными. Доказательств того, что пострадали учётные данные в стандартных подключениях приложений, нет.",
+      "Zapier сообщила, что закрыла опасный доступ, сделала обязательными SSO и многофакторную аутентификацию во внутренних инструментах и выпустила для клиентов инструмент Credential Cleanup Tool. Клиентам рекомендуют сменить все учётные данные в шагах Zap, перенести их в подключения приложений и проверить журналы связанных сервисов. Как пишет The Hacker News, число пострадавших пользователей пока неизвестно."
+    ],
+    "niye": "Zapier связывает между собой сервисы тысяч компаний. Похищенные ключи могут открыть доступ и к другим системам.",
+    "qeyd": "Как был взломан аккаунт и полный масштаб утечки не раскрываются, расследование продолжается.",
+    "istinad": "Как сообщает BytePress со ссылкой на официальный бюллетень безопасности [Zapier](https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool) от 31 декабря, несанкционированный доступ продолжался с 30 марта по 27 июля.",
+    "seo": {
+      "basliq": "Утечка Zapier: API-ключи из шагов Zap под угрозой",
+      "tesvir": "Zapier сообщила о несанкционированном доступе к внутреннему инструменту аналитики. Записи клиентов и API-ключи, токены из шагов Zap могли быть похищены.",
+      "slug": "zapier-sizma",
+      "acar_sozler": ["Zapier", "утечка данных", "API-ключ", "Looker", "автоматизация", "кибербезопасность"],
+      "alt": "Иллюстрация на тему кибербезопасности"
+    }
+  },
+  "cixis": "2027-01-02T12:24",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Zapier", "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"},
+    {"ad": "The Hacker News", "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"}
+  ]
+},
+{
   "id": "koreya-cip-ixraci-rekord",
   "dil": ["az", "ru"],
   "tarix": "2027-01-01",
@@ -6399,6 +6503,58 @@ footer h2{font-size:18px;margin-bottom:12px}footer p{margin:0 0 12px;max-width:7
   "menbeler": [
     {"ad": "ABC News (AP)", "url": "https://abcnews.com/Technology/wireStory/social-media-ban-children-15-effect-greece-new-139253499"},
     {"ad": "Greek City Times", "url": "https://greekcitytimes.com/2026/12/30/social-media-ban-for-children-under-15-begins-january-1/"}
+  ]
+},
+{
+  "id": "anthropic-sift-cat-basliqlari",
+  "dil": ["az", "ru"],
+  "tarix": "2027-01-01",
+  "movzu": "Süni intellekt",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 78,
+  "bal_izah": {"texnoloji": 17, "maraq": 18, "aktual": 19, "iqtisadi": 5, "menbe": 15, "innovasiya": 4},
+  "vaciblik": 7,
+  "basliq": "Anthropic Claude söhbət başlıqlarını təxminən iki il yarım fırıldaqla mübarizə şirkətinə göndərdiyini etiraf edib",
+  "xulase": "Şirkət çat, layihə və artefakt başlıqlarının səhvən Sift-ə ötürüldüyünü bildirib. Tam söhbətlərin paylaşılmadığı, məlumatların silinəcəyi açıqlanıb.",
+  "metn": [
+    "Anthropic Claude istifadəçilərinin çat, layihə və artefakt başlıqlarını saxta hesablar və fırıldaqla mübarizədə istifadə etdiyi Sift şirkətinə \"qəsdən olmayaraq\" göndərdiyini açıqlayıb. Şirkətin rəsmi dəstək səhifəsinə görə, Claude-un veb versiyasında və Claude Desktop tətbiqində bu, 2024-cü ilin iyunundan 2026-cı ilin dekabrına qədər davam edib. Claude Code və Claude Duet-in bəzi versiyaları da siyahıdadır.",
+    "Başlıqlar adətən Claude-un yaratdığı qısa xülasələrdir, lakin istifadəçinin sorğusunu sözbəsöz təkrarlaya və ya istifadəçi tərəfindən dəyişdirilə bilər. Bəzi hallarda səhifə ünvanları, mobil tətbiqlərdə isə məhdud sayda istifadəçinin məkan məlumatı da ötürülüb. Anthropic tam söhbətlərin paylaşılmadığını, Sift-in bu məlumatları model öyrətmək üçün istifadə etmədiyini bildirir. Claude API, Amazon Bedrock, Google Vertex AI və terminaldakı Claude Code təsirlənməyib.",
+    "The Hacker News-un yazdığına görə, problemi süni intellekt tədqiqatçısı David Bellamy aşkarlayıb. Anthropic problemi bütün istifadəçilər üçün aradan qaldırdığını, Sift ilə məlumatların silinməsi üzərində işlədiyini və bütün digər podratçılarla paylaşılan məlumatları yoxladığını açıqlayıb. Mobil istifadəçilərə 1.260709 və ya daha yeni versiyaya keçmək, veb və masaüstü istifadəçilərə açıq pəncərələri yeniləmək tövsiyə olunur. Şirkətin texniki direktoru Rahul Patil üzr istəyərək məxfilik prinsiplərini dərc edəcəklərini bildirib."
+  ],
+  "niye": "Milyonlarla insan Claude ilə şəxsi və iş məsələlərini müzakirə edir. Söhbət başlıqlarının üçüncü tərəfə getməsi AI xidmətlərində məlumat məxfiliyinə olan etimadı birbaşa sınağa çəkir.",
+  "qeyd": "Araşdırma davam edir, şirkət başqa səhv paylaşım aşkarlanarsa səhifəni yeniləyəcəyini bildirib.",
+  "istinad": "BytePress-in [Anthropic](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) şirkətinin rəsmi dəstək səhifəsinə istinadən verdiyi məlumata əsasən, başlıqlar 2024-cü ilin iyunundan Sift-ə göndərilib.",
+  "seo": {
+    "basliq": "Anthropic Claude çat başlıqlarını səhvən Sift-ə göndərib",
+    "tesvir": "Anthropic Claude çat, layihə və artefakt başlıqlarının təxminən iki il yarım fırıldaqla mübarizə şirkəti Sift-ə ötürüldüyünü etiraf edib. Tam söhbətlər paylaşılmayıb.",
+    "slug": "anthropic-sift-cat-basliqlari",
+    "acar_sozler": ["Anthropic", "Claude", "Sift", "məxfilik", "çat başlıqları", "məlumat paylaşımı"],
+    "alt": "Süni intellekt və məxfilik illüstrasiyası"
+  },
+  "ru": {
+    "basliq": "Anthropic признала, что около двух с половиной лет отправляла заголовки чатов Claude антифрод-компании",
+    "xulase": "Компания сообщила, что заголовки чатов, проектов и артефактов по ошибке передавались Sift. Полные переписки не передавались, данные будут удалены.",
+    "metn": [
+      "Anthropic сообщила, что «непреднамеренно» отправляла заголовки чатов, проектов и артефактов пользователей Claude компании Sift, которую использует для борьбы с фейковыми аккаунтами и мошенничеством. Согласно официальной странице поддержки, в веб-версии Claude и приложении Claude Desktop это продолжалось с июня 2024 года по декабрь 2026 года. В списке также некоторые версии Claude Code и Claude Duet.",
+      "Заголовки обычно представляют собой короткие сводки, созданные Claude, но могут дословно повторять запрос пользователя или быть им изменены. В некоторых случаях передавались адреса страниц, а в мобильных приложениях у ограниченного числа пользователей и данные о местоположении. Anthropic утверждает, что полные переписки не передавались, а Sift не использует эти данные для обучения моделей. Claude API, Amazon Bedrock, Google Vertex AI и Claude Code в терминале не затронуты.",
+      "Как пишет The Hacker News, проблему обнаружил исследователь ИИ Дэвид Беллами. Anthropic заявила, что устранила проблему для всех пользователей, работает с Sift над удалением данных и проверяет данные, передаваемые всем другим подрядчикам. Мобильным пользователям советуют обновиться до версии 1.260709 или новее, пользователям веба и десктопа обновить открытые вкладки. Технический директор компании Рахул Патил извинился и пообещал опубликовать принципы конфиденциальности."
+    ],
+    "niye": "Миллионы людей обсуждают с Claude личные и рабочие вопросы. Передача заголовков чатов третьей стороне напрямую проверяет доверие к конфиденциальности ИИ-сервисов.",
+    "qeyd": "Расследование продолжается, компания обещает обновить страницу, если найдёт другие случаи ошибочной передачи.",
+    "istinad": "Как сообщает BytePress со ссылкой на официальную страницу поддержки [Anthropic](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider), заголовки отправлялись Sift с июня 2024 года.",
+    "seo": {
+      "basliq": "Anthropic по ошибке отправляла заголовки чатов Claude в Sift",
+      "tesvir": "Anthropic признала, что около двух с половиной лет заголовки чатов, проектов и артефактов Claude передавались антифрод-компании Sift. Полные переписки не передавались.",
+      "slug": "anthropic-sift-cat-basliqlari",
+      "acar_sozler": ["Anthropic", "Claude", "Sift", "конфиденциальность", "заголовки чатов", "передача данных"],
+      "alt": "Иллюстрация ИИ и конфиденциальности"
+    }
+  },
+  "cixis": "2027-01-02T12:04",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Anthropic", "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"},
+    {"ad": "The Hacker News", "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"}
   ]
 }
 ];</script>

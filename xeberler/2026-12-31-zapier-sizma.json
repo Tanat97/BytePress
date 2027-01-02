@@ -1,0 +1,52 @@
+{
+  "id": "zapier-sizma",
+  "dil": ["az", "ru"],
+  "tarix": "2026-12-31",
+  "movzu": "Şirkətlər və startaplar",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 74,
+  "bal_izah": {"texnoloji": 19, "maraq": 14, "aktual": 18, "iqtisadi": 6, "menbe": 15, "innovasiya": 2},
+  "vaciblik": 7,
+  "basliq": "Zapier-də sızma: müştəri məlumatları və Zap addımlarına yazılmış API açarları ələ keçmiş ola bilər",
+  "xulase": "Hücumçu şirkət əməkdaşının hesabı ilə daxili analitika alətinə daxil olub. Zapier Zap addımlarına birbaşa yazılmış bütün giriş məlumatlarını dəyişməyi tövsiyə edir.",
+  "metn": [
+    "Avtomatlaşdırma platforması Zapier 31 dekabrda təhlükəsizlik bülleteni yayaraq kənar şəxsin şirkətin daxili analitika aləti Looker-ə icazəsiz daxil olduğunu açıqlayıb. Bülletenə görə, hücumçu Zapier əməkdaşlarından birinin hesabından istifadə edib və 30 mart - 27 iyul 2026-cı il tarixləri arasında həmin hesabın icazələri ilə müştəri qeydlərini və Zap konfiqurasiyalarını sorğulayıb.",
+    "Sorğulanan məlumatlar arasında müştərilərin adları, e-poçt ünvanları, heşlənmiş parollar və dəstək müraciətlərinin bir hissəsi var. Aktiv, dayandırılmış və silinmiş Zap-ların ayarları da əldə olunub. Şirkət Webhooks, Code by Zapier addımlarına və ya URL-lərə birbaşa yazılmış API açarları, tokenlər və parolların ələ keçmiş sayılmalı olduğunu bildirir. Standart tətbiq bağlantılarında saxlanan giriş məlumatlarının zərər görməsinə dair sübut yoxdur.",
+    "Zapier təhlükəli girişi bağladığını, daxili alətlərdə SSO və çoxfaktorlu doğrulamanı məcburi etdiyini və müştərilər üçün Credential Cleanup Tool adlı alət buraxdığını açıqlayıb. Müştərilərə Zap addımlarındakı bütün giriş məlumatlarını dəyişmək, onları tətbiq bağlantılarına köçürmək və əlaqəli xidmətlərin jurnallarını yoxlamaq tövsiyə olunur. The Hacker News-un yazdığına görə, təsirlənən istifadəçilərin sayı hələ məlum deyil."
+  ],
+  "niye": "Zapier minlərlə şirkətin xidmətlərini bir-birinə bağlayır. Ələ keçən açarlar başqa sistemlərə də giriş imkanı verə bilər.",
+  "qeyd": "Hesabın necə ələ keçirildiyi və sızmanın tam miqyası açıqlanmayıb, araşdırma davam edir.",
+  "istinad": "BytePress-in [Zapier](https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool) şirkətinin 31 dekabr tarixli rəsmi təhlükəsizlik bülleteninə istinadən verdiyi məlumata əsasən, icazəsiz giriş 30 martdan 27 iyula qədər davam edib.",
+  "seo": {
+    "basliq": "Zapier sızması: Zap addımlarındakı API açarları risk altında",
+    "tesvir": "Zapier daxili analitika alətinə icazəsiz giriş olduğunu açıqlayıb. Müştəri qeydləri və Zap addımlarına yazılmış API açarları, tokenlər ələ keçmiş ola bilər.",
+    "slug": "zapier-sizma",
+    "acar_sozler": ["Zapier", "məlumat sızması", "API açarı", "Looker", "avtomatlaşdırma", "kibertəhlükəsizlik"],
+    "alt": "Kibertəhlükəsizlik mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "Утечка в Zapier: данные клиентов и API-ключи из шагов Zap могли быть похищены",
+    "xulase": "Злоумышленник через аккаунт сотрудника проник во внутренний аналитический инструмент компании. Zapier рекомендует сменить все учётные данные, прописанные прямо в шагах Zap.",
+    "metn": [
+      "Платформа автоматизации Zapier 31 декабря опубликовала бюллетень безопасности и сообщила о несанкционированном доступе постороннего лица к внутреннему аналитическому инструменту Looker. Согласно бюллетеню, злоумышленник использовал аккаунт одного из сотрудников Zapier и с 30 марта по 27 июля 2026 года с его правами запрашивал записи клиентов и конфигурации Zap.",
+      "Среди запрошенных данных имена клиентов, адреса электронной почты, хешированные пароли и часть обращений в поддержку. Также были получены настройки активных, приостановленных и удалённых Zap. Компания заявляет, что API-ключи, токены и пароли, прописанные напрямую в шагах Webhooks, Code by Zapier или в URL, следует считать скомпрометированными. Доказательств того, что пострадали учётные данные в стандартных подключениях приложений, нет.",
+      "Zapier сообщила, что закрыла опасный доступ, сделала обязательными SSO и многофакторную аутентификацию во внутренних инструментах и выпустила для клиентов инструмент Credential Cleanup Tool. Клиентам рекомендуют сменить все учётные данные в шагах Zap, перенести их в подключения приложений и проверить журналы связанных сервисов. Как пишет The Hacker News, число пострадавших пользователей пока неизвестно."
+    ],
+    "niye": "Zapier связывает между собой сервисы тысяч компаний. Похищенные ключи могут открыть доступ и к другим системам.",
+    "qeyd": "Как был взломан аккаунт и полный масштаб утечки не раскрываются, расследование продолжается.",
+    "istinad": "Как сообщает BytePress со ссылкой на официальный бюллетень безопасности [Zapier](https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool) от 31 декабря, несанкционированный доступ продолжался с 30 марта по 27 июля.",
+    "seo": {
+      "basliq": "Утечка Zapier: API-ключи из шагов Zap под угрозой",
+      "tesvir": "Zapier сообщила о несанкционированном доступе к внутреннему инструменту аналитики. Записи клиентов и API-ключи, токены из шагов Zap могли быть похищены.",
+      "slug": "zapier-sizma",
+      "acar_sozler": ["Zapier", "утечка данных", "API-ключ", "Looker", "автоматизация", "кибербезопасность"],
+      "alt": "Иллюстрация на тему кибербезопасности"
+    }
+  },
+  "cixis": "2027-01-02T12:24",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Zapier", "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"},
+    {"ad": "The Hacker News", "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"}
+  ]
+}
