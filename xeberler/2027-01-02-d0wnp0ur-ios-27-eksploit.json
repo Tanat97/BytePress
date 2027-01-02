@@ -1,0 +1,52 @@
+{
+  "id": "d0wnp0ur-ios-27-eksploit",
+  "dil": ["az", "ru"],
+  "tarix": "2027-01-02",
+  "movzu": "İstifadəçi yenilikləri",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 77,
+  "bal_izah": {"texnoloji": 21, "maraq": 17, "aktual": 19, "iqtisadi": 3, "menbe": 14, "innovasiya": 3},
+  "vaciblik": 7,
+  "basliq": "Yeni d0wnp0ur eksploit dəsti köhnə iOS 27 versiyalı iPhone-ları sındırılmış saytlar vasitəsilə hədəf alır",
+  "xulase": "Saytı açmaq kifayət edir, heç nə yükləmək və ya təsdiqləmək lazım deyil. Tədqiqatçılar iPhone-u ən azı iOS 27.3.1 versiyasına yeniləməyi tövsiyə edir.",
+  "metn": [
+    "Mobil təhlükəsizlik şirkəti iVerify 31 dekabrda iOS 27.0, 27.0.1, 27.2 və 27.2.1 versiyalı iPhone-ları hədəf alan d0wnp0ur adlı yeni eksploit dəstini aşkarladığını açıqlayıb. Şirkətə görə, dəst WebKit-dəki CVE-2026-132519 zəifliyi üçün 27 dekabrda dərc olunan ictimai eksploit əsasında qurulub və cəmi 14 saat sonra, 28 dekabrda real saytlarda istifadə olunmağa başlayıb.",
+    "Dəst başqa saytlara yerləşdirilmiş skriptlər vasitəsilə yüklənir. Bunlar arasında türkdilli yayım saytları və ərəbdilli böyüklər üçün video saytı var. Skript cihazın iOS versiyasını yoxlayır və uyğun hücum zəncirini seçir. Səhifəni açmaq kifayətdir, istifadəçidən fayl yükləmək və ya nəyisə təsdiqləmək tələb olunmur. Kod Safari çərəzlərini və tarixçəsini, iCloud Keychain məlumatlarını, kopyalanmış mətni oxumağa, ekranı yazmağa və mesaj, kontakt, poçt qovluqlarını siyahıya almağa çalışır.",
+    "The Hacker News-un yazdığına görə, tədqiqatçılar dəstin hələ etibarsız işlədiyini və real cihazlardan məlumat oğurladığını görmədiklərini bildirir. Hücumçuların türkdilli olduğu orta əminliklə güman edilir. Əsas zəiflik iOS 27.3-də, sandboxdan çıxış zəifliyi isə oktyabrda iOS 27.2-də düzəldilib. iVerify iPhone-ları iOS 27.3.1 və ya daha yeni versiyaya, iPadOS 26-da qalan cihazları isə 26.7.4 versiyasına yeniləməyi tövsiyə edir. Şirkətlərə MDM vasitəsilə köhnə versiyalı cihazları aşkarlayıb məhdudlaşdırmaq məsləhət görülür."
+  ],
+  "niye": "Hücum istifadəçidən heç bir hərəkət tələb etmir, yalnız saytı açmaq kifayətdir. iPhone-unu yeniləməyən hər kəs risk altındadır.",
+  "qeyd": "Tədqiqatçılar real cihazlardan məlumat oğurlanmasını hələ təsdiqləməyib. Hücumçuların kimliyi barədə fikir ehtimaldır.",
+  "istinad": "BytePress-in [iVerify](https://iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit) şirkətinin 31 dekabr tarixli araşdırmasına istinadən verdiyi məlumata əsasən, hücumlar 28 dekabrda başlayıb.",
+  "seo": {
+    "basliq": "d0wnp0ur: iOS 27 iPhone-lar sındırılmış saytlarla hədəfdədir",
+    "tesvir": "Yeni d0wnp0ur eksploit dəsti iOS 27.0-27.2.1 versiyalı iPhone-ları sındırılmış saytlar vasitəsilə hədəf alır. iOS 27.3.1 və ya daha yeniyə keçmək tövsiyə olunur.",
+    "slug": "d0wnp0ur-ios-27-eksploit",
+    "acar_sozler": ["d0wnp0ur", "iOS 27", "iPhone", "WebKit", "eksploit", "iVerify", "kibertəhlükəsizlik"],
+    "alt": "iPhone təhlükəsizliyi illüstrasiyası"
+  },
+  "ru": {
+    "basliq": "Новый эксплойт-кит d0wnp0ur атакует iPhone на старых версиях iOS 27 через взломанные сайты",
+    "xulase": "Достаточно открыть сайт, ничего скачивать или подтверждать не нужно. Исследователи советуют обновить iPhone как минимум до iOS 27.3.1.",
+    "metn": [
+      "Компания по мобильной безопасности iVerify 31 декабря сообщила об обнаружении нового эксплойт-кита d0wnp0ur, нацеленного на iPhone с iOS 27.0, 27.0.1, 27.2 и 27.2.1. По данным компании, кит построен на публичном эксплойте для уязвимости CVE-2026-132519 в WebKit, опубликованном 27 декабря, и уже через 14 часов, 28 декабря, начал применяться на реальных сайтах.",
+      "Кит загружается через скрипты, размещённые на других сайтах, среди которых турецкоязычные стриминговые сайты и арабоязычный сайт видео для взрослых. Скрипт проверяет версию iOS и выбирает подходящую цепочку атаки. Достаточно открыть страницу, от пользователя не требуется скачивать файлы или что-то подтверждать. Код пытается прочитать cookie и историю Safari, данные iCloud Keychain, скопированный текст, записать экран и получить список папок с сообщениями, контактами и почтой.",
+      "Как пишет The Hacker News, исследователи отмечают, что кит пока работает ненадёжно, и кражи данных с реальных устройств они не видели. С умеренной уверенностью предполагается, что злоумышленники турецкоязычные. Основная уязвимость исправлена в iOS 27.3, а уязвимость выхода из песочницы в октябре в iOS 27.2. iVerify рекомендует обновить iPhone до iOS 27.3.1 или новее, а устройства, оставшиеся на iPadOS 26, до версии 26.7.4. Компаниям советуют с помощью MDM выявлять и ограничивать устройства со старыми версиями."
+    ],
+    "niye": "Атака не требует от пользователя никаких действий, достаточно открыть сайт. В группе риска все, кто не обновил iPhone.",
+    "qeyd": "Исследователи пока не подтвердили кражу данных с реальных устройств. Версия о личности злоумышленников остаётся предположением.",
+    "istinad": "Как сообщает BytePress со ссылкой на исследование компании [iVerify](https://iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit) от 31 декабря, атаки начались 28 декабря.",
+    "seo": {
+      "basliq": "d0wnp0ur: iPhone на iOS 27 атакуют через взломанные сайты",
+      "tesvir": "Новый эксплойт-кит d0wnp0ur атакует iPhone на iOS 27.0–27.2.1 через взломанные сайты. Рекомендуется обновиться до iOS 27.3.1 или новее.",
+      "slug": "d0wnp0ur-ios-27-eksploit",
+      "acar_sozler": ["d0wnp0ur", "iOS 27", "iPhone", "WebKit", "эксплойт", "iVerify", "кибербезопасность"],
+      "alt": "Иллюстрация безопасности iPhone"
+    }
+  },
+  "cixis": "2027-01-02T13:38",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "iVerify", "url": "https://iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit"},
+    {"ad": "The Hacker News", "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"}
+  ]
+}
