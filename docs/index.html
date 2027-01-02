@@ -6262,6 +6262,90 @@ footer h2{font-size:18px;margin-bottom:12px}footer p{margin:0 0 12px;max-width:7
   ]
 },
 {
+  "id": "halopsa-halo2shell",
+  "dil": [
+    "az",
+    "ru"
+  ],
+  "tarix": "2026-12-31",
+  "movzu": "Şirkətlər və startaplar",
+  "nov": "Kibertəhlükəsizlik hadisələri",
+  "bal": 67,
+  "bal_izah": {
+    "texnoloji": 19,
+    "maraq": 10,
+    "aktual": 18,
+    "iqtisadi": 3,
+    "menbe": 15,
+    "innovasiya": 2
+  },
+  "vaciblik": 6,
+  "basliq": "CISA HaloPSA-dakı kritik Halo2Shell zəifliyinə görə federal qurumlara 3 yanvara qədər vaxt verib",
+  "xulase": "Zəiflik şifrəsiz hücumçuya HaloPSA serverində SQL əmrləri icra etməyə və administrator hesablarını ələ keçirməyə imkan verir. Hücumlar artıq qeydə alınıb.",
+  "metn": [
+    "ABŞ-ın Kibertəhlükəsizlik və İnfrastruktur Təhlükəsizliyi Agentliyi (CISA) 31 dekabrda HaloPSA platformasındakı CVE-2026-160777 zəifliyini aktiv istismar olunan zəifliklər kataloquna əlavə edib. The Hacker News-un yazdığına görə, federal qurumlar düzəlişi 3 yanvara qədər tətbiq etməlidir. Halo2Shell adlanan zəiflik 10 ballıq CVSS v4 şkalasında 9,3 bal alıb.",
+    "HaloPSA İT xidmət şirkətlərinin müştəri müraciətlərini və işlərini idarə etdiyi platformadır. Zəiflik /api/Tickets ünvanındakı giriş yoxlamasından yan keçməyə imkan verir. Bu yolla şifrəsiz hücumçu verilənlər bazasında öz SQL əmrlərini işlədə, administrator API tətbiqi yarada, administrator parollarını sıfırlaya və müraciətləri silə bilir.",
+    "Britaniyanın NHS England Digital xidmətinin 29 dekabr tarixli xəbərdarlığına görə, Halo Service Solutions yamasız öz serverlərində quraşdırılmış nüsxələrə qarşı hücumları təsdiqləyib, Halo2Shell adlı ictimai eksploit da mövcuddur. Düzəliş 2.250.115 stabil və 2.264.9 beta versiyalarındadır. Şirkət yeniləyə bilməyən müştərilərə serverləri internetdən ayırmağı, agentlər üçün SSO və ya çoxfaktorlu doğrulamanı məcburi etməyi və istifadə olunmayan API tətbiqlərini silməyi tövsiyə edir.",
+    "Kibertəhlükəsizlik şirkəti Lupovis isə zəiflik açıqlanmazdan əvvəl, 2-4 dekabr tarixlərində bir hücumçunun Halo müştərilərindən birini hədəf aldığını müşahidə edib. Halo bu halı ayrıca araşdırdığını, orada administrator girişinə və ya müştəri məlumatlarına çatıldığına dair sübut olmadığını bildirir. Şirkət həmçinin ARTEX kimi agent əsaslı hücum alətləri ilə geniş avtomatlaşdırılmış skan fəaliyyəti gördüyünü deyir."
+  ],
+  "niye": "HaloPSA bir çox İT xidmət şirkətində istifadə olunur. Belə platformanın ələ keçirilməsi onların müştərilərinin sistemlərinə də yol aça bilər.",
+  "qeyd": "Hücumların miqyası və arxasında kimin dayandığı açıqlanmayıb. Bulud versiyasının təsirlənib-təsirlənmədiyi barədə ayrıca məlumat yoxdur.",
+  "istinad": "BytePress-in [The Hacker News](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html) saytına istinadən verdiyi məlumata əsasən, federal qurumlar HaloPSA zəifliyini 3 yanvara qədər aradan qaldırmalıdır.",
+  "seo": {
+    "basliq": "CISA: HaloPSA-dakı Halo2Shell zəifliyi hücumlarda istifadə olunur",
+    "tesvir": "CISA HaloPSA-dakı kritik CVE-2026-160777 zəifliyini aktiv istismar olunanlar siyahısına salıb. Federal qurumlara düzəliş üçün 3 yanvara qədər vaxt verilib.",
+    "slug": "halopsa-halo2shell",
+    "acar_sozler": [
+      "HaloPSA",
+      "Halo2Shell",
+      "CISA",
+      "CVE-2026-160777",
+      "zəiflik",
+      "kibertəhlükəsizlik"
+    ],
+    "alt": "Kibertəhlükəsizlik mövzusunda illüstrasiya"
+  },
+  "ru": {
+    "basliq": "CISA дала федеральным ведомствам срок до 3 января на устранение критической уязвимости Halo2Shell в HaloPSA",
+    "xulase": "Уязвимость позволяет злоумышленнику без пароля выполнять SQL-команды на сервере HaloPSA и захватывать учётные записи администраторов. Атаки уже зафиксированы.",
+    "metn": [
+      "Агентство по кибербезопасности и защите инфраструктуры США (CISA) 31 декабря внесло уязвимость CVE-2026-160777 в платформе HaloPSA в каталог активно эксплуатируемых уязвимостей. Как пишет The Hacker News, федеральные ведомства должны установить исправление до 3 января. Уязвимость под названием Halo2Shell получила 9,3 балла из 10 по шкале CVSS v4.",
+      "HaloPSA — платформа, в которой ИТ-сервисные компании управляют обращениями и задачами клиентов. Уязвимость позволяет обойти проверку доступа в адресе /api/Tickets. Так злоумышленник без пароля может выполнять собственные SQL-команды в базе данных, создавать административное API-приложение, сбрасывать пароли администраторов и удалять обращения.",
+      "Согласно предупреждению британской службы NHS England Digital от 29 декабря, Halo Service Solutions подтвердила атаки на непропатченные копии, установленные на собственных серверах, а также существует публичный эксплойт Halo2Shell. Исправление вошло в стабильную версию 2.250.115 и бета-версию 2.264.9. Компания советует клиентам, которые не могут обновиться, отключить серверы от интернета, сделать обязательными SSO или многофакторную аутентификацию для агентов и удалить неиспользуемые API-приложения.",
+      "Компания по кибербезопасности Lupovis заметила, что ещё до раскрытия уязвимости, со 2 по 4 декабря, злоумышленник атаковал одного из клиентов Halo. Halo сообщает, что расследует этот случай отдельно и не нашла доказательств доступа к правам администратора или данным клиентов. Компания также говорит о масштабном автоматическом сканировании с помощью агентных инструментов атаки, таких как ARTEX."
+    ],
+    "niye": "HaloPSA используется многими ИТ-сервисными компаниями. Взлом такой платформы может открыть путь и к системам их клиентов.",
+    "qeyd": "Масштаб атак и их организаторы не раскрываются. Отдельных данных о том, затронута ли облачная версия, нет.",
+    "istinad": "Как сообщает BytePress со ссылкой на сайт [The Hacker News](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html), федеральные ведомства должны устранить уязвимость HaloPSA до 3 января.",
+    "seo": {
+      "basliq": "CISA: уязвимость Halo2Shell в HaloPSA используется в атаках",
+      "tesvir": "CISA внесла критическую уязвимость CVE-2026-160777 в HaloPSA в список активно эксплуатируемых. Федеральным ведомствам дали срок до 3 января.",
+      "slug": "halopsa-halo2shell",
+      "acar_sozler": [
+        "HaloPSA",
+        "Halo2Shell",
+        "CISA",
+        "CVE-2026-160777",
+        "уязвимость",
+        "кибербезопасность"
+      ],
+      "alt": "Иллюстрация на тему кибербезопасности"
+    }
+  },
+  "cixis": "2027-01-02T13:04",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {
+      "ad": "The Hacker News",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+    },
+    {
+      "ad": "NHS England Digital",
+      "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4931"
+    }
+  ]
+},
+{
   "id": "koreya-cip-ixraci-rekord",
   "dil": ["az", "ru"],
   "tarix": "2027-01-01",
